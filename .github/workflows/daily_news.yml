@@ -1,0 +1,31 @@
+name: Daily News → Notion
+
+on:
+  schedule:
+    # 毎朝7時（JST） = UTC 22時（前日）
+    - cron: "0 22 * * *"
+  workflow_dispatch: # 手動実行も可能
+
+jobs:
+  daily-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install anthropic requests
+
+      - name: Run Daily News
+        env:
+          NEWSAPI_KEY:       ${{ secrets.NEWSAPI_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NOTION_TOKEN:      ${{ secrets.NOTION_TOKEN }}
+          NOTION_PARENT_ID:  ${{ secrets.NOTION_PARENT_ID }}
+        run: python news_fetcher.py
