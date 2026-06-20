@@ -6,34 +6,42 @@ Daily News → Notion
 import os
 import json
 import requests
-from datetime import datetime, date
+from datetime import date
 import anthropic
 
 # ── 環境変数 ────────────────────────────────────────────
 NEWSAPI_KEY       = os.environ["NEWSAPI_KEY"]
 ANTHROPIC_API_KEY = os.environ["ANTHROPIC_API_KEY"]
 NOTION_TOKEN      = os.environ["NOTION_TOKEN"]
-NOTION_PARENT_ID  = os.environ["NOTION_PARENT_ID"]  # Daily Newsを置く親ページID
+NOTION_PARENT_ID  = os.environ["NOTION_PARENT_ID"]
 
 # ── ニュースジャンル設定 ────────────────────────────────
 TOPICS = [
     {
-        "label": "🤖 テクノロジー・AI",
+        "label": "テクノロジー・AI",
+        "emoji": "🤖",
+        "color": "blue_background",
         "query": "artificial intelligence OR AI technology OR tech",
         "language": "en",
     },
     {
-        "label": "💹 ビジネス・経済",
+        "label": "ビジネス・経済",
+        "emoji": "💹",
+        "color": "green_background",
         "query": "business economy market Japan",
         "language": "en",
     },
     {
-        "label": "🏔️ 登山・アウトドア",
+        "label": "登山・アウトドア",
+        "emoji": "🏔️",
+        "color": "brown_background",
         "query": "mountaineering climbing outdoor hiking",
         "language": "en",
     },
     {
-        "label": "🏎️ F1・モータースポーツ",
+        "label": "F1・モータースポーツ",
+        "emoji": "🏎️",
+        "color": "red_background",
         "query": "Formula 1 F1 motorsport racing",
         "language": "en",
     },
@@ -68,84 +76,136 @@ def fetch_news(topic: dict) -> list[dict]:
     ]
 
 
-# ── Claude で要約 ───────────────────────────────────────
-def summarize_with_claude(topic_label: str, articles: list[dict]) -> str:
+# ── Claude で構造化データとして要約 ─────────────────────
+def summarize_with_claude(topic: dict, articles: list[dict]) -> dict:
     client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
 
     articles_text = "\n\n".join(
-        f"【{i+1}】{a['title']}\n{a['description']}\nURL: {a['url']}"
+        f"[{i+1}] {a['title']}\n{a['description']}\nURL: {a['url']}"
         for i, a in enumerate(articles)
     )
 
-    prompt = f"""
-以下は「{topic_label}」カテゴリの最新ニュース記事です。
+    prompt = f"""以下は「{topic['label']}」カテゴリの最新ニュース記事です。
 
 {articles_text}
 
-次の形式で日本語の要約を作成してください：
+以下のJSON形式のみで回答してください。マークダウン記法（##、**、---など）は一切使わないこと。
+JSONのキー以外に余分なテキストを含めないこと。
 
-1. **トップニュース**（最も重要な1本を2〜3文で要約）
-2. **その他のポイント**（残りを各1文で箇条書き）
-3. **今日の注目ポイント**（このジャンル全体の今日のトレンドを1文でコメント）
-
-簡潔・読みやすく、専門用語は適宜補足してください。
-"""
+{{
+  "top_title": "トップニュースの見出し（20文字以内）",
+  "top_body": "トップニュースの詳細説明（2〜3文、プレーンテキストのみ）",
+  "others": [
+    "その他ニュース1（1文、プレーンテキストのみ）",
+    "その他ニュース2（1文、プレーンテキストのみ）",
+    "その他ニュース3（1文、プレーンテキストのみ）"
+  ],
+  "trend": "今日のトレンドコメント（1文、プレーンテキストのみ）"
+}}"""
 
     message = client.messages.create(
         model="claude-sonnet-4-6",
         max_tokens=1000,
         messages=[{"role": "user", "content": prompt}],
     )
-    return message.content[0].text
+
+    raw = message.content[0].text.strip()
+    # JSONフェンスがあれば除去
+    raw = raw.replace("```json", "").replace("```", "").strip()
+    return json.loads(raw)
 
 
-# ── Notion ページ作成 ────────────────────────────────────
+# ── Notion ブロック構築 ──────────────────────────────────
+def rich_text(content: str, bold: bool = False, color: str = "default") -> dict:
+    return {
+        "type": "text",
+        "text": {"content": content},
+        "annotations": {"bold": bold, "color": color},
+    }
+
+
 def build_notion_blocks(summaries: list[dict]) -> list[dict]:
-    """Notionのブロック配列を構築"""
     today_str = date.today().strftime("%Y年%m月%d日")
     blocks = []
 
-    # ヘッダー
+    # ─ ヘッダーcallout ─
     blocks.append({
         "object": "block",
         "type": "callout",
         "callout": {
-            "rich_text": [{"type": "text", "text": {"content": f"📰 {today_str}のDaily News｜自動生成"}}],
-            "icon": {"emoji": "📰"},
+            "rich_text": [
+                rich_text(f"{today_str}  |  Daily News  |  自動生成", bold=True),
+            ],
+            "icon": {"emoji": "📡"},
             "color": "gray_background",
         },
     })
     blocks.append({"object": "block", "type": "divider", "divider": {}})
 
     for item in summaries:
-        # ジャンル見出し
+        data   = item["data"]
+        topic  = item["topic"]
+        articles = item["articles"]
+
+        # ─ ジャンルcallout（カラーバッジ風） ─
         blocks.append({
             "object": "block",
-            "type": "heading_2",
-            "heading_2": {
-                "rich_text": [{"type": "text", "text": {"content": item["label"]}}]
+            "type": "callout",
+            "callout": {
+                "rich_text": [rich_text(f"{topic['label']}", bold=True)],
+                "icon": {"emoji": topic["emoji"]},
+                "color": topic["color"],
             },
         })
 
-        # 要約テキスト（段落として追加）
-        for line in item["summary"].split("\n"):
-            line = line.strip()
-            if not line:
-                continue
-            blocks.append({
-                "object": "block",
-                "type": "paragraph",
-                "paragraph": {
-                    "rich_text": [{"type": "text", "text": {"content": line}}]
-                },
-            })
+        # ─ トップニュース見出し ─
+        blocks.append({
+            "object": "block",
+            "type": "heading_3",
+            "heading_3": {
+                "rich_text": [rich_text(f"🔥 {data['top_title']}", bold=True)],
+                "color": "default",
+            },
+        })
 
-        # 元記事リンク
+        # ─ トップニュース本文 ─
+        blocks.append({
+            "object": "block",
+            "type": "paragraph",
+            "paragraph": {
+                "rich_text": [rich_text(data["top_body"])],
+            },
+        })
+
+        # ─ その他ニュース（箇条書き） ─
+        for other in data.get("others", []):
+            if other.strip():
+                blocks.append({
+                    "object": "block",
+                    "type": "bulleted_list_item",
+                    "bulleted_list_item": {
+                        "rich_text": [rich_text(other)],
+                    },
+                })
+
+        # ─ トレンドコメント ─
+        blocks.append({
+            "object": "block",
+            "type": "quote",
+            "quote": {
+                "rich_text": [
+                    rich_text("💡 ", bold=True),
+                    rich_text(data["trend"]),
+                ],
+            },
+        })
+
+        # ─ 元記事リンク（トグル） ─
         blocks.append({
             "object": "block",
             "type": "toggle",
             "toggle": {
-                "rich_text": [{"type": "text", "text": {"content": "📎 元記事リンク"}}],
+                "rich_text": [rich_text("📎 元記事リンク", bold=True)],
                 "children": [
                     {
                         "object": "block",
@@ -162,22 +222,22 @@ def build_notion_blocks(summaries: list[dict]) -> list[dict]:
                             ]
                         },
                     }
-                    for a in item["articles"]
+                    for a in articles
                 ],
             },
         })
+
         blocks.append({"object": "block", "type": "divider", "divider": {}})
 
     return blocks
 
 
+# ── Notion ページ投稿 ────────────────────────────────────
 def post_to_notion(summaries: list[dict]) -> str:
     today = date.today()
     title = today.strftime("%Y-%m-%d") + " Daily News"
-
     blocks = build_notion_blocks(summaries)
 
-    # Notion APIは一度に100ブロックまでの制限があるため分割
     def chunks(lst, n):
         for i in range(0, len(lst), n):
             yield lst[i:i + n]
@@ -188,10 +248,10 @@ def post_to_notion(summaries: list[dict]) -> str:
         "Notion-Version": "2022-06-28",
     }
 
-    # ページ作成（最初の100ブロック）
     first_chunk = list(chunks(blocks, 100))[0]
     payload = {
         "parent": {"page_id": NOTION_PARENT_ID},
+        "icon": {"emoji": "📰"},
         "properties": {
             "title": {"title": [{"text": {"content": title}}]}
         },
@@ -207,9 +267,7 @@ def post_to_notion(summaries: list[dict]) -> str:
     resp.raise_for_status()
     page_id = resp.json()["id"]
 
-    # 残りのブロックを追加
-    remaining = list(chunks(blocks, 100))[1:]
-    for chunk in remaining:
+    for chunk in list(chunks(blocks, 100))[1:]:
         requests.patch(
             f"https://api.notion.com/v1/blocks/{page_id}/children",
             headers=headers,
@@ -235,11 +293,11 @@ def main():
             continue
 
         print(f"  → {len(articles)}件取得 / Claude要約中...")
-        summary = summarize_with_claude(topic["label"], articles)
+        data = summarize_with_claude(topic, articles)
 
         summaries.append({
-            "label": topic["label"],
-            "summary": summary,
+            "topic": topic,
+            "data": data,
             "articles": articles,
         })
         print(f"  → 要約完了\n")
