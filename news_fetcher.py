@@ -250,10 +250,11 @@ def post_to_notion(summaries: list[dict]) -> str:
 
     first_chunk = list(chunks(blocks, 100))[0]
     payload = {
-        "parent": {"page_id": NOTION_PARENT_ID},
+        "parent": {"database_id": "fec6675c-7109-41fa-ad02-593482bd4c7f"},
         "icon": {"emoji": "📰"},
         "properties": {
-            "title": {"title": [{"text": {"content": title}}]}
+            "Name": {"title": [{"text": {"content": title}}]},
+            "Date": {"date": {"start": today.strftime("%Y-%m-%d")}},
         },
         "children": first_chunk,
     }
