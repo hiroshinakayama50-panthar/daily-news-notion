@@ -57,22 +57,31 @@ GitHubのActionsタブ → `Daily News → Notion` → `Run workflow` で手動�
 
 ---
 
+## 配信の仕組み(DAYBREAK P1)
+
+- NewsAPI(英語)と日本語RSSから、**直近72時間**の記事を集める
+- URLを正規化して重複を除き、**前日以前に配信した記事は出さない**(`data/seen_urls.json`、14日保持)
+- 新着0件のカテゴリは表示しない
+- Notion に1日1ページ投稿し、`docs/news.json`(閲覧アプリ用)を出力
+- Actions が `data/seen_urls.json` と `docs/news.json` を毎朝コミットする
+  → 手元で作業する前に `git pull` すること
+
+## 手元での確認
+
+```bash
+pip install -r requirements.txt
+python -m unittest discover -s tests -v   # ユニットテスト(キー不要)
+python news_fetcher.py --fetch-only       # 取得と選別の結果だけ表示(費用ゼロ)
+python news_fetcher.py --dry-run          # 要約まで実行し news.dry-run.json に出力
+                                          # (Notion投稿・seen更新なし、要 ANTHROPIC_API_KEY)
+```
+
 ## カスタマイズ
 
-### ジャンル変更
+### ジャンル・RSSの変更
 
-`news_fetcher.py` の `TOPICS` リストを編集：
-
-```python
-TOPICS = [
-    {
-        "label": "🤖 テクノロジー・AI",
-        "query": "artificial intelligence OR AI technology",
-        "language": "en",
-    },
-    # 追加・変更したいジャンルをここに
-]
-```
+`news_fetcher.py` の `TOPICS` リストを編集(`feeds` に日本語RSSのURLを並べる)。
+P2 で Notion の設定DBに移行予定。
 
 ### 実行時刻の変更
 
@@ -117,4 +126,4 @@ TOPICS = [
 | GitHub Actions | 無料 |
 | NewsAPI | 無料 |
 | Notion | 無料 |
-| Anthropic API | 約$1.60（≒230円） |
+| Anthropic API | 約$3前後(各カテゴリ最大8件・1日4回の要約) |
