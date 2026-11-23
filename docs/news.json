@@ -1,0 +1,321 @@
+{
+  "app": "DAYBREAK",
+  "schema_version": 1,
+  "date": "2026-11-24",
+  "generated_at": "2026-11-24T08:34:03+09:00",
+  "categories": [
+    {
+      "id": "tech",
+      "label": "テクノロジー・AI",
+      "emoji": "🤖",
+      "top": {
+        "title": "CrowdStrikeがZscalerを約7兆円で買収",
+        "body": "サイバーセキュリティ大手CrowdStrikeが、ネットワークセキュリティのZscalerを約439億ドル（約7兆円）の全額株式交換で買収すると発表した。ZscalerのZero Trust技術をFalcon基盤に統合し、AIエージェントのセキュリティ強化を図る。統合後の年間経常収益は100億ドル超が見込まれ、AIセキュリティ市場での存在感を一層高める。",
+        "url": "https://www.itmedia.co.jp/news/article/2611/24/2000003398/"
+      },
+      "trend": "AIセキュリティや大型買収が相次ぎ、企業のAI活用と安全確保への投資が世界規模で加速している。",
+      "items": [
+        {
+          "title": "CrowdStrikeがZscalerを約7兆円で買収",
+          "original_title": "CrowdStrike、Zscalerを約439億ドルで買収へ 狙いはAIエージェントの安全確保",
+          "summary": "AIエージェント保護強化を目的に、CrowdStrikeがZscalerを約439億ドルで買収すると発表した。",
+          "url": "https://www.itmedia.co.jp/news/article/2611/24/2000003398/",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-11-24T07:20+09:00"
+        },
+        {
+          "title": "住友生命がChatGPT導入でROI524％達成",
+          "original_title": "住友生命がChatGPT導入で524％のROI達成 金融の厳格な基準をどう突破した？",
+          "summary": "住友生命はChatGPT Enterprise導入により、ヘビーユーザー層で平均推定ROI524％を実現した。",
+          "url": "https://kn.itmedia.co.jp/kn/article/2611/24/2000003335/",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-11-24T07:00+09:00"
+        },
+        {
+          "title": "データセンターの地域共生問題を東大教授が解説",
+          "original_title": "データセンター「迷惑施設」から“名誉挽回“なるか？ 東大教授が「あとはやる気の問題」と指摘するワケ",
+          "summary": "消費電力が急増するデータセンターが「迷惑施設」とされる中、地域共生策の模索が続いている。",
+          "url": "https://www.itmedia.co.jp/business/articles/2611/24/news007.html",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-11-24T07:00+09:00"
+        },
+        {
+          "title": "ロックウェルがAIで製造業の自律化を推進",
+          "original_title": "ロックウェルがAIで狙う工程革新 各エージェントを“指揮”する新製品とは",
+          "summary": "ロックウェルが新製品FactoryTalk Conductorを発表し、製造現場のAIエージェント統合管理を提唱した。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/24/news024.html",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-11-24T07:00+09:00"
+        },
+        {
+          "title": "Linux OS「Omarchy 4.5」が正式リリース",
+          "original_title": "DHH氏が開発する「Omarchy 4.5」リリース。一般的なマルチウィンドウをサポート。最速7秒で導入、Appleシリコン対応、Webアプリ版MS Office用ランチャーなど新機能",
+          "summary": "DHH氏主導のデスクトップLinux「Omarchy 4.5」が、マルチウィンドウ対応などの新機能とともにリリースされた。",
+          "url": "https://www.publickey1.jp/blog/26/dhhomarchy_457applewebms_office.html",
+          "source": "Publickey",
+          "lang": "ja",
+          "published_at": "2026-11-24T00:49+09:00"
+        },
+        {
+          "title": "PostgreSQL 19が正式リリース",
+          "original_title": "PostgreSQL 19正式リリース。ノンブロッキングなREPACKやI/Oワーカーのオートスケールなど新機能",
+          "summary": "ノンブロッキングなREPACKやI/Oワーカーのオートスケールなど新機能を備えたPostgreSQL 19が公開された。",
+          "url": "https://www.publickey1.jp/blog/26/postgresql_19repackio.html",
+          "source": "Publickey",
+          "lang": "ja",
+          "published_at": "2026-11-24T00:45+09:00"
+        },
+        {
+          "title": "AmazonがAIスタートアップDecartを75億ドルで買収へ",
+          "original_title": "Amazon Nears $7.5 Billion Purchase of AI Startup Decart",
+          "summary": "AmazonがAIスタートアップDecartを約75億ドルで買収する交渉が最終段階に近づいていると報じられた。",
+          "url": "https://biztoc.com/x/2899fdcc00d787d3",
+          "source": "Biztoc.com",
+          "lang": "en",
+          "published_at": "2026-11-23T08:31+09:00"
+        },
+        {
+          "title": "ナイジェリアのインフレが14.06％に低下",
+          "original_title": "Single-digit: Test of dropping inflation",
+          "summary": "ナイジェリアの10月インフレ率は14.06％に低下したが、食料や家賃などの高コストは依然として続いている。",
+          "url": "https://punchng.com/single-digit-test-of-dropping-inflation/",
+          "source": "The Punch",
+          "lang": "en",
+          "published_at": "2026-11-23T08:20+09:00"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "label": "ビジネス・経済",
+      "emoji": "💹",
+      "top": {
+        "title": "AI投資と人類滅亡リスクの矛盾",
+        "body": "AIが人類を滅亡させるかもしれないと認識しながらも、金融界はAIへの投資に楽観的な姿勢を崩さない矛盾した状況が続いている。アメリカ中間選挙の結果やデータセンターへの規制強化は、社会の不安と反発を象徴しており、市場と技術革新のはざまで今後の方向性が問われている。",
+        "url": "https://toyokeizai.net/articles/-/965443?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+      },
+      "trend": "AIへの期待と不安が交錯する中、サイバーセキュリティや働き方改革など、テクノロジーと社会の関係を問い直す議論が活発化している。",
+      "items": [
+        {
+          "title": "フアン氏がエヌビディアCEOに電撃復帰",
+          "original_title": "フアン氏｢エヌビディアCEO電撃復帰｣の衝撃､トランプ米大統領の介入で取締役会が翻意 | 政治・経済・投資 | 東洋経済オンライン",
+          "summary": "トランプ大統領の介入でエヌビディア取締役会が翻意し、ジェンスン・フアン氏がCEOに電撃復帰した。",
+          "url": "https://toyokeizai.net/articles/-/965655?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-24T08:18+09:00"
+        },
+        {
+          "title": "大手企業で出社回帰の波が拡大中",
+          "original_title": "LINEヤフーもGMOも出社回帰､次は｢AI化で出社加速｣か｢採用難で在宅拡大｣か？大手42社の本音が示唆する現実解 | キャリア・教育 | 東洋経済オンライン",
+          "summary": "LINEヤフーやGMOなど大手42社のアンケートから、テレワーク推奨企業が出社回帰に転じる実態が明らかになった。",
+          "url": "https://toyokeizai.net/articles/-/965344?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-24T08:00+09:00"
+        },
+        {
+          "title": "サイバー保険の補償外リスクに注意",
+          "original_title": "｢サイバー保険に入っているから大丈夫｣が危うい理由､補償の対象外で揉める前に確かめたい3つの観点 | ビジネス | 東洋経済オンライン",
+          "summary": "サイバー攻撃増加で保険加入企業が増えるも、約款条件を満たさないと保険金が支払われないケースが多発している。",
+          "url": "https://toyokeizai.net/articles/-/965510?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-24T07:30+09:00"
+        },
+        {
+          "title": "リコーが進めるプロセスDXの実践",
+          "original_title": "オフィスワークの“3M”──「面倒」「マンネリ」「ミスできない」を減らす リコーが進める「プロセスDX」とは？",
+          "summary": "リコーはオフィスの「面倒・マンネリ・ミスできない」を解消するため、人とAIの役割分担を軸にプロセスDXを推進している。",
+          "url": "https://www.itmedia.co.jp/business/articles/2611/24/news008.html",
+          "source": "ITmedia ビジネスオンライン 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-11-24T07:00+09:00"
+        },
+        {
+          "title": "駅から40分の古着屋が繁盛する理由",
+          "original_title": "駅から徒歩40分《漁港の街の古着屋》で｢平日に\"1人で14万円分\"買う人も｣ECなしでも商売が成り立つ理由 | ビジネス | 東洋経済オンライン",
+          "summary": "逗子の漁港近くにあるECなしの古着屋が、平日に1人14万円を使う顧客を集めるほど独自の集客力を誇っている。",
+          "url": "https://toyokeizai.net/articles/-/964525?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-24T07:00+09:00"
+        },
+        {
+          "title": "愛知発「感動の肉と米」が急拡大",
+          "original_title": "｢いきなりステーキの上位互換｣｢腹ペコ男子が満腹になれる｣と話題に…愛知発｢感動の肉と米｣拡大も必然のワケ | ライフ | 東洋経済オンライン",
+          "summary": "いきなりステーキが縮小する中、愛知発の「感動の肉と米」が手軽な満腹感を武器に全国で注目を集めている。",
+          "url": "https://toyokeizai.net/articles/-/965234?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-24T06:30+09:00"
+        },
+        {
+          "title": "サイバー被害の今後を専門家が予測",
+          "original_title": "サイバー被害はこれからどうなる､最も起こりやすいのは｢被害公表が数年続く｣展開…専門家に聞いた3つのシナリオ | ビジネス | 東洋経済オンライン",
+          "summary": "専門家はサイバー被害の公表が数年続くシナリオが最も起こりやすいと指摘し、AIを活用した攻撃の低コスト化を警告している。",
+          "url": "https://toyokeizai.net/articles/-/965507?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-24T06:00+09:00"
+        },
+        {
+          "title": "AI投資と滅亡リスクの矛盾を問う",
+          "original_title": "｢人類を滅亡させるかもしれない｣AIへ投資する人間…アメリカ中間選挙の結果は楽観論を修正できるか | 政治・経済・投資 | 東洋経済オンライン",
+          "summary": "人類滅亡リスクを認識しながらAIへ投資し続ける金融界と、高まる社会不安のはざまで楽観論の修正が求められている。",
+          "url": "https://toyokeizai.net/articles/-/965443?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-24T06:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "outdoor",
+      "label": "登山・アウトドア",
+      "emoji": "🏔️",
+      "top": {
+        "title": "カリマー×尾州メリノウール新作",
+        "body": "英国発祥のアウトドアブランド・カリマーが、日本の毛織物産地「尾州」産のメリノウール100％を使用した新シリーズ「ビシュウ メリノ」を発表しました。日本の伝統的なものづくりと海外ブランドのコラボレーションによる上質なアウトドアウェアが登場します。国内産地へのこだわりが光る注目の新作です。",
+        "url": "https://yamahack.com/8093"
+      },
+      "trend": "国内外ブランドのコラボや初心者向け登山スポット紹介など、幅広い層にアウトドアを楽しんでもらうコンテンツが注目を集めている。",
+      "items": [
+        {
+          "title": "カリマー×尾州産メリノウール新作シリーズ登場",
+          "original_title": "英国カリマー×日本の毛織物産地「尾州」！上質メリノウール100％の新作ウェアシリーズが登場",
+          "summary": "英国カリマーが日本の毛織物産地・尾州のメリノウール100％を使った新作ウェアシリーズを発表した。",
+          "url": "https://yamahack.com/8093",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-11-22T08:58+09:00"
+        },
+        {
+          "title": "アルトラの4mmドロップ防水シューズに新作追加",
+          "original_title": "ゼロドロップへの“橋渡し役”！アルトラの4mmドロップ防水シューズにロード＆トレイルの新作が仲間入り",
+          "summary": "アルトラの「エクスペリエンス」シリーズにロード＆トレイル対応の防水新モデルが加わった。",
+          "url": "https://yamahack.com/8092",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-11-21T18:52+09:00"
+        },
+        {
+          "title": "竜ヶ岳で富士山絶景を楽しむ日帰り登山ガイド",
+          "original_title": "竜ヶ岳｜絶景の富士を思う存分満喫！初心者にもおすすめの日帰り登山コースと周辺情報",
+          "summary": "富士山やダイヤモンド富士が望める竜ヶ岳の、初心者向け日帰りコースと周辺情報を紹介する。",
+          "url": "https://yamahack.com/4304",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-11-21T17:09+09:00"
+        },
+        {
+          "title": "奥多摩で星空観察！東京近郊のおすすめスポット",
+          "original_title": "東京でも星が見られる！？奥多摩のおすすめの観察スポットとタイミング",
+          "summary": "新宿から約1時間の奥多摩町で美しい星空が楽しめるおすすめ観察スポットとタイミングを紹介する。",
+          "url": "https://yamahack.com/2848",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-11-21T17:00+09:00"
+        },
+        {
+          "title": "関東おすすめスノボショップ18選",
+          "original_title": "スノボショップへ行こう！こだわり満載のおすすめ店18選【関東版】",
+          "summary": "雪シーズンに向け、東京神田の老舗から関東各地のこだわりスノボ用品店18店舗を紹介する。",
+          "url": "https://yamahack.com/1937",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-11-21T16:43+09:00"
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "label": "F1・モータースポーツ",
+      "emoji": "🏎️",
+      "top": {
+        "title": "フェルスタッペンがラッセルを激しく批判",
+        "body": "F1ラスベガスGPのフリー走行3回目でフェルスタッペンとラッセルが衝突し、フェルスタッペンに警告が出された。しかしその後、フェルスタッペンはラッセルを「コース外では口達者だが、自分のレベルには及ばない」と痛烈に批判し、両者の対立がさらに激化している。",
+        "url": "https://jp.motorsport.com/f1/news/max-verstappen-continues-george-russell-fallout-labels-his-2026-f1-season-a-complete-disaster/10877126/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
+      },
+      "trend": "F1ラスベガスGPを中心に、フェルスタッペン優勝やマクラーレンのダブル表彰台、ドライバー間の確執など話題が盛りだくさんで大いに盛り上がっている。",
+      "items": [
+        {
+          "title": "リンドブラッド、スピンでリタイアを謝罪",
+          "original_title": "トップ5を走行したリンドブラッド、タイヤ交換後のスピンを謝罪「僕のミスでチームは大きなチャンスを逃した」",
+          "summary": "リンドブラッドはタイヤ交換後のスピンで自らのミスを認め、チームの大きなチャンスを失ったと謝罪した。",
+          "url": "https://www.as-web.jp/f1/1377075",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-11-24T07:30+09:00"
+        },
+        {
+          "title": "サインツ、250戦目に最終周で8位奪取",
+          "original_title": "サインツ、最終周の最終コーナーでラッセルをオーバーテイク。節目の250戦目に8位入賞「完璧なレースをやり遂げた」",
+          "summary": "サインツは節目の250戦目、最終周最終コーナーでラッセルをかわし8位入賞を果たした。",
+          "url": "https://www.as-web.jp/f1/1377037",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-11-24T07:00+09:00"
+        },
+        {
+          "title": "ハジャー、謎のウイング破損で表彰台失う",
+          "original_title": "ハジャー、謎のウイング破損で表彰台のチャンスを失う「なぜ壊れたのか見当もつかない。どこにも当たっていないのに」",
+          "summary": "レッドブルのハジャーは原因不明のウイング破損とペナルティが重なり、2番手走行から15位に後退した。",
+          "url": "https://www.as-web.jp/f1/1377195",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-11-23T19:15+09:00"
+        },
+        {
+          "title": "フェルスタッペン、ラッセルを痛烈批判",
+          "original_title": "フェルスタッペン、確執あるラッセルをボロクソ批判「コース外では口達者だけど、僕のレベルには全然及ばない」",
+          "summary": "ラスベガスGPでの衝突を機にフェルスタッペンとラッセルの対立がメディアを通じてさらに激化している。",
+          "url": "https://jp.motorsport.com/f1/news/max-verstappen-continues-george-russell-fallout-labels-his-2026-f1-season-a-complete-disaster/10877126/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-11-23T18:32+09:00"
+        },
+        {
+          "title": "ガスリー5位、アルピーヌ今季最高結果",
+          "original_title": "ガスリー5位「エンジンが完調だったら表彰台を狙えたかも」アルピーヌ、トップ4チームと競い、今季ベストリザルト",
+          "summary": "ガスリー5位、コラピント6位でアルピーヌがダブル入賞し、チーム今季最高の18ポイントを獲得した。",
+          "url": "https://www.as-web.jp/f1/1377154",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-11-23T18:00+09:00"
+        },
+        {
+          "title": "ピアストリの無線にマクラーレン代表が感銘",
+          "original_title": "「そんなこと僕に言うんじゃないっ！」 マクラーレン代表が気に入った、ピアストリの無線……偉大なドライバーたちのメンタルに似ている？",
+          "summary": "17番手スタートから3位入賞したピアストリのレース中の無線対応が、偉大なドライバーのメンタルに似ていると称賛された。",
+          "url": "https://jp.motorsport.com/f1/news/i-actually-liked-it-mclaren-boss-defends-piastris-four-letter-outburst-in-las-vegas-gp/10877094/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-11-23T17:33+09:00"
+        },
+        {
+          "title": "マクラーレン、予想外のダブル表彰台達成",
+          "original_title": "マクラーレンが“予想外”のダブル表彰台。17番手から3位のピアストリ「選手権3位をかけて、最後までレッドブルと戦う」",
+          "summary": "ノリス2位、ピアストリ3位でマクラーレンがダブル表彰台を獲得し、全チーム最多の33ポイントを稼いだ。",
+          "url": "https://www.as-web.jp/f1/1377112",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-11-23T16:11+09:00"
+        },
+        {
+          "title": "カマラ、残り2戦ハースから継続参戦へ",
+          "original_title": "ハースF1、今季残り2戦でラファエル・カマラを継続起用。F2タイトル争い首位ながらF1に専念へ",
+          "summary": "ハースのルーキー、カマラがカタールとアブダビの残り2戦に参戦し、事実上F2選手権への挑戦を終える。",
+          "url": "https://jp.motorsport.com/f1/news/haas-keeps-rafael-camara-in-f1-ending-his-2026-f2-title-bid/10877088/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-11-23T15:10+09:00"
+        }
+      ]
+    }
+  ]
+}
