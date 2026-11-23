@@ -2,8 +2,9 @@ name: DAYBREAK Daily News
 
 on:
   schedule:
-    # 毎朝7時（JST） = UTC 22時（前日）
-    - cron: "0 22 * * *"
+    # 毎朝6:17（JST） = UTC 21:17（前日）
+    # 毎時0分は GitHub 側が混雑して数時間遅れることがあるため、半端な分にずらしている
+    - cron: "17 21 * * *"
   workflow_dispatch: # 手動実行も可能
 
 # data/seen_urls.json と docs/news.json をコミットして戻すため
@@ -21,10 +22,10 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 

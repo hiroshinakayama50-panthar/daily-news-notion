@@ -304,12 +304,13 @@ def select_articles(
         if is_already_delivered(key, seen, today):
             stats["seen"] += 1
             continue
+        if len(picked) >= MAX_ARTICLES_PER_TOPIC:
+            stats["over"] = stats.get("over", 0) + 1  # 上限超過(ログの件数を正しく出すため最後まで数える)
+            continue
         used_keys.add(key)
         if tkey:
             used_titles.add(tkey)
         picked.append({**a, "key": key})
-        if len(picked) >= MAX_ARTICLES_PER_TOPIC:
-            break
     return picked
 
 
@@ -321,7 +322,7 @@ def collect_topic(topic: dict, since: datetime, seen, today, used_keys, used_tit
     picked = select_articles(candidates, since, seen, today, used_keys, used_titles, stats)
     print(
         f"  → 候補 {len(candidates)}件 / 古い {stats['old']} / 重複 {stats['dup']}"
-        f" / 配信済み {stats['seen']} / 採用 {len(picked)}件"
+        f" / 配信済み {stats['seen']} / 上限超過 {stats.get('over', 0)} / 採用 {len(picked)}件"
     )
     return picked
 
@@ -496,15 +497,40 @@ def build_notion_blocks(sections: list[dict], today: date) -> list[dict]:
 
 
 # ── Notion ページ投稿 ────────────────────────────────────
-def post_to_notion(sections: list[dict], today: date) -> str:
-    title = today.strftime("%Y-%m-%d") + " Daily News"
-    blocks = build_notion_blocks(sections, today)
-    chunks = [blocks[i:i + 100] for i in range(0, len(blocks), 100)]
-    headers = {
+def notion_headers() -> dict:
+    return {
         "Authorization": f"Bearer {os.environ['NOTION_TOKEN']}",
         "Content-Type": "application/json",
         "Notion-Version": "2022-06-28",
     }
+
+
+def find_today_page(today: date) -> str | None:
+    """Date が今日のページがすでにあれば URL を返す(1日1ページを守るため)。
+    確認自体に失敗した場合は None を返し、投稿は続行する。"""
+    try:
+        resp = requests.post(
+            f"https://api.notion.com/v1/databases/{NOTION_DATABASE_ID}/query",
+            headers=notion_headers(),
+            json={
+                "filter": {"property": "Date", "date": {"equals": today.isoformat()}},
+                "page_size": 1,
+            },
+            timeout=30,
+        )
+        resp.raise_for_status()
+    except requests.RequestException as e:
+        print(f"  ⚠ 既存ページの確認に失敗(投稿は続行): {e}")
+        return None
+    results = resp.json().get("results", [])
+    return (results[0].get("url") or "(URL不明)") if results else None
+
+
+def post_to_notion(sections: list[dict], today: date) -> str:
+    title = today.strftime("%Y-%m-%d") + " Daily News"
+    blocks = build_notion_blocks(sections, today)
+    chunks = [blocks[i:i + 100] for i in range(0, len(blocks), 100)]
+    headers = notion_headers()
     payload = {
         "parent": {"database_id": NOTION_DATABASE_ID},
         "icon": {"emoji": "📰"},
@@ -619,9 +645,13 @@ def main(argv: list[str] | None = None) -> int:
         print(f"🧪 dry-run: {DRY_RUN_JSON_PATH.name} に出力しました(Notion 投稿・seen 更新なし)")
         return 0
 
-    print("📝 Notion にページ作成中...")
-    page_url = post_to_notion(sections, today)
-    print(f"✅ Notion: {page_url}")
+    existing = find_today_page(today)
+    if existing:
+        print(f"⏭ 今日の Notion ページは作成済みのため投稿をスキップ: {existing}")
+    else:
+        print("📝 Notion にページ作成中...")
+        page_url = post_to_notion(sections, today)
+        print(f"✅ Notion: {page_url}")
 
     # Notion 投稿に成功してから配信済みとして記録する
     for sec in sections:
