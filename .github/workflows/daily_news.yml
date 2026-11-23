@@ -43,7 +43,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add data/seen_urls.json docs/news.json 2>/dev/null || true
+          # 片方が存在しなくても、もう片方はコミットされるように1つずつ追加する
+          for f in data/seen_urls.json docs/news.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if git diff --cached --quiet; then
             echo "変更なし"
             exit 0

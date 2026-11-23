@@ -137,7 +137,43 @@ RSS_SAMPLE = """<?xml version="1.0" encoding="UTF-8"?>
 </channel></rss>""".encode("utf-8")
 
 
+ATOM_SAMPLE = """<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Atom Feed</title><id>tag:x</id><updated>2026-11-23T00:00:00Z</updated>
+<entry><title>Atom記事</title><link rel="alternate" href="https://atom.jp/1"/><id>tag:x:1</id>
+<published>2026-11-23T01:00:00Z</published><updated>2026-11-23T02:00:00Z</updated><summary>要約</summary></entry>
+</feed>""".encode("utf-8")
+
+
+class TitleDedupeTest(unittest.TestCase):
+    def test_source_suffix_removed_only_when_matching(self):
+        self.assertEqual(nf.normalize_title("Big News - Reuters", "Reuters"), nf.normalize_title("Big News"))
+        self.assertNotEqual(nf.normalize_title("特集 - 前編", "ITmedia"), nf.normalize_title("特集 - 後編", "ITmedia"))
+
+
+class NotionBlockTest(unittest.TestCase):
+    def test_no_empty_rich_text(self):
+        arts = [{**art(f"https://a.jp/{i}", f"記事{i}", i), "key": str(i)} for i in (1, 2)]
+        data = nf.merge_summary(arts, {})
+        data["items"][1]["summary"] = ""
+        blocks = nf.build_notion_blocks([{"topic": nf.TOPICS[0], "data": data}], NOW.date())
+
+        def walk(bs):
+            for b in bs:
+                body = b[b["type"]]
+                for rt in body.get("rich_text", []):
+                    yield rt["text"]["content"]
+                yield from walk(body.get("children", []))
+
+        self.assertTrue(all(c for c in walk(blocks)))
+
+
 class RssParseTest(unittest.TestCase):
+    def test_parse_atom(self):
+        entries = nf.parse_feed_entries(ATOM_SAMPLE, "https://atom.jp/feed")
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["url"], "https://atom.jp/1")
+        self.assertEqual(entries[0]["published"], datetime(2026, 11, 23, 1, 0, tzinfo=UTC))
+
     def test_parse(self):
         entries = nf.parse_feed_entries(RSS_SAMPLE, "https://s.jp/feed")
         self.assertEqual(len(entries), 1)

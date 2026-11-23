@@ -147,9 +147,17 @@ def normalize_url(url: str) -> str:
     return urlunsplit(("https", host, path, urlencode(query), ""))
 
 
-def normalize_title(title: str) -> str:
-    """同じ記事が別URLで配信されたときの簡易重複判定用。"""
-    t = re.sub(r"\s+[-|｜]\s+[^-|｜]+$", "", title or "")  # 末尾の「 - 媒体名」を除去
+def normalize_title(title: str, source: str = "") -> str:
+    """同じ記事が別URLで配信されたときの簡易重複判定用。
+    末尾の「 - 媒体名」「 | 媒体名」は、媒体名が source と一致するときだけ除去する
+    (「〇〇 - 前編」「〇〇 - 後編」を同じ記事と誤判定しないため)。"""
+    t = (title or "").strip()
+    if source:
+        for sep in (" - ", " | ", " ｜ "):
+            suffix = f"{sep}{source}"
+            if t.endswith(suffix):
+                t = t[: -len(suffix)]
+                break
     return re.sub(r"[\s\W_]+", "", t).lower()
 
 
@@ -289,7 +297,7 @@ def select_articles(
             stats["old"] += 1
             continue
         key = normalize_url(a["url"])
-        tkey = normalize_title(a["title"])
+        tkey = normalize_title(a["title"], a.get("source", ""))
         if not key or key in used_keys or (tkey and tkey in used_titles):
             stats["dup"] += 1
             continue
@@ -454,10 +462,9 @@ def build_notion_blocks(sections: list[dict], today: date) -> list[dict]:
                 "object": "block",
                 "type": "bulleted_list_item",
                 "bulleted_list_item": {
-                    "rich_text": [
-                        rich_text(it["title_ja"], bold=True, url=it["url"]),
-                        rich_text(f" — {it['summary']}" if it["summary"] else ""),
-                    ]
+                    # 空文字の rich_text 要素は送らない(Notion API に弾かれないように)
+                    "rich_text": [rich_text(it["title_ja"], bold=True, url=it["url"])]
+                    + ([rich_text(f" — {it['summary']}")] if it["summary"] else []),
                 },
             })
         if data["trend"]:
