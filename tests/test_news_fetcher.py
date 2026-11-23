@@ -1,0 +1,245 @@
+"""news_fetcher.py のユニットテスト(ネットワーク・APIキー不要)
+
+実行: python -m unittest discover -s tests -v
+"""
+
+import json
+import sys
+import tempfile
+import unittest
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import news_fetcher as nf  # noqa: E402
+
+UTC = timezone.utc
+NOW = datetime(2026, 11, 24, 7, 0, tzinfo=nf.JST)
+SINCE = NOW - timedelta(hours=nf.LOOKBACK_HOURS)
+
+
+def art(url, title, hours_ago, source="src", lang="ja"):
+    return {
+        "title": title,
+        "description": f"{title} の説明",
+        "url": url,
+        "source": source,
+        "published": NOW - timedelta(hours=hours_ago),
+        "lang": lang,
+    }
+
+
+class NormalizeUrlTest(unittest.TestCase):
+    def test_variants_collapse(self):
+        variants = [
+            "http://www.example.com/news/1/",
+            "https://example.com/news/1",
+            "https://EXAMPLE.com/news/1?utm_source=rss&utm_medium=feed",
+            "https://example.com/news/1#comments",
+            "https://example.com/news/1?ref=rss",
+        ]
+        keys = {nf.normalize_url(u) for u in variants}
+        self.assertEqual(keys, {"https://example.com/news/1"})
+
+    def test_meaningful_query_kept(self):
+        self.assertNotEqual(
+            nf.normalize_url("https://example.com/a?id=1"),
+            nf.normalize_url("https://example.com/a?id=2"),
+        )
+
+
+class SelectArticlesTest(unittest.TestCase):
+    def test_old_duplicate_and_seen_are_dropped(self):
+        today = NOW.date()
+        seen = {nf.normalize_url("https://a.jp/seen"): "2026-11-23"}
+        candidates = [
+            art("https://a.jp/new", "新しい記事", 2),
+            art("http://www.a.jp/new/", "新しい記事(URL違い)", 3),   # URL重複
+            art("https://b.jp/other", "新しい記事", 4),               # 見出し重複
+            art("https://a.jp/old", "古い記事", 80),                   # 72時間超
+            art("https://a.jp/seen", "昨日配信済み", 5),               # 配信済み
+            {**art("https://a.jp/nodate", "日付なし", 1), "published": None},
+        ]
+        stats = {}
+        picked = nf.select_articles(candidates, SINCE, seen, today, set(), set(), stats)
+        self.assertEqual([a["url"] for a in picked], ["https://a.jp/new"])
+        self.assertEqual(stats, {"old": 2, "dup": 2, "seen": 1})
+
+    def test_same_day_rerun_shows_again(self):
+        today = NOW.date()
+        seen = {nf.normalize_url("https://a.jp/today"): today.isoformat()}
+        picked = nf.select_articles([art("https://a.jp/today", "今日の記事", 1)], SINCE, seen, today, set(), set())
+        self.assertEqual(len(picked), 1)
+
+    def test_cross_topic_dedupe(self):
+        keys, titles = set(), set()
+        first = nf.select_articles([art("https://a.jp/x", "共通", 1)], SINCE, {}, NOW.date(), keys, titles)
+        second = nf.select_articles([art("https://a.jp/x/", "共通", 1)], SINCE, {}, NOW.date(), keys, titles)
+        self.assertEqual((len(first), len(second)), (1, 0))
+
+    def test_limit_and_order(self):
+        cands = [art(f"https://a.jp/{i}", f"記事{i}", i) for i in range(1, 20)]
+        picked = nf.select_articles(cands, SINCE, {}, NOW.date(), set(), set())
+        self.assertEqual(len(picked), nf.MAX_ARTICLES_PER_TOPIC)
+        self.assertEqual(picked[0]["url"], "https://a.jp/1")  # 新しい順
+
+
+class OldTopicsDisappearTest(unittest.TestCase):
+    """完了条件「古い話題が消えること」: 同じ記事が翌日以降に出てこない。"""
+
+    def test_two_days(self):
+        day1 = date(2026, 11, 24)
+        day2 = date(2026, 11, 25)
+        since2 = SINCE + timedelta(days=1)
+        a = art("https://a.jp/1", "記事A", 5)
+        b = art("https://a.jp/2", "記事B", 3)
+
+        seen = {}
+        picked1 = nf.select_articles([a, b], SINCE, seen, day1, set(), set())
+        for p in picked1:
+            seen.setdefault(p["key"], day1.isoformat())
+        self.assertEqual(len(picked1), 2)
+
+        # 翌日、A・B はまだ72時間以内だがフィードに残っている。新着は C のみ
+        c = {**art("https://a.jp/3", "記事C", 1), "published": NOW + timedelta(hours=20)}
+        picked2 = nf.select_articles([a, b, c], since2, seen, day2, set(), set())
+        self.assertEqual([p["url"] for p in picked2], ["https://a.jp/3"])
+
+        # さらに翌日、新着がなければカテゴリは空(=非表示)
+        picked3 = nf.select_articles([a, b, c], since2 + timedelta(days=1), {**seen, picked2[0]["key"]: day2.isoformat()},
+                                     date(2026, 11, 26), set(), set())
+        self.assertEqual(picked3, [])
+
+
+class SeenFileTest(unittest.TestCase):
+    def test_retention_and_roundtrip(self):
+        today = date(2026, 11, 24)
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "data" / "seen_urls.json"
+            nf.save_seen(path, {"https://a.jp/new": "2026-11-20", "https://a.jp/old": "2026-11-01"})
+            loaded = nf.load_seen(path, today)
+            self.assertEqual(loaded, {"https://a.jp/new": "2026-11-20"})
+
+    def test_missing_or_broken(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "seen.json"
+            self.assertEqual(nf.load_seen(path, date.today()), {})
+            path.write_text("{broken", encoding="utf-8")
+            self.assertEqual(nf.load_seen(path, date.today()), {})
+
+
+RSS_SAMPLE = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Sample Feed</title><link>https://s.jp</link><description>d</description>
+<item><title>RSS記事1</title><link>https://s.jp/1</link><description>&lt;p&gt;本文&amp;amp;説明&lt;/p&gt;</description>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0900</pubDate></item>
+<item><title>日付なし</title><link>https://s.jp/2</link></item>
+</channel></rss>""".encode("utf-8")
+
+
+ATOM_SAMPLE = """<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Atom Feed</title><id>tag:x</id><updated>2026-11-23T00:00:00Z</updated>
+<entry><title>Atom記事</title><link rel="alternate" href="https://atom.jp/1"/><id>tag:x:1</id>
+<published>2026-11-23T01:00:00Z</published><updated>2026-11-23T02:00:00Z</updated><summary>要約</summary></entry>
+</feed>""".encode("utf-8")
+
+
+class TitleDedupeTest(unittest.TestCase):
+    def test_source_suffix_removed_only_when_matching(self):
+        self.assertEqual(nf.normalize_title("Big News - Reuters", "Reuters"), nf.normalize_title("Big News"))
+        self.assertNotEqual(nf.normalize_title("特集 - 前編", "ITmedia"), nf.normalize_title("特集 - 後編", "ITmedia"))
+
+
+class NotionBlockTest(unittest.TestCase):
+    def test_no_empty_rich_text(self):
+        arts = [{**art(f"https://a.jp/{i}", f"記事{i}", i), "key": str(i)} for i in (1, 2)]
+        data = nf.merge_summary(arts, {})
+        data["items"][1]["summary"] = ""
+        blocks = nf.build_notion_blocks([{"topic": nf.TOPICS[0], "data": data}], NOW.date())
+
+        def walk(bs):
+            for b in bs:
+                body = b[b["type"]]
+                for rt in body.get("rich_text", []):
+                    yield rt["text"]["content"]
+                yield from walk(body.get("children", []))
+
+        self.assertTrue(all(c for c in walk(blocks)))
+
+
+class RssParseTest(unittest.TestCase):
+    def test_parse_atom(self):
+        entries = nf.parse_feed_entries(ATOM_SAMPLE, "https://atom.jp/feed")
+        self.assertEqual(len(entries), 1)
+        self.assertEqual(entries[0]["url"], "https://atom.jp/1")
+        self.assertEqual(entries[0]["published"], datetime(2026, 11, 23, 1, 0, tzinfo=UTC))
+
+    def test_parse(self):
+        entries = nf.parse_feed_entries(RSS_SAMPLE, "https://s.jp/feed")
+        self.assertEqual(len(entries), 1)
+        e = entries[0]
+        self.assertEqual(e["title"], "RSS記事1")
+        self.assertEqual(e["source"], "Sample Feed")
+        self.assertEqual(e["description"], "本文&説明")
+        self.assertEqual(e["published"], datetime(2026, 11, 22, 23, 0, tzinfo=UTC))
+
+
+class SummaryAndOutputTest(unittest.TestCase):
+    def setUp(self):
+        self.articles = [
+            {**art("https://a.jp/1", "Title one", 1, lang="en"), "key": "k1"},
+            {**art("https://a.jp/2", "記事2", 2), "key": "k2"},
+        ]
+        self.topic = nf.TOPICS[0]
+
+    def test_merge_summary(self):
+        data = nf.merge_summary(self.articles, {
+            "top_index": 2, "top_title": "トップ", "top_body": "本文", "trend": "傾向",
+            "items": [{"index": 1, "title_ja": "記事1", "summary": "要約1"}],
+        })
+        self.assertEqual(data["top_index"], 2)
+        self.assertEqual(data["items"][0]["title_ja"], "記事1")
+        self.assertEqual(data["items"][1]["title_ja"], "記事2")  # 欠けた分は元の見出し
+
+    def test_merge_summary_fallback(self):
+        data = nf.merge_summary(self.articles, {"top_index": 99})
+        self.assertEqual(data["top_index"], 1)
+        self.assertEqual(data["top_title"], "Title one")
+
+    def test_claude_failure_does_not_crash(self):
+        client = mock.Mock()
+        client.messages.create.side_effect = RuntimeError("boom")
+        data = nf.summarize_with_claude(client, self.topic, self.articles)
+        self.assertEqual(len(data["items"]), 2)
+        self.assertEqual(client.messages.create.call_count, 2)
+
+    def test_claude_json_with_noise(self):
+        client = mock.Mock()
+        payload = {"top_index": 1, "top_title": "T", "top_body": "B", "trend": "R",
+                   "items": [{"index": 1, "title_ja": "一", "summary": "s1"},
+                             {"index": 2, "title_ja": "二", "summary": "s2"}]}
+        client.messages.create.return_value.content = [mock.Mock(text="```json\n" + json.dumps(payload) + "\n```")]
+        data = nf.summarize_with_claude(client, self.topic, self.articles)
+        self.assertEqual([i["title_ja"] for i in data["items"]], ["一", "二"])
+
+    def test_outputs(self):
+        data = nf.merge_summary(self.articles, {})
+        sections = [{"topic": self.topic, "data": data}]
+        blocks = nf.build_notion_blocks(sections, NOW.date())
+        self.assertLessEqual(len(blocks), 100)
+        self.assertEqual(blocks[0]["type"], "callout")
+        news = nf.build_news_json(sections, NOW.date(), NOW)
+        json.dumps(news, ensure_ascii=False)  # シリアライズできること
+        self.assertEqual(news["date"], "2026-11-24")
+        self.assertEqual(news["categories"][0]["id"], "tech")
+        self.assertEqual(news["categories"][0]["items"][0]["published_at"], "2026-11-24T06:00+09:00")
+
+
+class JstTest(unittest.TestCase):
+    def test_today_is_jst_at_utc_22(self):
+        fake_utc = datetime(2026, 11, 23, 22, 0, tzinfo=UTC)  # = JST 11/24 07:00
+        self.assertEqual(fake_utc.astimezone(nf.JST).date(), date(2026, 11, 24))
+
+
+if __name__ == "__main__":
+    unittest.main()
