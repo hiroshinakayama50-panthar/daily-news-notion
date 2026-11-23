@@ -235,6 +235,35 @@ class SummaryAndOutputTest(unittest.TestCase):
         self.assertEqual(news["categories"][0]["items"][0]["published_at"], "2026-11-24T06:00+09:00")
 
 
+class FindTodayPageTest(unittest.TestCase):
+    def setUp(self):
+        self.env = mock.patch.dict("os.environ", {"NOTION_TOKEN": "x"})
+        self.env.start()
+
+    def tearDown(self):
+        self.env.stop()
+
+    def _resp(self, results):
+        r = mock.Mock()
+        r.raise_for_status.return_value = None
+        r.json.return_value = {"results": results}
+        return r
+
+    def test_found(self):
+        with mock.patch.object(nf.requests, "post", return_value=self._resp([{"url": "https://notion.so/p"}])) as post:
+            self.assertEqual(nf.find_today_page(date(2026, 11, 24)), "https://notion.so/p")
+        body = post.call_args.kwargs["json"]
+        self.assertEqual(body["filter"], {"property": "Date", "date": {"equals": "2026-11-24"}})
+
+    def test_not_found(self):
+        with mock.patch.object(nf.requests, "post", return_value=self._resp([])):
+            self.assertIsNone(nf.find_today_page(date(2026, 11, 24)))
+
+    def test_error_means_continue(self):
+        with mock.patch.object(nf.requests, "post", side_effect=nf.requests.ConnectionError("x")):
+            self.assertIsNone(nf.find_today_page(date(2026, 11, 24)))
+
+
 class JstTest(unittest.TestCase):
     def test_today_is_jst_at_utc_22(self):
         fake_utc = datetime(2026, 11, 23, 22, 0, tzinfo=UTC)  # = JST 11/24 07:00
