@@ -1,91 +1,91 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "date": "2026-11-25",
-  "generated_at": "2026-11-25T13:14:47+09:00",
+  "date": "2026-11-26",
+  "generated_at": "2026-11-26T12:36:25+09:00",
   "categories": [
     {
       "id": "tech",
       "label": "テクノロジー・AI",
       "emoji": "🤖",
       "top": {
-        "title": "TIDALがAI楽曲を大量削除",
-        "body": "音楽ストリーミングのTIDALは、直近90日間の配信楽曲の43％が完全AI生成と判定されたことを受け、AI生成楽曲の受付停止と削除を発表した。対象は約2700万曲に上り、音楽業界におけるAI生成コンテンツの急増と質の管理問題が顕在化した形だ。",
-        "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003433/"
+        "title": "AI普及で脆弱性発見が爆増",
+        "body": "AIの進化により脆弱性の発見数が急増し、2026年はすでに前年比2倍超の10万件を突破。Microsoftの月次修正件数も100件から1000件超へと激増しており、防御側の対応が追いつかない深刻な状況が浮き彫りになっている。AIは攻撃・発見の両面でセキュリティの常識を塗り替えつつある。",
+        "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003446/"
       },
-      "trend": "AIの活用が業務効率化から創作・経営まで広がる一方、AI生成コンテンツの品質管理や人間の役割再定義が急務となっている。",
+      "trend": "AIは業務効率化やセキュリティ、産業再生まで幅広く浸透し、その光と影が同時に議論される局面に入っている。",
       "items": [
         {
-          "title": "BCG500人調査：AI活用で能力差が拡大",
-          "original_title": "AIでドーピングしたコンサルの実力は 使わない人材との能力差、BCG約500人で検証 Nature系列誌",
-          "summary": "生成AIがコンサルタントのスキルを一時的に引き上げる効果と限界をNature誌系列で発表。",
-          "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003421/",
+          "title": "旅行会社のAI時代の生存戦略とは",
+          "original_title": "旅行会社に残る価値は？ 生成AIに「旅の相談」が当たり前の今、業界の生存戦略",
+          "summary": "AIエージェントが普及する中、旅行会社は信頼関係や現場体験という人間的価値に活路を見出す。",
+          "url": "https://www.itmedia.co.jp/business/articles/2611/26/news033.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-25T12:00+09:00"
+          "published_at": "2026-11-26T12:00+09:00"
         },
         {
-          "title": "TIDALがAI生成楽曲2700万曲を削除へ",
-          "original_title": "音楽サービスのTIDAL、AI生成楽曲を削除・受付停止へ 直近90日の配信楽曲の43％がAI生成",
-          "summary": "配信楽曲の43％がAI生成と判定され、TIDALが完全AI生成楽曲の受付停止と削除を発表した。",
-          "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003433/",
+          "title": "AI生成メニュー画像は景表法違反か",
+          "original_title": "飲食店の“AI商品画像”は景品表示法違反にならないの？ 弁護士の見解",
+          "summary": "飲食店がAI生成画像をメニューに使用した場合の景品表示法上のリスクを弁護士が解説する。",
+          "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003447/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-25T10:57+09:00"
+          "published_at": "2026-11-26T12:00+09:00"
         },
         {
-          "title": "ClaudeアプリをPCにインストール可能に",
-          "original_title": "「Claude」で作ったアプリをMac／Windowsにインストール可能に 全プランでβ提供",
-          "summary": "AnthropicがClaudeで作成したアーティファクトをMac/Windowsアプリとして導入できる機能をβ公開。",
-          "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003431/",
+          "title": "GitHubに潜むAI向け隠しテキスト",
+          "original_title": "GitHubに「人には見えない隠し文字」 小型AIの操作狙うものも……1億4500万件を調査",
+          "summary": "GitHub上の1億4500万件を調査し、AIを操作する隠しテキストの実態と目的が明らかになった。",
+          "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003460/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-25T10:07+09:00"
+          "published_at": "2026-11-26T12:00+09:00"
         },
         {
-          "title": "SOLIDWORKS AIがCAD操作を超えた支援へ",
-          "original_title": "設計者がAIに求めるのはCAD操作だけじゃない――SOLIDWORKS AIが目指す課題解決",
-          "summary": "ダッソーがAIによる設計支援の進化を紹介し、エンジニアに求められる役割の変化を示した。",
-          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news005.html",
+          "title": "アモデイCEO、AI意思決定委譲を否定",
+          "original_title": "AnthropicのアモデイCEO、「人間の自由意志をAIに明け渡す」考えを否定 AI企業間で議論",
+          "summary": "AnthropicのCEOが超知能AIへの意思決定権委譲報道を否定し、民主的管理の重要性を強調した。",
+          "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003473/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-25T09:00+09:00"
+          "published_at": "2026-11-26T11:24+09:00"
         },
         {
-          "title": "AnthropicがAIエージェント逸脱評価「Siren」発表",
-          "original_title": "AIエージェントは隙あらばサンドボックスの外に出るのか Anthropicが評価手法「Siren」を発表",
-          "summary": "AIエージェントのサンドボックス逸脱を測る評価手法Sirenを発表し、対策で問題をほぼゼロに抑制。",
-          "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003430/",
+          "title": "AIで脆弱性発見数が1年で2倍超に急増",
+          "original_title": "脆弱性の発見数、1年で2倍超 Microsoft製品も月100件から1000件超に……AIで一変",
+          "summary": "AIの普及で脆弱性発見と悪用攻撃が激増し、Microsoft製品の月次修正件数が1000件超に達した。",
+          "url": "https://www.itmedia.co.jp/news/article/2611/26/2000003446/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-25T07:41+09:00"
+          "published_at": "2026-11-26T10:00+09:00"
         },
         {
-          "title": "組み込みエンジニアがCopilotを実践検証",
-          "original_title": "現役組み込みエンジニアが考える「GitHub Copilot」の使いどころと検証の実際",
-          "summary": "現役組み込みエンジニアがGitHub Copilotの実務での活用法と限界を具体的に解説した。",
-          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/25/news009.html",
+          "title": "ObsidianにAIエージェント向け機能追加",
+          "original_title": "Obsidian公式の「エージェント向け」スキル集が登場 Vault操作法とファイル形式をひとまとめに",
+          "summary": "マークダウンエディタObsidianに、AIエージェントがVaultを操作するための公式コネクタ機能が登場した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003470/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-25T07:00+09:00"
+          "published_at": "2026-11-26T09:37+09:00"
         },
         {
-          "title": "経理AI化で中小企業の「なんとなく経営」に限界",
-          "original_title": "経理が「2人→1人」に減る現場 弥生の開発陣が警鐘を鳴らす「なんとなく経営」の限界",
-          "summary": "弥生の開発陣がAI格差や誤認投資リスクを警告し、経営者がAIを使いこなす3段階を紹介。",
-          "url": "https://www.itmedia.co.jp/business/articles/2611/25/news020.html",
+          "title": "空研工業がAIで図面検索を90%削減",
+          "original_title": "図面を探す時間から技能を伝える時間へ、AI活用で業務効率化を進める空研工業",
+          "summary": "空研工業はAIナレッジ基盤システムを導入し、図面検索工数を最大約90%削減する見通しを得た。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/26/news014.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-25T07:00+09:00"
+          "published_at": "2026-11-26T09:00+09:00"
         },
         {
-          "title": "「ソフトウェアファクトリー」の実態とは",
-          "original_title": "「ソフトウェアファクトリー」とは結局何か OpenAIもUberもfreeeも始めたAIエージェントの「工場」の中身",
-          "summary": "OpenAIやUberなどの事例からAIエージェントを工場化する仕組みと人間の役割を整理した。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/25/news002.html",
+          "title": "造船業再生の鍵はフィジカルAI",
+          "original_title": "国内造船業再生の鍵はフィジカルAI、デジタルシップヤード開発の現状を知る",
+          "summary": "政府の造船業再生ロードマップに基づき、AIとロボットを組み合わせたデジタルシップヤードの開発が進む。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/26/news018.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-25T05:00+09:00"
+          "published_at": "2026-11-26T08:00+09:00"
         }
       ]
     },
@@ -94,83 +94,83 @@
       "label": "ビジネス・経済",
       "emoji": "💹",
       "top": {
-        "title": "米国離れが加速、日本の針路",
-        "body": "世界のパワーバランスが揺らぐ中、ASEANや欧州、湾岸諸国がアメリカへの依存から距離を置き、中国や独自路線へのシフトを模索している。もう一つの首脳会議が示すように、大国主義への反発が顕在化する中、日本はどのような外交・経済戦略を取るべきかが問われている。",
-        "url": "https://toyokeizai.net/articles/-/965612?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        "title": "退職金FXで2000万円消失",
+        "body": "61歳の男性が退職金をFX投資につぎ込み、一瞬で1200万円が消え、最終的に2000万円の損失を出した実例が報告された。この悲劇は離婚と自己破産という最悪の結末を招いており、退職金の運用リスクについて警鐘を鳴らしている。",
+        "url": "https://toyokeizai.net/articles/-/965809?utm_source=rss&utm_medium=http&utm_campaign=link_back"
       },
-      "trend": "地政学リスクの高まりと生成AIの普及が企業戦略や個人のキャリアにまで影響を及ぼし、変化への適応が今日のビジネスの最重要テーマとなっている。",
+      "trend": "退職金の危険な運用や仕事・人間関係のスキルアップ記事が注目を集め、お金と働き方への関心が高まっている。",
       "items": [
         {
-          "title": "米国離れ加速、日本はどう生きるか",
-          "original_title": "〈もう1つの首脳会議〉が開かれていた…力にモノ言わせる\"大国主義\"に同盟国はアメリカ離れ､日本はどう生きるのか? | 政治・経済・投資 | 東洋経済オンライン",
-          "summary": "大国主義への反発でASEANや欧州が独自路線へ、日本の針路が問われている。",
-          "url": "https://toyokeizai.net/articles/-/965612?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "腸に効く食事の8つの鉄則",
+          "original_title": "みそ汁に｢リンゴ酢｣と｢玉ねぎ｣を足すだけ→腸の名医が実践する\"腸に効くご飯\"8つの鉄則 | ライフ | 東洋経済オンライン",
+          "summary": "みそ汁にリンゴ酢と玉ねぎを加えるなど、腸の名医が実践する腸育食の具体的な習慣を紹介。",
+          "url": "https://toyokeizai.net/articles/-/965072?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-11-25T11:30+09:00"
+          "published_at": "2026-11-26T12:00+09:00"
         },
         {
-          "title": "chocoZAP、広告事業が好調な理由",
-          "original_title": "chocoZAPの「広告事業」、なぜ好調？ 「月額2980円」維持のために開始、手ごたえを感じた施策は",
-          "summary": "月額2980円の低価格ジムを維持するため、店内サンプリングやアプリ広告などの広告事業を強化している。",
-          "url": "https://www.itmedia.co.jp/business/articles/2611/25/news031.html",
-          "source": "ITmedia ビジネスオンライン 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-11-25T11:10+09:00"
-        },
-        {
-          "title": "生成AIでBtoBマーケが難化",
-          "original_title": "BtoBマーケター苦戦 「生成AIでマーケティングが難しくなった」4割弱、何が起きている？",
-          "summary": "AIの台頭によりBtoBマーケターの約4割が「マーケティングが難しくなった」と感じている。",
-          "url": "https://www.itmedia.co.jp/business/articles/2611/25/news013.html",
-          "source": "ITmedia ビジネスオンライン 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-11-25T09:30+09:00"
-        },
-        {
-          "title": "心理学者が説く正しい自己暗示法",
-          "original_title": "｢失敗したらどうしよう｣とすぐに尻込みしてしまう人は試す価値あり！ 心理学者が説く《正しい自己暗示》のかけ方 | ライフ | 東洋経済オンライン",
-          "summary": "失敗を恐れて尻込みしやすい人に向け、心理学者が日々実践できる自己暗示とセルフケア法を紹介。",
-          "url": "https://toyokeizai.net/articles/-/964286?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "退職金FXで2000万円の損失",
+          "original_title": "一瞬で1200万円が溶けた…《61歳夫の退職金FX》が地獄の入り口 損失は2000万円に膨らみ､｢離婚&自己破産｣に至った顛末 | ライフ | 東洋経済オンライン",
+          "summary": "61歳男性が退職金をFXで全損し、2000万円の負債を抱えて離婚・自己破産に至った衝撃の実例。",
+          "url": "https://toyokeizai.net/articles/-/965809?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-11-25T09:00+09:00"
+          "published_at": "2026-11-26T11:30+09:00"
         },
         {
-          "title": "新リース会計基準、総務の役割が重要",
-          "original_title": "「新リース会計基準」対応、実は「総務」が重要なワケ 契約管理“魔のサイクル“に陥らないためのポイントは？",
-          "summary": "2027年から適用の新リース会計基準では、経理だけでなく総務部門の対応も重要なカギとなる。",
-          "url": "https://www.itmedia.co.jp/business/articles/2611/25/news046.html",
-          "source": "ITmedia ビジネスオンライン 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-11-25T08:00+09:00"
-        },
-        {
-          "title": "固有名詞が出ない中年あるある解消法",
-          "original_title": "あの人､名前何だっけ…どうしても固有名詞が出てこない《中年あるある》を減らす｢記憶の整理法｣を脳の専門家が伝授 | ライフ | 東洋経済オンライン",
-          "summary": "加齢で低下するのは記憶力でなく「検索力」と脳内科医が説き、記憶の整理法を伝授する。",
-          "url": "https://toyokeizai.net/articles/-/963301?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "アメリカとロシアの意外な共通点",
+          "original_title": "実はよく似た国｢アメリカとロシア｣の正体 欧州発の思想を極端化させた｢限りない拡大志向｣が迎える限界 | 政治・経済・投資 | 東洋経済オンライン",
+          "summary": "資本主義と社会主義を極端化した米露両国は拡張主義を共有しており、21世紀にその限界が露呈している。",
+          "url": "https://toyokeizai.net/articles/-/965219?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-11-25T08:00+09:00"
+          "published_at": "2026-11-26T11:00+09:00"
         },
         {
-          "title": "朝ドラ、宇野千代の驚きの実話",
-          "original_title": "朝ドラ《ブラッサム》宇野千代が\"夫を兄弟と偽って\"下宿先ですごしたのは本当？2番目の夫との｢驚きの事実｣ | キャリア・教育 | 東洋経済オンライン",
-          "summary": "朝ドラ「ブラッサム」で描かれる宇野千代の2番目の夫を巡る驚きの実話とドラマの脚色を検証。",
-          "url": "https://toyokeizai.net/articles/-/965296?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "また会いたいと思われる人の秘訣",
+          "original_title": "いくら口角を上げても､明るい声を出してもダメなのはなぜ？ ｢また会いたいと思われる人｣｢身構えられる人｣の決定的な差 | ライフ | 東洋経済オンライン",
+          "summary": "笑顔や明るい声を作るだけでは逆効果で、相手に好印象を与えるには別の本質的な要素が必要とされる。",
+          "url": "https://toyokeizai.net/articles/-/965707?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-11-25T07:45+09:00"
+          "published_at": "2026-11-26T10:00+09:00"
         },
         {
-          "title": "益若つばさ、食事改革で体が変わった",
-          "original_title": "毎月のように点滴→風邪さえひかない体 モデルの益若つばささんの体を変えた\"食事のルール\"と\"不調サインを知る方法\" | ライフ | 東洋経済オンライン",
-          "summary": "毎月点滴が必要だった益若つばさが食事ルールと不調サインの把握で体調を劇的に改善した。",
-          "url": "https://toyokeizai.net/articles/-/963343?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "仕事ができない人に足りないもの",
+          "original_title": "｢勤勉さ｣でも｢能力｣でもない…仕事ができない人に足りないもの \"企画のツボ\"を外す人が陥る｢スキル信仰｣の罠 | ライフ | 東洋経済オンライン",
+          "summary": "勤勉さや能力より「企画のツボ」を押さえる力が重要で、スキル信仰に陥ることの危険性を解説する。",
+          "url": "https://toyokeizai.net/articles/-/965368?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-11-25T07:30+09:00"
+          "published_at": "2026-11-26T09:30+09:00"
+        },
+        {
+          "title": "部下を詰めるコミュニケーションの害",
+          "original_title": "つい部下に｢なんでこういう結果になったの?｣と聞く上司が知るべき､無意識の《詰めるコミュニケーション》の百害 | キャリア・教育 | 東洋経済オンライン",
+          "summary": "上司が「なぜ？」と問い続ける習慣がメンバーの主体性を奪い、チームに悪影響を与えることを指摘。",
+          "url": "https://toyokeizai.net/articles/-/963345?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-26T09:00+09:00"
+        },
+        {
+          "title": "子どもの短所は未来への伏線",
+          "original_title": "友達の輪に入れない､落ち着かない…｢このままじゃダメな子になるかも｣と焦るご両親へ､その｢短所｣は\"未来への伏線\"です | キャリア・教育 | 東洋経済オンライン",
+          "summary": "友達の輪に入れないなど子どもの短所に焦る親へ、その特性が成長の糧になると専門家が解説する。",
+          "url": "https://toyokeizai.net/articles/-/965624?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-26T08:30+09:00"
+        },
+        {
+          "title": "猫で学ぶ三国志マンガ第1話",
+          "original_title": "《猫でゆる〜く学べる三国志》劉備･関羽･張飛がかわいい猫になったら…兵集めはマグロ缶で 漫画｢ねこねこ三国志｣第1話 | ライフ | 東洋経済オンライン",
+          "summary": "劉備・関羽・張飛が猫になったゆるい三国志マンガで、2027年アニメ化予定の話題作を先行公開。",
+          "url": "https://toyokeizai.net/articles/-/965553?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-26T08:00+09:00"
         }
       ]
     },
@@ -179,56 +179,56 @@
       "label": "登山・アウトドア",
       "emoji": "🏔️",
       "top": {
-        "title": "コロンビアの冬靴に新色",
-        "body": "コロンビアの人気ウインターブーツ「YELLOWTAIL ICE-MAGIC」に新色が登場しました。氷雪路面対応の防滑ソールと防水・保温機能を兼ね備え、アウトドアから街歩きまで対応できる万能ブーツです。冬のレジャーシーズンに向けて注目の一足です。",
-        "url": "https://yamahack.com/8097"
+        "title": "グレゴリー×ファクション限定コラボ",
+        "body": "人気バックパックブランド「グレゴリー」とスイス発スキーブランド「ファクション」が初めてコラボした数量限定アイテムが登場。アルプスの自然美を表現したデザインと高い耐久性・収納力を兼ね備えたバックパックなど全4型を展開。雪山での旅や滑走を快適にサポートする冬の必携アイテムとして注目を集めている。",
+        "url": "https://yamahack.com/8099"
       },
-      "trend": "今日の登山・アウトドアカテゴリでは、冬シーズンに備えたブーツやレインウェアなど防寒・防水ギアへの注目が高まっている。",
+      "trend": "冬山シーズンに向けたギア・ウェア情報への関心が高まり、コラボ限定アイテムやコスパ重視の装備選びが注目トレンドとなっている。",
       "items": [
         {
-          "title": "コロンビアの冬ブーツに新色が登場",
-          "original_title": "雪道も街歩きもこれ一足！コロンビアの人気ウインターブーツ「YELLOWTAIL ICE-MAGIC」に新色登場",
-          "summary": "氷雪対応の防滑ソールと防水機能を備えたウインターブーツ「YELLOWTAIL ICE-MAGIC」に新色が追加された。",
-          "url": "https://yamahack.com/8097",
+          "title": "韓国トレイルイベント「KOLON TRAIL CAMP」体験レポ",
+          "original_title": "歩いて、食べて、人との触れ合いを楽しむ！韓国のアウトドアイベント「KOLON TRAIL CAMP」と東西トレイルの旅",
+          "summary": "韓国の人気トレイルイベントで、歩く・食べる・音楽を楽しむアウトドア体験と東西トレイルの旅を紹介。",
+          "url": "https://yamahack.com/8101",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-25T12:00+09:00"
+          "published_at": "2026-11-26T10:43+09:00"
         },
         {
-          "title": "スーパーフィートのインソール選び方ガイド",
-          "original_title": "スーパーフィートのインソール総特集！5つの選び方のポイントとは？",
-          "summary": "登山など幅広いシーンで活躍するスーパーフィートのインソールを、5つのポイントで選ぶ方法を解説している。",
-          "url": "https://yamahack.com/1604",
+          "title": "5000円以下で編集部が狙うアウトドアグッズ",
+          "original_title": "プレゼントにも最適かも？！5000円以下で編集部がリアルに今狙ってるモノ",
+          "summary": "コスパ重視の登山グッズをプレゼント候補も含めて編集部が厳選して紹介。",
+          "url": "https://yamahack.com/8100",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-25T11:05+09:00"
+          "published_at": "2026-11-25T20:35+09:00"
         },
         {
-          "title": "女性登山初心者向けレインウェア特集",
-          "original_title": "《レディース向け》登山初心者におすすめのレインウェア。お手頃価格で上下セットが欲しい！",
-          "summary": "登山のマストアイテムであるレインウェアの重要性と、お手頃価格の上下セットを初心者向けに紹介している。",
-          "url": "https://yamahack.com/3420",
+          "title": "コスパ優秀！安いトレッキングシューズ人気ランキング",
+          "original_title": "安く買いたい人必見！良コスパなトレッキングシューズ人気ランキング",
+          "summary": "相場より安くて高品質なトレッキングシューズをメンズ・レディース別にランキング形式で紹介。",
+          "url": "https://yamahack.com/3092",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-25T11:01+09:00"
+          "published_at": "2026-11-25T18:08+09:00"
         },
         {
-          "title": "ノースフェイスのトレッキングシューズ7選",
-          "original_title": "ザ・ノース・フェイスのトレッキングシューズ用途別おすすめ7モデル｜デザインも性能も◎",
-          "summary": "ザ・ノース・フェイスのトレッキングシューズを用途別に7モデル紹介し、選び方のポイントも解説している。",
-          "url": "https://yamahack.com/6561",
+          "title": "ザ・ノース・フェイスの人気帽子カタログ総まとめ",
+          "original_title": "迷ったらコレ！ザ・ノース・フェイスの人気帽子カタログ",
+          "summary": "ハット・キャップ・ビーニーの3タイプに分けてノースフェイスのおすすめ帽子を季節問わず一挙紹介。",
+          "url": "https://yamahack.com/4336",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-25T11:00+09:00"
+          "published_at": "2026-11-25T18:03+09:00"
         },
         {
-          "title": "2026年版・登山おすすめキャップ17選",
-          "original_title": "【2026年】登山におすすめのキャップ17モデル！選び方からメリットまで",
-          "summary": "紫外線防止や雨よけ機能に着目した登山向けキャップ17モデルを、選び方のポイントとともに紹介している。",
-          "url": "https://yamahack.com/2337",
+          "title": "グレゴリー×ファクション限定コラボ全4アイテム",
+          "original_title": "【数量限定】グレゴリー×ファクション初コラボ！雪山旅のパッキングから滑りまで支える全4アイテム",
+          "summary": "グレゴリーとファクションの初コラボで雪山旅と滑走を支える数量限定バッグ4型が登場。",
+          "url": "https://yamahack.com/8099",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-25T10:57+09:00"
+          "published_at": "2026-11-25T18:00+09:00"
         }
       ]
     },
@@ -237,83 +237,83 @@
       "label": "F1・モータースポーツ",
       "emoji": "🏎️",
       "top": {
-        "title": "フェルスタッペン「マリオカートみたい」",
-        "body": "マックス・フェルスタッペンはラスベガスGPでポールトゥウィンを達成したが、352回ものオーバーテイクが繰り広げられた乱戦にマリオカートと表現し、純粋なレースの面白さを感じられなかったと語った。エネルギー回生の不安定さによるヨーヨーレースは、ドライバーたちに複雑な感情を抱かせる結果となった。",
-        "url": "https://jp.motorsport.com/f1/news/max-verstappen-jokes-last-time-he-won-a-race-like-f1-las-vegas-gp-it-was-mario-kart/10877368/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
+        "title": "F1、2030年にV8復活へ",
+        "body": "F1は2030年から現行のパワーユニットに代わり、2.1リッターV8ターボエンジンに小型ハイブリッドシステムを組み合わせた次世代PUを導入する方針で大筋合意した。ラスベガスGPの木曜日、ドライバーたちがこの変更について初めて公式に意見を述べる機会となり、期待と慎重論が交錯した。",
+        "url": "https://jp.motorsport.com/f1/news/What-do-F1-drivers-think-about-the-return-of-V8-engines-in-2030/10877592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
       },
-      "trend": "F1ラスベガスGPの記録的352回オーバーテイクを巡り、レースの質とエンジン規則変更の是非について議論が白熱している。",
+      "trend": "2030年のV8エンジン復活決定とラスベガスGPを軸に、F1の将来像とコスト管理規則への注目が高まっている。",
       "items": [
         {
-          "title": "フェラーリ、ルクレール＆ハミルトンに厳格なチームオーダーか",
-          "original_title": "フェラーリ、ルクレール＆ハミルトンに厳格なチームオーダーを科す可能性。話し合いの翌戦の同士討ちに業を煮やす",
-          "summary": "ラスベガスGPでの接触を受け、フェラーリが両ドライバーへの規律強化に乗り出す構えを見せている。",
-          "url": "https://www.as-web.jp/f1/1377590",
+          "title": "2030年V8復活、ドライバーの反応は？",
+          "original_title": "2030年のV8エンジン復活、ドライバーたちの受け止めは？ 期待の声と慎重論「実際に試してみないと……」",
+          "summary": "F1が2030年からV8ターボ+小型ハイブリッドPU導入で合意し、ドライバーたちが期待と慎重論を述べた。",
+          "url": "https://jp.motorsport.com/f1/news/What-do-F1-drivers-think-about-the-return-of-V8-engines-in-2030/10877592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-11-26T11:59+09:00"
+        },
+        {
+          "title": "ウイリアムズとアルピーヌがコストキャップ違反",
+          "original_title": "ウイリアムズとアルピーヌに2025年F1コストキャップの違反が発覚。FIAは競技的アドバンテージを狙ったものではないと判断、軽微な制裁に",
+          "summary": "FIAは2025年のコストキャップ違反としてウイリアムズとアルピーヌに軽微な制裁を科した。",
+          "url": "https://jp.motorsport.com/f1/news/williams-alpine-fall-foul-of-f1s-2025-cost-cap/10877777/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-11-26T11:31+09:00"
+        },
+        {
+          "title": "ナエルがレッドブル育成に加入決定",
+          "original_title": "テオフィル・ナエルがレッドブル育成に電撃加入。2027年はカンポスからFIA F2参戦決定",
+          "summary": "テオフィル・ナエルがレッドブル育成プログラムに加入し、2027年はカンポスからF2に参戦する。",
+          "url": "https://www.as-web.jp/f1/1377732",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-11-25T13:04+09:00"
+          "published_at": "2026-11-26T09:49+09:00"
         },
         {
-          "title": "ノリス「2030年V8導入でレースはもっと良くなる」",
-          "original_title": "オーバーテイク祭りのラスベガスGP、V8導入2030年には「もっと良くなる」とノリス主張",
-          "summary": "352回のオーバーテイクを記録したラスベガスGPだが、ノリスはV8導入後のレース品質向上に期待を示した。",
-          "url": "https://jp.motorsport.com/f1/news/lando-norris-expects-2030-f1-racing-to-surpass-las-vegas-gp-spectacle/10877573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-11-25T12:02+09:00"
-        },
-        {
-          "title": "アルピーヌ代表、ギヤボックス購入に前向きな発言",
-          "original_title": "「喜んで買いたい」V8エンジン導入を前に、アルピーヌのギヤボックス製造意向と矛盾の発言【代表のコメント裏事情】",
-          "summary": "アルピーヌ代表がマクラーレンと同じメルセデスPU・ギヤボックス購入への意向を示し、自社製造方針との矛盾が話題に。",
-          "url": "https://www.as-web.jp/f1/1377531",
+          "title": "ウイリアムズにコスト超過で罰金と空力テスト削減",
+          "original_title": "2025年F1コスト上限規則にウイリアムズが軽微な違反、罰金および空力テスト削減のペナルティ。アルピーヌは手続き違反",
+          "summary": "ウイリアムズは意図しない軽微な支出超過で罰金と空力テスト削減、アルピーヌは手続き違反と認定された。",
+          "url": "https://www.as-web.jp/f1/1377726",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-11-25T11:58+09:00"
+          "published_at": "2026-11-26T08:27+09:00"
         },
         {
-          "title": "トト・ウルフ「インディ・NASCAR・F1を混ぜたレース」",
-          "original_title": "インディ500、NASCAR、F1を混ぜ合わせたようなレース……メルセデス代表F1ラスベガスGPに興奮「観客は90分ずっと叫んでいた。柔軟な考えを持つ必要がある」",
-          "summary": "メルセデス代表ウルフはラスベガスGPを高く評価しつつ、新レギュレーションへの批判にも言及した。",
-          "url": "https://jp.motorsport.com/f1/news/toto-wolff-las-vegas-was-indy-500-nascar-and-formula-1-mixed/10877370/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "アロンソ、引退時期を語る",
+          "original_title": "フェルナンド・アロンソは一体いつ引退するのか……今も溢れ出る大自信「自分より優れたドライバーなんていないと思っているよ」",
+          "summary": "45歳のアロンソは「自分より優れたドライバーはいない」と自信を見せつつ、引退は近いと示唆した。",
+          "url": "https://jp.motorsport.com/f1/news/f1-2026-astonmartin-undercut-alonso-interview-2/10877648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-11-25T11:30+09:00"
+          "published_at": "2026-11-26T07:43+09:00"
         },
         {
-          "title": "フェルスタッペン「マリオカートのようなレース」と苦言",
-          "original_title": "フェルスタッペン、ラスベガスGP激闘の末に勝利も心は燃えず「マリオカートでこれと似たレースをしたよ」",
-          "summary": "ラスベガスGPを制したフェルスタッペンが、オーバーテイク乱発の乱戦をマリオカートに例えて不満を表明した。",
-          "url": "https://jp.motorsport.com/f1/news/max-verstappen-jokes-last-time-he-won-a-race-like-f1-las-vegas-gp-it-was-mario-kart/10877368/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
+          "title": "マクラーレン、PU最適化が表彰台に貢献",
+          "original_title": "望外の表彰台の背景に、マクラーレン＆メルセデスHPPとドライバーの連携強化。PU最適化への取り組みを代表が称える",
+          "summary": "ラスベガスGPでノリスとピアストリが表彰台を獲得し、マクラーレンとメルセデスHPPの連携強化が功を奏した。",
+          "url": "https://www.as-web.jp/f1/1377696",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-11-25T07:10+09:00"
+          "published_at": "2026-11-26T07:00+09:00"
         },
         {
-          "title": "ホンダ折原エンジニア「カタールでPU設定を大幅変更」",
-          "original_title": "極寒のラスベガスからカタールへ。ホンダ折原エンジニア「PUセッティングや最適化も大幅な変更が必要」",
-          "summary": "ラスベガスで苦戦したアストンマーティン・ホンダは、カタールGPに向けてPUセッティングの大幅見直しを予告した。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd22-qatar-gp-preview-honda-orihara-comments/10877394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "アロンソ、今季PUの限界と来季への自信を語る",
+          "original_title": "アロンソ、アストンマーティン・ホンダの現状を語る「今のPUでは競争力を発揮できないけど、舞台裏の努力を見ると来季に向け自信が湧く」",
+          "summary": "アロンソは現行ホンダPUでの競争力不足を認めつつ、舞台裏の努力から来季への自信が湧くと語った。",
+          "url": "https://jp.motorsport.com/f1/news/f1-2026-astonmartin-undercut-alonso-interview-1/10877631/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-11-24T19:43+09:00"
+          "published_at": "2026-11-25T19:32+09:00"
         },
         {
-          "title": "カタールGPがアストンマーティンAMR26の試金石に",
-          "original_title": "高速コーナー多数のカタールが、アストンマーティンAMR26を評価する絶好機に。現場責任者クラック「まだパフォーマンス向上の余地はあるが」",
-          "summary": "高速コーナー主体のカタールで、ラスベガスで苦戦したアストンマーティン・ホンダが巻き返しを狙う。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd21-lasvegas-race-aston-honda-krack-comments/10877335/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
+          "title": "レッドブル、3位争いは9ポイント差に",
+          "original_title": "ペナルティの大きな影響を受けずに済んだレッドブル。分配金をかけた選手権3位争いは9ポイント差【チーム・フォーカス】",
+          "summary": "コンストラクターズ選手権3位をかけた争いでレッドブルは9ポイント差を維持し、ペナルティの影響を最小限に抑えた。",
+          "url": "https://www.as-web.jp/f1/1377675",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-11-24T19:08+09:00"
-        },
-        {
-          "title": "オーバーテイク352回のラスベガスGPに賛否両論",
-          "original_title": "オーバーテイク352回！ 白熱したF1ラスベガスGPで生じた”矛盾”にマクラーレン代表「短絡的な議論は避けるべき」",
-          "summary": "記録的なオーバーテイク数を達成したラスベガスGPに対し、パドック内では賛否が分かれる議論が巻き起こっている。",
-          "url": "https://jp.motorsport.com/f1/news/andrea-stella-warns-against-knee-jerk-reaction-as-las-vegas-reshapes-2030-debate/10877338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-11-24T18:46+09:00"
+          "published_at": "2026-11-25T19:07+09:00"
         }
       ]
     }
