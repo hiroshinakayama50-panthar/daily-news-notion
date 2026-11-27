@@ -1,0 +1,56 @@
+{
+  "fetched_at": "2026-11-27T17:54:24+09:00",
+  "categories": [
+    {
+      "id": "tech",
+      "label": "テクノロジー・AI",
+      "emoji": "🤖",
+      "color": "blue_background",
+      "query": "artificial intelligence OR AI technology OR tech",
+      "language": "en",
+      "feeds": [
+        "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+        "https://www.publickey1.jp/atom.xml"
+      ],
+      "order": 1
+    },
+    {
+      "id": "business",
+      "label": "ビジネス・経済",
+      "emoji": "💹",
+      "color": "green_background",
+      "query": "business economy market Japan",
+      "language": "en",
+      "feeds": [
+        "https://rss.itmedia.co.jp/rss/2.0/business.xml",
+        "https://toyokeizai.net/list/feed/rss"
+      ],
+      "order": 2
+    },
+    {
+      "id": "outdoor",
+      "label": "登山・アウトドア",
+      "emoji": "🏔️",
+      "color": "brown_background",
+      "query": "mountaineering climbing outdoor hiking",
+      "language": "en",
+      "feeds": [
+        "https://yamahack.com/feed"
+      ],
+      "order": 3
+    },
+    {
+      "id": "f1",
+      "label": "F1・モータースポーツ",
+      "emoji": "🏎️",
+      "color": "red_background",
+      "query": "Formula 1 F1 motorsport racing",
+      "language": "en",
+      "feeds": [
+        "https://www.as-web.jp/f1/feed",
+        "https://jp.motorsport.com/rss/f1/news/"
+      ],
+      "order": 4
+    }
+  ]
+}

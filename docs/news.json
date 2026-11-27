@@ -2,66 +2,66 @@
   "app": "DAYBREAK",
   "schema_version": 1,
   "date": "2026-11-27",
-  "generated_at": "2026-11-27T12:39:37+09:00",
+  "generated_at": "2026-11-27T17:54:24+09:00",
   "categories": [
     {
       "id": "tech",
       "label": "テクノロジー・AI",
       "emoji": "🤖",
       "top": {
-        "title": "AIリスク監査、実施はわずか5.7%",
-        "body": "生成AIの重要性を認識する企業が半数を超える一方、実際にAIリスクの内部監査を実施している企業はわずか5.7%にとどまることが調査で判明した。AIリスクへの意識と対策の間に大きなギャップが存在し、内部監査体制の整備が急務となっている。",
-        "url": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html"
+        "title": "AIエージェントの暴走をどう見極める？",
+        "body": "GoogleはAIコーディングエージェントのプラグイン開発を通じて、最終回答やテスト操作だけでは見抜けない評価の盲点があることを明らかにした。AIエージェントの信頼性検証は、従来の手法では不十分であることが浮き彫りとなっている。",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html"
       },
-      "trend": "AI導入が加速する一方で、リスク管理体制の整備や成果指標の再定義など、活用の質を高めるための取り組みが今日の主要テーマとなっている。",
+      "trend": "AIエージェントの信頼性・リスク管理と、生成AIを現場で活用する人材育成が今日の主要テーマとなっている。",
       "items": [
         {
-          "title": "AIリスク監査の実施はわずか5.7%にとどまる",
+          "title": "AIリスク内部監査、実施はわずか5.7％",
           "original_title": "AIリスク監査の実施、わずか5.7％ 内部監査が追い付かない「もう一つのリスク」とは？",
-          "summary": "AI重要性の認識は高まる一方、内部監査の実施率は極めて低く対策の遅れが浮き彫りになった。",
+          "summary": "AI・生成AIリスクへの関心は高まる一方、実際に内部監査を実施している企業は5.7％にとどまる。",
           "url": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
           "published_at": "2026-11-27T10:50+09:00"
         },
         {
-          "title": "電通がGemini活用人材3000人育成を開始",
+          "title": "電通がGemini活用人材3000人育成へ",
           "original_title": "電通が「Geminiを使いこなすFDE」ら3000人育成プログラムを開始 その内容とは？",
-          "summary": "電通はGemini Enterpriseを使いこなす生成AI推進人材を約3000人規模で育成するプログラムを始動した。",
+          "summary": "電通は生成AI「Gemini Enterprise」を現場で使いこなせる人材を約3000人規模で育成するプログラムを開始した。",
           "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
           "published_at": "2026-11-27T09:45+09:00"
         },
         {
-          "title": "GoogleがAIエージェント評価のテスト盲点を公開",
+          "title": "GoogleがAIエージェント評価の盲点を指摘",
           "original_title": "AIエージェントの行動が「適切か暴走か」をどう見極める？ Googleが明かすテストの盲点",
-          "summary": "Googleは最終回答や操作テストだけではAIエージェントの問題を見抜けないことを明らかにした。",
+          "summary": "Googleはエージェントの動作検証において、最終回答やテスト操作だけでは見抜けない問題があると明らかにした。",
           "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
           "published_at": "2026-11-27T08:00+09:00"
         },
         {
-          "title": "AI導入の次なる成果目標をどう設定するか",
+          "title": "AI導入、コスト削減の次の成果をどう設定するか",
           "original_title": "「コスト削減」の“次”の成果、どう設定する？ ビジネス変革に結び付けるための「期待の中身」",
-          "summary": "コスト削減の次のAI成果を描くには、企業がAIへの期待値そのものを見直す必要があると専門家が提言する。",
+          "summary": "AI導入効果はコスト削減が上位だが、ビジネス変革につなげるには期待値の見直しが必要と専門家が提言する。",
           "url": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news025.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
           "published_at": "2026-11-27T08:00+09:00"
         },
         {
-          "title": "生成AI導入で人員増減した部門をデロイトが調査",
+          "title": "生成AI登場で増減した部門をデロイトが調査",
           "original_title": "生成AI登場で人員増えた部門、減った部門は？ デロイト調査",
-          "summary": "デロイト調査により、生成AI活用が進む2026年時点で人員が増えた部門と減った部門の実態が明らかになった。",
+          "summary": "デロイトの調査で、生成AI普及により2026年時点で人員が増加した部門と減少した部門の実態が明らかになった。",
           "url": "https://www.itmedia.co.jp/aiplus/article/2611/27/2000003505/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
           "published_at": "2026-11-27T08:00+09:00"
         },
         {
-          "title": "アマダと日立がAIエージェントのPoC効果を確認",
+          "title": "アマダと日立がAIエージェントのPoC効果確認",
           "original_title": "アマダと日立、AIエージェントのPoCで効果確認 フィジカルAIの現場実装へ",
           "summary": "アマダと日立製作所はAIエージェントとフィジカルAIのPoC効果を確認し、工場自律化へ向けた協創を加速する。",
           "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html",
@@ -70,18 +70,18 @@
           "published_at": "2026-11-27T07:30+09:00"
         },
         {
-          "title": "さくらインターネットが初の大規模イベントを開催",
+          "title": "さくらインターネットが大規模イベントを初開催",
           "original_title": "さくらインターネットが大規模イベント開催。田中社長「日本から世界へ挑戦するためのデジタル基盤を支える」",
-          "summary": "さくらインターネットが「SAKURA DEKIRU Conference 2026」を開催し、日本から世界へのデジタル基盤構築を宣言した。",
+          "summary": "さくらインターネットがパートナー・開発者向け大規模イベント「SAKURA DEKIRU Conference 2026」を都内で初開催した。",
           "url": "https://www.publickey1.jp/blog/26/post_311.html",
           "source": "Publickey",
           "lang": "ja",
           "published_at": "2026-11-27T00:50+09:00"
         },
         {
-          "title": "さくらのクラウドが新サービスや新ゾーンを発表",
+          "title": "さくらのクラウドが東京第三ゾーンなど新機能発表",
           "original_title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表",
-          "summary": "さくらのクラウドは東京リージョン第三ゾーン新設や新ネットワーク基盤、新データベースサービスの投入を発表した。",
+          "summary": "さくらインターネットが東京リージョン第三ゾーンの新設や新ネットワーク基盤、新データベースサービスの投入を発表した。",
           "url": "https://www.publickey1.jp/blog/26/post_310.html",
           "source": "Publickey",
           "lang": "ja",
@@ -94,16 +94,43 @@
       "label": "ビジネス・経済",
       "emoji": "💹",
       "top": {
-        "title": "オリックス「持たざる経営」へ",
-        "body": "オリックスは高収益・高ROE・好財務の「三兎」を追う経営戦略を掲げ、リース業から始まった60年の歴史を経て「持たざる経営」へと進化しようとしている。1964年の日本初のリース契約から続く同社の変革の軌跡と、今後の野望に注目が集まっている。",
-        "url": "https://toyokeizai.net/articles/-/965462?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        "title": "京セラ、AI部品に9000億円投資",
+        "body": "京セラは2031年3月期までの5年間で設備投資9000億円を計画し、その約8割をAI関連部品の生産に集中させる方針を発表した。AI需要の急拡大を背景に、同社が成長戦略の核心をAI部品に据えた形だ。社長はこの大規模投資の狙いと将来展望を詳細に語った。",
+        "url": "https://www.itmedia.co.jp/business/articles/2611/26/news082.html"
       },
-      "trend": "経営戦略や働き方の見直しから個人のライフハックまで、変化する時代への適応をテーマにした記事が目立つ一日となっている。",
+      "trend": "AIへの大規模投資戦略や経営の在り方、世界の地政学的変化など、ビジネスの構造転換を問う記事が目立つ一日となっている。",
       "items": [
         {
-          "title": "「無邪気に働く」ゆるスポーツ代表が語る多様性",
+          "title": "NHK大河がなぜ戦国・幕末ばかりなのか",
+          "original_title": "2029年大河『三成のうた』に｢また戦国か｣の声も…なぜNHKは｢戦国と幕末｣ばかり描くのか､視聴率データが示す理由 | ライフ | 東洋経済オンライン",
+          "summary": "2029年大河も戦国時代が舞台となり、SNSで「またか」との声が上がる中、視聴率データがその理由を示している。",
+          "url": "https://toyokeizai.net/articles/-/966020?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-27T16:45+09:00"
+        },
+        {
+          "title": "京セラ、AI部品に設備投資9000億円の8割集中",
+          "original_title": "京セラ「設備投資9000億円の8割」をAI部品へ集中 社長が語った狙いは？",
+          "summary": "京セラは5年間で9000億円の設備投資を計画し、その約8割をAI関連部品の生産設備に充てると発表した。",
+          "url": "https://www.itmedia.co.jp/business/articles/2611/26/news082.html",
+          "source": "ITmedia ビジネスオンライン 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-11-27T15:15+09:00"
+        },
+        {
+          "title": "東洋経済、2027年経済・株式相場予測イベント開催",
+          "original_title": "会社四季報×東洋経済オンラインイベントを12/18開催｢2027年経済･株式相場大予測!｣ | ライフ | 東洋経済オンライン",
+          "summary": "東洋経済オンラインが12月18日に有料会員向けリアルイベントを開催し、2027年の経済・株式相場を大予測する。",
+          "url": "https://toyokeizai.net/articles/-/966053?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-11-27T13:00+09:00"
+        },
+        {
+          "title": "ゆるスポーツ協会代表が語る「無邪気に働く」意味",
           "original_title": "｢社会を変えてやろう｣というのは邪心？ ゆるスポーツ協会代表が語る､無邪気に働くということの意味 | キャリア・教育 | 東洋経済オンライン",
-          "summary": "競争社会の「正解」に縛られず、ゆるい精神で働く意味と多様性の可能性を語る。",
+          "summary": "澤田智洋氏が「社会を変えてやろう」という意識より無邪気さを重視する働き方と多様性の可能性について語る。",
           "url": "https://toyokeizai.net/articles/-/962873?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
@@ -112,16 +139,16 @@
         {
           "title": "トランプ一族のアルバニアリゾート開発が炎上",
           "original_title": "〈紛糾するリゾート開発〉トランプ一族の炎上計画をブルーウェーブの米議会が追及へ…｢ヨーロッパの北朝鮮｣現地を歩く | 政治・経済・投資 | 東洋経済オンライン",
-          "summary": "トランプ一族の高級リゾート開発が現地で大規模暴動を引き起こし、米議会が追及へ。",
+          "summary": "トランプ一族のアルバニア高級リゾート開発が大規模暴動を引き起こし、米議会での追及が予告されている。",
           "url": "https://toyokeizai.net/articles/-/965593?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
           "published_at": "2026-11-27T11:30+09:00"
         },
         {
-          "title": "オリックス、「持たざる経営」で三兎を追う",
+          "title": "オリックス、「持たざる経営」で三兎を追う戦略",
           "original_title": "オリックス､高収益･高ROE･好財務の｢三兎｣を追う野望､｢持つ｣｢売る｣を経て｢持たざる経営｣へ | ビジネス | 東洋経済オンライン",
-          "summary": "オリックスがリース業の原点から進化し、高収益・高ROE・好財務を同時に目指す。",
+          "summary": "オリックスはリース業から出発し、高収益・高ROE・好財務を同時に実現する「持たざる経営」へと進化を遂げている。",
           "url": "https://toyokeizai.net/articles/-/965462?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
@@ -130,47 +157,20 @@
         {
           "title": "緻密な戦略要求が現場の士気を下げる根本理由",
           "original_title": "緻密な戦略と詳細な報告を求める経営幹部が現場の士気を下げ､聞きたくない言い訳を量産させてしまう根本理由 | ビジネス | 東洋経済オンライン",
-          "summary": "詳細報告を求める経営幹部が逆に言い訳を量産させてしまうメカニズムをMIT教授が解説。",
+          "summary": "MITスローン教授らが、詳細な報告を求める経営幹部が現場の士気低下と言い訳を量産する構造的問題を解説する。",
           "url": "https://toyokeizai.net/articles/-/965820?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
           "published_at": "2026-11-27T11:00+09:00"
         },
         {
-          "title": "資本主義vs社会主義は古い、新たな対立軸とは",
+          "title": "「資本主義vs社会主義」を超えた新たな対立軸",
           "original_title": "｢資本主義か社会主義か｣の対立はもう古い 米ロの拡張主義が限界を迎える今､世界を分かつ｢新たな対立軸｣とは | 政治・経済・投資 | 東洋経済オンライン",
-          "summary": "米ロ拡張主義が限界を迎える今、「環境・持続可能性」が世界を分かつ新軸として浮上。",
+          "summary": "米ロの拡張主義が限界を迎える中、「環境・持続可能性」を巡る新たな世界的対立軸が浮上し日本の役割が問われる。",
           "url": "https://toyokeizai.net/articles/-/965221?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
           "published_at": "2026-11-27T10:00+09:00"
-        },
-        {
-          "title": "AIで「嫌な上司」の取扱説明書を作る方法",
-          "original_title": "《愛嬌も社交性もいらない人間関係のコツ》｢で､結論は？｣と遮る\"嫌な上司\"も､AIを通したら｢話の通じる人｣に見えてきた | ライフ | 東洋経済オンライン",
-          "summary": "AIを活用して苦手な上司や取引先の取扱説明書を作り、円滑な人間関係を築く新手法。",
-          "url": "https://toyokeizai.net/articles/-/965308?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済オンライン",
-          "lang": "ja",
-          "published_at": "2026-11-27T09:30+09:00"
-        },
-        {
-          "title": "「センスがいい人」が必ずやっていること",
-          "original_title": "｢センスがいい｣と言われる人が普段から\"必ずやっていること\"…選ぶのは｢奇抜さ｣でも｢無難さ｣でもダメなワケ | ライフ | 東洋経済オンライン",
-          "summary": "王道を知りつつ半歩だけ新しさを加えるバランス感覚が「センスがいい」の本質。",
-          "url": "https://toyokeizai.net/articles/-/965380?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済オンライン",
-          "lang": "ja",
-          "published_at": "2026-11-27T09:00+09:00"
-        },
-        {
-          "title": "机の片づけが最強の集中リセット術だった",
-          "original_title": "仕事中の｢机の片づけ｣実は大正解だった スマホ休憩は逆効果､米大学が解明した\"あえて流れを切る\"最強の集中リセット術 | ライフ | 東洋経済オンライン",
-          "summary": "スマホ休憩は逆効果で、あえて流れを切る机の片づけが集中力回復に効果的と米大学が解明。",
-          "url": "https://toyokeizai.net/articles/-/964281?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済オンライン",
-          "lang": "ja",
-          "published_at": "2026-11-27T08:30+09:00"
         }
       ]
     },
@@ -179,56 +179,56 @@
       "label": "登山・アウトドア",
       "emoji": "🏔️",
       "top": {
-        "title": "スノーシュー完全ガイド2026",
-        "body": "2026年版スノーシューの完全ガイドが公開され、モンベルやMSRなど27モデルのおすすめ情報を網羅。服装や歩き方のコツ、初心者向けツアー情報まで幅広く解説されています。冬山アクティビティを始めたい方に最適な一冊です。",
-        "url": "https://yamahack.com/617"
+        "title": "登山用品60選がセール対象",
+        "body": "Amazonブラックフライデーでマムートやザノースフェイス、ミレーなど人気アウトドアブランドの登山用品が大幅割引となっている。防寒ウェアやハードシェル、ザック、登山靴など幅広いカテゴリから編集部注目の60アイテムをピックアップ。機能性の高い定番モデルをお得に手に入れる絶好のチャンスだ。",
+        "url": "https://yamahack.com/8109"
       },
-      "trend": "冬山シーズンの到来に向け、スノーシューやスノーウェアなど雪山アクティビティ関連の情報への注目が高まっている。",
+      "trend": "Amazonブラックフライデーでアウトドアブランドのセールが活況を呈しており、冬山装備を揃える絶好のタイミングとして登山者の注目を集めている。",
       "items": [
         {
-          "title": "AmazfitスマートウォッチがAmazonブラックフライデーで最大44%OFF",
-          "original_title": "【Amazonブラックフライデー】最大44％OFFも！登山向けモデルやアウトドア大賞受賞機、ドラマ使用モデルも揃うAmazfitのスマートウォッチ",
-          "summary": "登山向けT-Rexシリーズなどアウトドア対応モデルが大幅割引で購入できる。",
-          "url": "https://yamahack.com/8108",
+          "title": "ノースフェイスがブラックフライデーに登場",
+          "original_title": "【ザ・ノース・フェイス】冬の大本命ウェアがAmazonブラックフライデーに登場！山＆街のシーン別に狙い目モデルを紹介",
+          "summary": "Amazonブラックフライデーでザノースフェイスの冬ウェアが割引対象となり、山と街のシーン別に狙い目モデルを紹介。",
+          "url": "https://yamahack.com/8111",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-27T09:40+09:00"
+          "published_at": "2026-11-27T16:10+09:00"
         },
         {
-          "title": "マウンテンハードウェアが新作スノーウェア5型を発表",
-          "original_title": "スタイルも機能も妥協しないフリーライダーへ。マウンテンハードウェアの新作スノーウェア全5型をチェック",
-          "summary": "フリーライダー向けの「ワープファクター」シリーズがスタイルと機能を両立した新作ラインナップ。",
-          "url": "https://yamahack.com/8103",
+          "title": "登山用品60選がブラックフライデーでセール",
+          "original_title": "まさかのマムートやノースフェイスまで！Amazonブラックフライデーで見つけた「今が買い」の登山用品60連発",
+          "summary": "マムートやノースフェイスなど人気ブランドの登山用品60点がAmazonブラックフライデーでお得に購入できる。",
+          "url": "https://yamahack.com/8109",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-27T08:20+09:00"
+          "published_at": "2026-11-27T15:15+09:00"
         },
         {
-          "title": "登山向け軽量一体型シングルバーナーのおすすめ紹介",
-          "original_title": "軽量コンパクトなシングルバーナーはコレ！登山で使い勝手抜群の「一体型」シリーズを紹介",
-          "summary": "山めしを楽しむための一体型シングルバーナーの選び方とおすすめモデルを解説。",
-          "url": "https://yamahack.com/4581",
+          "title": "オスプレー新作ザックをレビュー",
+          "original_title": "約400gも軽くなって、シンプルに。それでも頼もしい！オスプレー「ケストレルLT35」の実力をレビュー",
+          "summary": "オスプレー「ケストレルLT35」は従来モデルより約400g軽量化され、背負い心地や使い勝手が向上した新モデル。",
+          "url": "https://yamahack.com/8098",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-26T18:24+09:00"
+          "published_at": "2026-11-27T14:34+09:00"
         },
         {
-          "title": "大分県の船で行ける離島6選、登山好きにもおすすめ",
-          "original_title": "船で7分〜30分！登山好きにもおすすめの大分県の離島6選｜断崖絶景・ネコ島・日本一狭い県道も",
-          "summary": "本土から7〜30分の離島でトレッキングや絶景、海鮮を楽しめるスポットを特集。",
-          "url": "https://yamahack.com/8102",
+          "title": "大野山の初心者向けコースを紹介",
+          "original_title": "大野山｜富士山の絶景が魅力！初心者向けおすすめコースや見どころ紹介",
+          "summary": "都心から近い大野山は牧場や温泉もあり、富士山の絶景を楽しめる登山初心者に最適な低山だ。",
+          "url": "https://yamahack.com/2074",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-26T18:00+09:00"
+          "published_at": "2026-11-27T13:50+09:00"
         },
         {
-          "title": "2026年版スノーシュー完全ガイド・おすすめ27モデル紹介",
-          "original_title": "【2026年】スノーシュー完全ガイド｜おすすめ27モデル＆服装や歩き方のコツ",
-          "summary": "スノーシューの選び方から服装・歩き方まで初心者にも役立つ完全ガイドを公開。",
-          "url": "https://yamahack.com/617",
+          "title": "金峰山の登山ルートとアクセスを紹介",
+          "original_title": "金峰山｜日帰りでも登りごたえ抜群！初級者も挑戦できるシャクナゲと岩峰の日本百名山",
+          "summary": "日本百名山の金峰山は五丈岩が特徴的で、初級者から中級者まで楽しめるコースと温泉情報を紹介。",
+          "url": "https://yamahack.com/4813",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-26T17:48+09:00"
+          "published_at": "2026-11-27T13:46+09:00"
         }
       ]
     },
@@ -238,24 +238,51 @@
       "emoji": "🏎️",
       "top": {
         "title": "フェラーリ同士討ち続発",
-        "body": "フェラーリのハミルトンとルクレールがラスベガスGPでまたしても接触し、チームに損失をもたらした。バスールは強く批判したが、ハミルトンは「外から見えるほど深刻ではない」と融和的な姿勢を示している。",
+        "body": "フェラーリのハミルトンとルクレールがラスベガスGPでまたも接触し、チームに大きなダメージを与えた。チーム代表バスールは激怒しているが、ハミルトンは「外から見えるほど深刻ではない」と融和的な姿勢を示している。",
         "url": "https://jp.motorsport.com/f1/news/lewis-hamilton-on-latest-charles-leclerc-flashpoint-were-free-to-race/10878064/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
       },
-      "trend": "フェラーリのチームメイト同士の接触とフェルスタッペン対ラッセルの確執など、ドライバー間の対立がF1の最大の話題となっている。",
+      "trend": "フェラーリのチームメイト間の度重なる接触とフェルスタッペン陣営の体制変化が今節のF1界の最大の焦点となっている。",
       "items": [
+        {
+          "title": "アロンソ車のエンジンに問題なし",
+          "original_title": "リタイア後のアロンソのエンジンに問題は発見されず。ホンダ「データとメンテナンスでチェック。コース上で再度確認する」",
+          "summary": "ラスベガスGPでリタイアしたアロンソのエンジンをホンダが調査したが、異常は発見されなかった。",
+          "url": "https://www.as-web.jp/f1/1378082",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-11-27T17:13+09:00"
+        },
+        {
+          "title": "フェルスタッペン、インディ500に消極的",
+          "original_title": "フェルスタッペン、インディ500参戦に消極的。”義父”ネルソン・ピケのクラッシュも引き合いに「彼のその後を知っている身からすると……」",
+          "summary": "義父ネルソン・ピケの重傷クラッシュを引き合いにフェルスタッペンがインディ500参戦に否定的見解を示した。",
+          "url": "https://jp.motorsport.com/f1/news/why-max-verstappen-has-ruled-out-indy-500-entry/10878066/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-11-27T17:05+09:00"
+        },
+        {
+          "title": "ランビアーゼ、カタールGPを欠席",
+          "original_title": "フェルスタッペン担当エンジニアのランビアーゼ、カタールGPを「個人的な事情」で欠席",
+          "summary": "フェルスタッペンの担当エンジニア、ランビアーゼが個人的な事情でカタールGPを欠場することが判明した。",
+          "url": "https://jp.motorsport.com/f1/news/max-verstappen-without-gianpiero-lambiase-at-qatar-gp-as-tom-hart-steps-in/10878067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-11-27T16:07+09:00"
+        },
         {
           "title": "ラッセル、フェルスタッペンとの確執を反省",
           "original_title": "ラッセル、フェルスタッペンとの舌戦を反省？ 発言撤回はせず「正直すぎたのも問題だったのかも」",
-          "summary": "ラッセルはフェルスタッペンとの舌戦について「正直すぎた」と語りつつも発言は撤回しなかった。",
+          "summary": "ラッセルはフェルスタッペンとの舌戦について「正直すぎたのが問題だった」と語りつつも発言は撤回しなかった。",
           "url": "https://jp.motorsport.com/f1/news/george-russell-max-verstappen-comments-amusing-but-i-stand-by-what-i-said/10878061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
           "published_at": "2026-11-27T12:36+09:00"
         },
         {
-          "title": "フェラーリ同士討ち、ハミルトンは融和姿勢",
+          "title": "フェラーリ同士討ち続発、ハミルトンは融和的",
           "original_title": "同士討ち多発のフェラーリ、今も“自由なレース”が許可されているとハミルトン「ルクレールとも腰を据えて話した。外から見えるほど深刻ではない」",
-          "summary": "ラスベガスGPでフェラーリの2台が再び接触し、ハミルトンは深刻ではないと語った。",
+          "summary": "ラスベガスGPでもフェラーリ2台が接触し、チームはポイントを失ったがハミルトンはルクレールと話し合いを持った。",
           "url": "https://jp.motorsport.com/f1/news/lewis-hamilton-on-latest-charles-leclerc-flashpoint-were-free-to-race/10878064/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
@@ -264,16 +291,16 @@
         {
           "title": "ルクレール「ナンバー1条項はない」と明言",
           "original_title": "「ナンバー1条項はない」ルクレール、契約内容にも言及。憶測を否定しフェラーリへの誠意を語る／F1第21戦水曜会見",
-          "summary": "ルクレールはカタールGPの会見で契約内容に言及し、ナンバー1条項の憶測を否定した。",
+          "summary": "カタールGPのドライバー会見でルクレールが契約内容に言及し、ナンバー1条項の憶測を否定した。",
           "url": "https://www.as-web.jp/f1/1378017",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
           "published_at": "2026-11-27T12:00+09:00"
         },
         {
-          "title": "ルクレール、フェラーリへの忠誠心を主張",
+          "title": "ルクレール、忠誠心疑惑に怒りを示す",
           "original_title": "ルクレール、フェラーリへの忠誠心を疑う声に怒り「個人的にナンバー1待遇を求めたことは1度もない」",
-          "summary": "ルクレールはハミルトンとの接触を認めつつ、ナンバー1待遇を求めたことはないと強調した。",
+          "summary": "ルクレールはハミルトンとの接触について責任を認めつつ、ナンバー1待遇を求めているという見方を強く否定した。",
           "url": "https://jp.motorsport.com/f1/news/charles-leclerc-urges-solution-after-several-clashes-with-lewis-hamilton/10878060/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
@@ -282,38 +309,11 @@
         {
           "title": "キャデラックF1、売却騒動の影響を否定",
           "original_title": "キャデラックF1 CEO、チーム売却騒動の影響を否定「レースのパフォーマンスに集中している」噂の真偽にはノーコメント",
-          "summary": "キャデラックF1の首脳陣は所有権をめぐる噂を否定し、パフォーマンスに集中すると表明した。",
+          "summary": "キャデラックF1の首脳陣はチーム売却の噂が飛び交う中、スタッフをパフォーマンス向上に集中させると強調した。",
           "url": "https://www.as-web.jp/f1/1377960",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
           "published_at": "2026-11-27T11:47+09:00"
-        },
-        {
-          "title": "アロンソのエンジン、点検で異常なし",
-          "original_title": "アロンソのエンジンに問題見つからず。ラスベガスGPで「壊れた！」と訴え……ホンダ折原エンジニア「データ上の問題は見当たらなかった」",
-          "summary": "ラスベガスGPでアロンソが訴えたエンジントラブルはデータ上確認されず、カタールで再検証予定。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd22-qatar-thursday-orihara-honda-comments/10878065/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-11-27T11:30+09:00"
-        },
-        {
-          "title": "アロンソ、カタールGP木曜会見を欠席",
-          "original_title": "アロンソ、カタールGPのメディアデーを欠席。ウイルス性感染症に罹患……走行には間に合う？",
-          "summary": "アロンソがウイルス性感染症のため木曜メディアデーを欠席し、金曜走行への参加が注目される。",
-          "url": "https://jp.motorsport.com/f1/news/fernando-alonso-to-miss-qatar-f1-media-day-with-viral-illness/10878063/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-11-27T10:26+09:00"
-        },
-        {
-          "title": "マクラーレン、自社製PU移行を否定",
-          "original_title": "マクラーレン、V8エンジン復活でも自社製PU移行はナシ！「過去に検討したことはあるが、メルセデスに満足している」",
-          "summary": "マクラーレンのCEOはV8復活後もメルセデスとのパートナーシップを継続する意向を示した。",
-          "url": "https://jp.motorsport.com/f1/news/zak-brown-rules-out-mclaren-engine-programme-for-f1-2030/10877782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-11-27T09:01+09:00"
         }
       ]
     }
