@@ -155,7 +155,7 @@ class NotionBlockTest(unittest.TestCase):
         arts = [{**art(f"https://a.jp/{i}", f"記事{i}", i), "key": str(i)} for i in (1, 2)]
         data = nf.merge_summary(arts, {})
         data["items"][1]["summary"] = ""
-        blocks = nf.build_notion_blocks([{"topic": nf.TOPICS[0], "data": data}], NOW.date())
+        blocks = nf.build_notion_blocks([{"topic": nf.DEFAULT_TOPICS[0], "data": data}], NOW.date())
 
         def walk(bs):
             for b in bs:
@@ -190,7 +190,7 @@ class SummaryAndOutputTest(unittest.TestCase):
             {**art("https://a.jp/1", "Title one", 1, lang="en"), "key": "k1"},
             {**art("https://a.jp/2", "記事2", 2), "key": "k2"},
         ]
-        self.topic = nf.TOPICS[0]
+        self.topic = nf.DEFAULT_TOPICS[0]
 
     def test_merge_summary(self):
         data = nf.merge_summary(self.articles, {
@@ -262,6 +262,135 @@ class FindTodayPageTest(unittest.TestCase):
     def test_error_means_continue(self):
         with mock.patch.object(nf.requests, "post", side_effect=nf.requests.ConnectionError("x")):
             self.assertIsNone(nf.find_today_page(date(2026, 11, 24)))
+
+
+def cat_page(label, key="", enabled=True, order=None, color="blue", query="q", lang="en",
+             feeds="", emoji="🤖", page_id="425ac7c3-d2da-8123-a87e-ffd8385a342f"):
+    """設定DBの1行(Notion API の page オブジェクト)を作る。"""
+    rt = lambda v: {"type": "rich_text", "rich_text": [{"plain_text": v}] if v else []}
+    return {
+        "id": page_id,
+        "icon": {"type": "emoji", "emoji": emoji} if emoji else None,
+        "properties": {
+            "Label": {"type": "title", "title": [{"plain_text": label}] if label else []},
+            "Enabled": {"type": "checkbox", "checkbox": enabled},
+            "Order": {"type": "number", "number": order},
+            "Key": rt(key),
+            "Color": {"type": "select", "select": {"name": color} if color else None},
+            "Query": rt(query),
+            "Language": {"type": "select", "select": {"name": lang} if lang else None},
+            "Feeds": rt(feeds),
+        },
+    }
+
+
+class CategoryParseTest(unittest.TestCase):
+    def test_full_row(self):
+        topic, warn = nf.parse_category_page(cat_page(
+            "テクノロジー・AI", key="Tech", order=1, feeds="https://a.jp/rss\nhttps://b.jp/atom.xml"))
+        self.assertIsNone(warn)
+        self.assertEqual(topic["id"], "tech")
+        self.assertEqual(topic["color"], "blue_background")
+        self.assertEqual(topic["emoji"], "🤖")
+        self.assertEqual(topic["feeds"], ["https://a.jp/rss", "https://b.jp/atom.xml"])
+
+    def test_defaults_and_bad_feed(self):
+        topic, warn = nf.parse_category_page(cat_page(
+            "登山", key="", color=None, query="", lang=None, emoji=None, feeds="https://y.jp/feed, yamahack"))
+        self.assertEqual(topic["id"], "c425ac7c3")  # Key 未入力はページIDから
+        self.assertEqual(topic["color"], "gray_background")
+        self.assertEqual(topic["emoji"], "📰")
+        self.assertEqual(topic["feeds"], ["https://y.jp/feed"])
+        self.assertIn("yamahack", warn)
+
+    def test_unusable_rows(self):
+        self.assertIsNone(nf.parse_category_page(cat_page(""))[0])
+        self.assertIsNone(nf.parse_category_page(cat_page("空", query="", feeds=""))[0])
+
+    def test_enabled_order_dedupe_and_cap(self):
+        pages = [cat_page("off", key="off", enabled=False, order=0)]
+        pages += [cat_page(f"cat{i}", key=f"k{i}", order=10 - i) for i in range(10)]
+        pages.append(cat_page("dup", key="k9", order=100))
+        topics, warnings = nf.topics_from_pages(pages)
+        self.assertEqual(len(topics), nf.MAX_CATEGORIES)
+        self.assertEqual(topics[0]["label"], "cat9")  # Order の小さい順
+        self.assertNotIn("off", [t["label"] for t in topics])
+        self.assertEqual(len({t["id"] for t in topics}), len(topics))
+        self.assertTrue(any("超えた" in w for w in warnings))
+
+    def test_per_topic_limit_keeps_budget(self):
+        self.assertEqual(nf.per_topic_limit(4), 8)
+        self.assertEqual(nf.per_topic_limit(5), 6)
+        self.assertEqual(nf.per_topic_limit(8), 4)
+        for n in range(1, nf.MAX_CATEGORIES + 1):
+            self.assertLessEqual(n * nf.per_topic_limit(n), nf.ARTICLE_BUDGET)
+
+
+class LoadTopicsTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.cache = Path(self.tmp.name) / "categories.json"
+        self.env = mock.patch.dict("os.environ", {"NOTION_TOKEN": "x"})
+        self.env.start()
+
+    def tearDown(self):
+        self.env.stop()
+        self.tmp.cleanup()
+
+    def _resp(self, pages):
+        r = mock.Mock()
+        r.raise_for_status.return_value = None
+        r.json.return_value = {"results": pages, "has_more": False}
+        return r
+
+    def test_notion_success_writes_cache(self):
+        with mock.patch.object(nf.requests, "post", return_value=self._resp([cat_page("A", key="a")])):
+            topics, src = nf.load_topics(self.cache, save_cache=True, now=NOW)
+        self.assertEqual((src, [t["id"] for t in topics]), ("notion", ["a"]))
+        self.assertEqual(nf.load_cached_topics(self.cache)[0]["id"], "a")
+
+    def test_dry_run_does_not_write_cache(self):
+        with mock.patch.object(nf.requests, "post", return_value=self._resp([cat_page("A", key="a")])):
+            nf.load_topics(self.cache, save_cache=False, now=NOW)
+        self.assertFalse(self.cache.exists())
+
+    def test_failure_uses_cache_then_default(self):
+        with mock.patch.object(nf.requests, "post", side_effect=nf.requests.ConnectionError("x")):
+            topics, src = nf.load_topics(self.cache)
+            self.assertEqual(src, "default")
+            self.assertEqual([t["id"] for t in topics], [t["id"] for t in nf.DEFAULT_TOPICS])
+            nf.save_cached_topics(self.cache, [{"id": "z", "label": "Z", "emoji": "🧪"}], NOW)
+            topics, src = nf.load_topics(self.cache)
+            self.assertEqual((src, topics[0]["id"]), ("cache", "z"))
+
+    def test_all_disabled_means_no_categories(self):
+        with mock.patch.object(nf.requests, "post", return_value=self._resp([cat_page("A", enabled=False)])):
+            self.assertEqual(nf.load_topics(self.cache), ([], "notion"))
+
+    def test_enabled_but_broken_falls_back(self):
+        with mock.patch.object(nf.requests, "post", return_value=self._resp([cat_page("A", query="", feeds="")])):
+            self.assertEqual(nf.load_topics(self.cache)[1], "default")
+
+    def test_pagination(self):
+        first, second = mock.Mock(), mock.Mock()
+        for r in (first, second):
+            r.raise_for_status.return_value = None
+        first.json.return_value = {"results": [cat_page("A", key="a")], "has_more": True, "next_cursor": "c1"}
+        second.json.return_value = {"results": [cat_page("B", key="b")], "has_more": False}
+        with mock.patch.object(nf.requests, "post", side_effect=[first, second]) as post:
+            pages = nf.fetch_category_pages()
+        self.assertEqual(len(pages), 2)
+        self.assertEqual(post.call_args.kwargs["json"]["start_cursor"], "c1")
+
+    def test_no_query_skips_newsapi(self):
+        with mock.patch.object(nf.requests, "get") as get:
+            self.assertEqual(nf.fetch_newsapi({"query": "", "feeds": []}, SINCE), [])
+        get.assert_not_called()
+
+    def test_selection_respects_limit(self):
+        cands = [art(f"https://a.jp/{i}", f"記事{i}", i) for i in range(1, 20)]
+        picked = nf.select_articles(cands, SINCE, {}, NOW.date(), set(), set(), limit=4)
+        self.assertEqual(len(picked), 4)
 
 
 class JstTest(unittest.TestCase):
