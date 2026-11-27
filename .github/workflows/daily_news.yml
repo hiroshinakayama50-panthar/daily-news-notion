@@ -7,7 +7,7 @@ on:
     - cron: "17 21 * * *"
   workflow_dispatch: # 手動実行も可能
 
-# data/seen_urls.json と docs/news.json をコミットして戻すため
+# data/seen_urls.json・data/categories.json・docs/news.json をコミットして戻すため
 permissions:
   contents: write
 
@@ -38,14 +38,16 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           NOTION_TOKEN:      ${{ secrets.NOTION_TOKEN }}
           NOTION_PARENT_ID:  ${{ secrets.NOTION_PARENT_ID }}
+          # 空ならコード内のカテゴリ設定DB IDを使う
+          DAYBREAK_CATEGORIES_DB_ID: ${{ vars.DAYBREAK_CATEGORIES_DB_ID }}
         run: python news_fetcher.py
 
-      - name: Commit seen URLs and news.json
+      - name: Commit seen URLs, categories and news.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           # 片方が存在しなくても、もう片方はコミットされるように1つずつ追加する
-          for f in data/seen_urls.json docs/news.json; do
+          for f in data/seen_urls.json data/categories.json docs/news.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if git diff --cached --quiet; then

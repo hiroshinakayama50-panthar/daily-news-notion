@@ -63,7 +63,7 @@ GitHubのActionsタブ → `Daily News → Notion` → `Run workflow` で手動�
 - URLを正規化して重複を除き、**前日以前に配信した記事は出さない**(`data/seen_urls.json`、14日保持)
 - 新着0件のカテゴリは表示しない
 - Notion に1日1ページ投稿し、`docs/news.json`(閲覧アプリ用)を出力
-- Actions が `data/seen_urls.json` と `docs/news.json` を毎朝コミットする
+- Actions が `data/seen_urls.json`・`data/categories.json`・`docs/news.json` を毎朝コミットする
   → 手元で作業する前に `git pull` すること
 
 ## 手元での確認
@@ -71,6 +71,7 @@ GitHubのActionsタブ → `Daily News → Notion` → `Run workflow` で手動�
 ```bash
 pip install -r requirements.txt
 python -m unittest discover -s tests -v   # ユニットテスト(キー不要)
+python news_fetcher.py --show-categories  # 使われるカテゴリ設定だけ表示
 python news_fetcher.py --fetch-only       # 取得と選別の結果だけ表示(費用ゼロ)
 python news_fetcher.py --dry-run          # 要約まで実行し news.dry-run.json に出力
                                           # (Notion投稿・seen更新なし、要 ANTHROPIC_API_KEY)
@@ -78,10 +79,31 @@ python news_fetcher.py --dry-run          # 要約まで実行し news.dry-run.j
 
 ## カスタマイズ
 
-### ジャンル・RSSの変更
+### ジャンル・RSSの変更(DAYBREAK P2: Notion の設定DB)
 
-`news_fetcher.py` の `TOPICS` リストを編集(`feeds` に日本語RSSのURLを並べる)。
-P2 で Notion の設定DBに移行予定。
+カテゴリは Notion の **「DAYBREAK カテゴリ設定」** DB(DAYBREAK のプロジェクトページ内)で管理する。
+コードの変更は不要で、**次回の配信から反映**される。
+
+| 列 | 内容 |
+|----|------|
+| Label | カテゴリ名(Notion の見出し・アプリに表示) |
+| Enabled | オンの行だけ配信(**最大8件**、超えた分は Order の大きいものから除外) |
+| Order | 表示順(小さい順) |
+| Key | 英小文字・数字の識別子(`tech` など)。一度決めたら変えない。空なら自動 |
+| ページアイコン | カテゴリの絵文字(未設定なら 📰) |
+| Color | Notion の callout 色 |
+| Query | NewsAPI の検索語(英語)。空なら NewsAPI を使わず RSS のみ |
+| Language | NewsAPI の言語 |
+| Feeds | RSS/Atom の URL。1行に1つ |
+
+- Query と Feeds の両方が空の行は使われない(ログに警告)
+- カテゴリが増えても、1日に要約する記事は合計32件まで(4件→各8件、8件→各4件)。API費用は P1 と同程度
+- 設定DBが読めないときは、前回読めた設定(`data/categories.json`)→ `news_fetcher.py` の `DEFAULT_TOPICS` の順に使う
+- 全行を Enabled オフにするとその日は配信しない
+- 反映前の確認: `python news_fetcher.py --show-categories`(要 `NOTION_TOKEN`)
+
+**初回のみ**: 設定DBの右上「…」→「接続」から、ニュース投稿に使っている Notion インテグレーションを追加する
+(追加するまでは内蔵の初期設定で動く)。
 
 ### 実行時刻の変更
 

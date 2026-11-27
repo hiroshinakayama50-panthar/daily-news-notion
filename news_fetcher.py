@@ -10,11 +10,17 @@ P1 の変更点:
 - docs/news.json を出力(P3 の閲覧アプリ用)
 - 日付を JST で扱う(Actions は UTC で動くため)
 
+P2 の変更点:
+- カテゴリを Notion の設定DB「DAYBREAK カテゴリ設定」から読む(Enabled の行だけ、最大8件)
+- 読めなかったときは前回読めた設定(data/categories.json)→ 内蔵の DEFAULT_TOPICS の順に使う
+- カテゴリ数が増えても1日の要約対象は合計 ARTICLE_BUDGET 件まで(費用を一定に保つ)
+
 使い方:
   python news_fetcher.py               # 本番(Notion 投稿・seen 更新・news.json 出力)
-  python news_fetcher.py --fetch-only  # 取得と重複除外の結果だけ表示(API キー不要、費用ゼロ)
+  python news_fetcher.py --fetch-only  # 取得と重複除外の結果だけ表示(Anthropic キー不要、費用ゼロ)
   python news_fetcher.py --dry-run     # Claude 要約まで行い news.dry-run.json に出力
                                        # (Notion 投稿と seen 更新はしない)
+  python news_fetcher.py --show-categories  # 使われるカテゴリ設定だけ表示
 """
 
 import argparse
@@ -37,19 +43,26 @@ BASE_DIR = Path(__file__).resolve().parent
 NOTION_DATABASE_ID = "fec6675c-7109-41fa-ad02-593482bd4c7f"
 CLAUDE_MODEL = "claude-sonnet-4-6"
 
+# カテゴリ設定DB(秘密情報ではないのでコードに置く。Actions の変数で上書きも可)
+CATEGORIES_DB_ID = os.environ.get("DAYBREAK_CATEGORIES_DB_ID") or "425ac7c3-d2da-8170-a12b-ef4446e8deb5"
+MAX_CATEGORIES = 8           # 有効にできるカテゴリの上限
+ARTICLE_BUDGET = 32          # 1日に要約する記事の合計上限(4カテゴリ×8件=P1と同じ費用)
+MIN_ARTICLES_PER_TOPIC = 3
+
 LOOKBACK_HOURS = 72          # この時間より古い記事は対象外
-MAX_ARTICLES_PER_TOPIC = 8   # Claude に渡す最大件数(費用の上限にもなる)
+MAX_ARTICLES_PER_TOPIC = 8   # 1カテゴリで Claude に渡す最大件数
 NEWSAPI_PAGE_SIZE = 20       # 重複除外で減る分を見込んで多めに取る
 SEEN_RETENTION_DAYS = 14     # 配信済みURLを覚えておく日数
 SEEN_PATH = BASE_DIR / "data" / "seen_urls.json"
+CATEGORIES_CACHE_PATH = BASE_DIR / "data" / "categories.json"
 NEWS_JSON_PATH = BASE_DIR / "docs" / "news.json"
 DRY_RUN_JSON_PATH = BASE_DIR / "news.dry-run.json"
 
 HTTP_HEADERS = {"User-Agent": "DAYBREAK/1.0 (+https://github.com/hiroshinakayama50-panthar)"}
 
-# ── ニュースジャンル設定 ────────────────────────────────
-# P2 で Notion の設定DBに移す予定。feeds は日本語RSS。
-TOPICS = [
+# ── ニュースジャンル設定(内蔵の初期値) ────────────────
+# 通常は Notion の設定DBを使う。DBも前回の設定も読めないときだけこれを使う。
+DEFAULT_TOPICS = [
     {
         "id": "tech",
         "label": "テクノロジー・AI",
@@ -98,6 +111,178 @@ TOPICS = [
         ],
     },
 ]
+
+NOTION_COLORS = {"blue", "green", "brown", "red", "orange", "yellow", "purple", "pink", "gray"}
+KEY_PATTERN = re.compile(r"^[a-z0-9][a-z0-9_-]{0,31}$")
+
+
+# ── カテゴリ設定の読み込み(Notion 設定DB) ─────────────
+def _plain_text(prop: dict | None) -> str:
+    """title / rich_text プロパティを1つの文字列に。"""
+    if not prop:
+        return ""
+    parts = prop.get(prop.get("type") or "", []) or []
+    return "".join(p.get("plain_text") or (p.get("text") or {}).get("content", "") for p in parts).strip()
+
+
+def parse_feeds(value: str) -> tuple[list[str], list[str]]:
+    """改行・空白・カンマ区切りの URL を (有効なもの, 無効なもの) に分ける。重複は除く。"""
+    valid, invalid = [], []
+    for token in re.split(r"[\s,、]+", value or ""):
+        if not token:
+            continue
+        if re.match(r"^https?://[^/\s]+", token):
+            if token not in valid:
+                valid.append(token)
+        else:
+            invalid.append(token)
+    return valid, invalid
+
+
+def parse_category_page(page: dict) -> tuple[dict | None, str | None]:
+    """設定DBの1行を topic dict に変換する。使えない行は (None, 理由) を返す。"""
+    props = page.get("properties") or {}
+    label = _plain_text(props.get("Label"))
+    if not label:
+        return None, "Label が空"
+
+    query = _plain_text(props.get("Query"))
+    feeds, bad_feeds = parse_feeds(_plain_text(props.get("Feeds")))
+    if not query and not feeds:
+        return None, f"「{label}」は Query も Feeds も空"
+
+    key = _plain_text(props.get("Key")).lower()
+    if not KEY_PATTERN.match(key):
+        # Key 未入力・不正なときはページIDから作る(行を消さない限り変わらない)
+        key = "c" + (page.get("id") or "").replace("-", "")[:8]
+
+    color = ((props.get("Color") or {}).get("select") or {}).get("name") or "gray"
+    if color not in NOTION_COLORS:
+        color = "gray"
+    language = ((props.get("Language") or {}).get("select") or {}).get("name") or "en"
+
+    icon = page.get("icon") or {}
+    emoji = icon.get("emoji") if icon.get("type") == "emoji" else None
+
+    order = (props.get("Order") or {}).get("number")
+    topic = {
+        "id": key,
+        "label": label,
+        "emoji": emoji or "📰",
+        "color": f"{color}_background",
+        "query": query,
+        "language": language,
+        "feeds": feeds,
+        "order": order if isinstance(order, (int, float)) else 999,
+    }
+    warning = f"「{label}」の Feeds で URL ではない値を無視: {', '.join(bad_feeds)}" if bad_feeds else None
+    return topic, warning
+
+
+def topics_from_pages(pages: list[dict]) -> tuple[list[dict], list[str]]:
+    """有効な行を並べ替え、Key の重複を避け、上限 MAX_CATEGORIES 件にして返す。"""
+    topics, warnings = [], []
+    for page in pages:
+        if page.get("archived") or page.get("in_trash"):
+            continue
+        if not ((page.get("properties") or {}).get("Enabled") or {}).get("checkbox"):
+            continue
+        topic, note = parse_category_page(page)
+        if note:
+            warnings.append(note)
+        if topic:
+            topics.append(topic)
+
+    topics.sort(key=lambda t: (t["order"], t["label"]))
+    used = set()
+    for t in topics:
+        if t["id"] in used:
+            warnings.append(f"Key「{t['id']}」が重複しているため「{t['label']}」の Key を自動で振り直しました")
+            t["id"] = f"{t['id']}-{len(used) + 1}"
+        used.add(t["id"])
+    if len(topics) > MAX_CATEGORIES:
+        dropped = [t["label"] for t in topics[MAX_CATEGORIES:]]
+        warnings.append(f"有効なカテゴリが{MAX_CATEGORIES}件を超えたため除外: {', '.join(dropped)}")
+        topics = topics[:MAX_CATEGORIES]
+    return topics, warnings
+
+
+def fetch_category_pages() -> list[dict]:
+    """設定DBの全行を取得する(失敗時は例外)。"""
+    pages, cursor = [], None
+    while True:
+        body: dict = {"page_size": 100}
+        if cursor:
+            body["start_cursor"] = cursor
+        resp = requests.post(
+            f"https://api.notion.com/v1/databases/{CATEGORIES_DB_ID}/query",
+            headers=notion_headers(),
+            json=body,
+            timeout=30,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        pages.extend(data.get("results", []))
+        if not data.get("has_more"):
+            return pages
+        cursor = data.get("next_cursor")
+
+
+def load_cached_topics(path: Path) -> list[dict]:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return []
+    topics = data.get("categories") if isinstance(data, dict) else None
+    if not isinstance(topics, list):
+        return []
+    return [t for t in topics if isinstance(t, dict) and t.get("id") and t.get("label")]
+
+
+def save_cached_topics(path: Path, topics: list[dict], fetched_at: datetime) -> None:
+    write_json(path, {"fetched_at": fetched_at.isoformat(timespec="seconds"), "categories": topics})
+
+
+def load_topics(cache_path: Path = CATEGORIES_CACHE_PATH, save_cache: bool = False,
+                now: datetime | None = None) -> tuple[list[dict], str]:
+    """(カテゴリ一覧, 取得元) を返す。取得元は notion / cache / default。
+    Notion から読めて有効な行が0件なら、意図的に全部オフにしたとみなして空を返す。"""
+    if not os.environ.get("NOTION_TOKEN"):
+        print("  ⚠ NOTION_TOKEN がないため設定DBは読みません")
+    else:
+        try:
+            pages = fetch_category_pages()
+            enabled_rows = sum(
+                1 for p in pages
+                if ((p.get("properties") or {}).get("Enabled") or {}).get("checkbox")
+                and not (p.get("archived") or p.get("in_trash"))
+            )
+            topics, warnings = topics_from_pages(pages)
+            for w in warnings:
+                print(f"  ⚠ {w}")
+            if topics:
+                if save_cache:
+                    save_cached_topics(cache_path, topics, now or now_jst())
+                return topics, "notion"
+            if enabled_rows == 0:
+                return [], "notion"
+            print("  ⚠ 有効な行はあるが、どれも設定が不完全なため使えません")
+        except (requests.RequestException, ValueError) as e:
+            print(f"  ⚠ カテゴリ設定DBの読み込みに失敗: {e}")
+
+    cached = load_cached_topics(cache_path)
+    if cached:
+        print(f"  → 前回の設定({cache_path.name})を使います")
+        return cached, "cache"
+    print("  → 内蔵の初期設定を使います")
+    return [dict(t) for t in DEFAULT_TOPICS], "default"
+
+
+def per_topic_limit(n_topics: int) -> int:
+    """カテゴリ数に応じた1カテゴリあたりの上限。合計を ARTICLE_BUDGET 以内に抑える。"""
+    if n_topics <= 0:
+        return MAX_ARTICLES_PER_TOPIC
+    return max(MIN_ARTICLES_PER_TOPIC, min(MAX_ARTICLES_PER_TOPIC, ARTICLE_BUDGET // n_topics))
 
 
 # ── 日付ユーティリティ ──────────────────────────────────
@@ -169,13 +354,15 @@ def clean_text(value: str, limit: int = 300) -> str:
 
 # ── 取得: NewsAPI ───────────────────────────────────────
 def fetch_newsapi(topic: dict, since: datetime) -> list[dict]:
+    if not topic.get("query"):
+        return []  # Query 未設定のカテゴリは RSS のみ
     api_key = os.environ.get("NEWSAPI_KEY")
     if not api_key:
         print("  ⚠ NEWSAPI_KEY がないため NewsAPI をスキップ")
         return []
     params = {
         "q": topic["query"],
-        "language": topic["language"],
+        "language": topic.get("language") or "en",
         "from": since.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"),
         "sortBy": "publishedAt",
         "pageSize": NEWSAPI_PAGE_SIZE,
@@ -198,7 +385,7 @@ def fetch_newsapi(topic: dict, since: datetime) -> list[dict]:
             "url": a.get("url") or "",
             "source": (a.get("source") or {}).get("name") or "NewsAPI",
             "published": parse_iso(a.get("publishedAt") or ""),
-            "lang": topic["language"],
+            "lang": topic.get("language") or "en",
         })
     return results
 
@@ -278,8 +465,9 @@ def select_articles(
     used_keys: set[str],
     used_titles: set[str],
     stats: dict | None = None,
+    limit: int = MAX_ARTICLES_PER_TOPIC,
 ) -> list[dict]:
-    """新しい順に並べ、条件を満たすものを最大 MAX_ARTICLES_PER_TOPIC 件返す。
+    """新しい順に並べ、条件を満たすものを最大 limit 件返す。
     used_keys / used_titles はカテゴリをまたいだ重複除外のため呼び出し側と共有する。"""
     stats = stats if stats is not None else {}
     for k in ("old", "dup", "seen"):
@@ -304,7 +492,7 @@ def select_articles(
         if is_already_delivered(key, seen, today):
             stats["seen"] += 1
             continue
-        if len(picked) >= MAX_ARTICLES_PER_TOPIC:
+        if len(picked) >= limit:
             stats["over"] = stats.get("over", 0) + 1  # 上限超過(ログの件数を正しく出すため最後まで数える)
             continue
         used_keys.add(key)
@@ -314,12 +502,13 @@ def select_articles(
     return picked
 
 
-def collect_topic(topic: dict, since: datetime, seen, today, used_keys, used_titles):
+def collect_topic(topic: dict, since: datetime, seen, today, used_keys, used_titles,
+                  limit: int = MAX_ARTICLES_PER_TOPIC):
     candidates = fetch_newsapi(topic, since)
     for feed in topic.get("feeds", []):
         candidates.extend(fetch_rss(feed))
     stats: dict = {}
-    picked = select_articles(candidates, since, seen, today, used_keys, used_titles, stats)
+    picked = select_articles(candidates, since, seen, today, used_keys, used_titles, stats, limit)
     print(
         f"  → 候補 {len(candidates)}件 / 古い {stats['old']} / 重複 {stats['dup']}"
         f" / 配信済み {stats['seen']} / 上限超過 {stats.get('over', 0)} / 採用 {len(picked)}件"
@@ -598,12 +787,28 @@ def main(argv: list[str] | None = None) -> int:
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--fetch-only", action="store_true", help="取得と選別の結果だけ表示する")
     mode.add_argument("--dry-run", action="store_true", help="要約まで行い Notion 投稿と seen 更新はしない")
+    mode.add_argument("--show-categories", action="store_true", help="使われるカテゴリ設定だけ表示する")
     args = parser.parse_args(argv)
 
     generated_at = now_jst()
     today = generated_at.date()
     since = generated_at - timedelta(hours=LOOKBACK_HOURS)
     print(f"=== DAYBREAK 開始: {today} (対象: {since:%m/%d %H:%M} JST 以降) ===\n")
+
+    production = not (args.fetch_only or args.dry_run or args.show_categories)
+    print("🗂 カテゴリ設定を読み込み中...")
+    topics, source = load_topics(save_cache=production, now=generated_at)
+    limit = per_topic_limit(len(topics))
+    print(f"  → 取得元: {source} / {len(topics)}カテゴリ / 1カテゴリ最大{limit}件")
+    for t in topics:
+        print(f"    {t['emoji']} {t['label']} [{t['id']}] NewsAPI:{'あり' if t.get('query') else 'なし'}"
+              f" RSS:{len(t.get('feeds', []))}本")
+    print()
+    if args.show_categories:
+        return 0
+    if not topics:
+        print("❌ 有効なカテゴリがありません(設定DBで Enabled をオンにしてください)。終了します。")
+        return 0
 
     seen = load_seen(SEEN_PATH, today)
     used_keys: set[str] = set()
@@ -615,9 +820,9 @@ def main(argv: list[str] | None = None) -> int:
         client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
 
     sections = []
-    for topic in TOPICS:
+    for topic in topics:
         print(f"📡 {topic['label']}")
-        articles = collect_topic(topic, since, seen, today, used_keys, used_titles)
+        articles = collect_topic(topic, since, seen, today, used_keys, used_titles, limit)
         if not articles:
             print("  → 新着なし。このカテゴリは表示しません\n")
             continue
