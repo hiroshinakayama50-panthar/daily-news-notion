@@ -232,6 +232,7 @@ class SummaryAndOutputTest(unittest.TestCase):
         json.dumps(news, ensure_ascii=False)  # シリアライズできること
         self.assertEqual(news["date"], "2026-11-24")
         self.assertEqual(news["categories"][0]["id"], "tech")
+        self.assertEqual(news["categories"][0]["color"], "blue")
         self.assertEqual(news["categories"][0]["items"][0]["published_at"], "2026-11-24T06:00+09:00")
 
 

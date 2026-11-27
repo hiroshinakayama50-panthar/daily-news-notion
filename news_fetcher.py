@@ -752,6 +752,7 @@ def build_news_json(sections: list[dict], today: date, generated_at: datetime) -
             "id": topic["id"],
             "label": topic["label"],
             "emoji": topic["emoji"],
+            "color": (topic.get("color") or "gray_background").replace("_background", ""),
             "top": {"title": data["top_title"], "body": data["top_body"], "url": top["url"]},
             "trend": data["trend"],
             "items": [

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DAYBREAK</title>
+  <meta name="description" content="毎朝のニュース要約 DAYBREAK">
+  <meta name="theme-color" content="#FFC21A" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1830" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFC21A'/%3E%3Cpath d='M14 38a18 18 0 0 1 36 0z' fill='%23E8472A'/%3E%3Crect x='8' y='38' width='48' height='4' rx='2' fill='%2314213D'/%3E%3Crect x='14' y='46' width='36' height='3' rx='1.5' fill='%2314213D' opacity='.55'/%3E%3Crect x='14' y='52' width='24' height='3' rx='1.5' fill='%2314213D' opacity='.55'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#FFC21A"/>
+          <path d="M14 38a18 18 0 0 1 36 0z" fill="#E8472A"/>
+          <rect x="8" y="38" width="48" height="4" rx="2" fill="#14213D"/>
+          <rect x="14" y="46" width="36" height="3" rx="1.5" fill="#14213D" opacity=".55"/>
+          <rect x="14" y="52" width="24" height="3" rx="1.5" fill="#14213D" opacity=".55"/>
+        </svg>
+        <span class="wordmark">DAYBREAK</span>
+      </div>
+      <button class="refresh" id="refresh" type="button" aria-label="再読み込み">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <div class="dateline">
+      <h1 class="date" id="date">&nbsp;</h1>
+      <p class="meta" id="meta">読み込み中…</p>
+    </div>
+  </header>
+
+  <nav class="chips" id="chips" aria-label="カテゴリ"></nav>
+
+  <div class="notice" id="notice" hidden></div>
+
+  <main id="main" aria-live="polite">
+    <div class="skeleton" aria-hidden="true">
+      <div></div><div></div><div></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="https://www.notion.so/fec6675c710941faad02593482bd4c7f" target="_blank" rel="noopener">Notionのアーカイブ</a>
+    <span aria-hidden="true">·</span>
+    <span>要約: Claude</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

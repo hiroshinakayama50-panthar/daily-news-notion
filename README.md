@@ -66,6 +66,26 @@ GitHubのActionsタブ → `Daily News → Notion` → `Run workflow` で手動�
 - Actions が `data/seen_urls.json`・`data/categories.json`・`docs/news.json` を毎朝コミットする
   → 手元で作業する前に `git pull` すること
 
+## 閲覧アプリ(DAYBREAK P3)
+
+`docs/` に置いた静的なWebアプリ(`index.html` / `app.js` / `style.css`)が `docs/news.json` を読んで表示する。
+ビルド不要。Actions が毎朝 `docs/news.json` をコミットすると、GitHub Pages に自動で反映される。
+
+- カテゴリのチップで各セクションへ移動、トップ記事+一覧+今日のトレンドを表示
+- 今日の配信がまだのときは「前日の内容を表示しています」と表示
+- ダークモード対応、右上のボタンで再読み込み(30分以上たって画面に戻ると自動で再読み込み)
+
+**公開手順(1回だけ)**: リポジトリの Settings → Pages → Build and deployment で
+Source を「Deploy from a branch」、Branch を `main` / `/docs` にして Save。
+数分後に `https://hiroshinakayama50-panthar.github.io/daily-news-notion/` で開ける。
+※ 非公開リポジトリで Pages を使うには GitHub Pro 以上が必要。Pages のサイト自体は誰でも見られる。
+
+手元で見る場合:
+
+```bash
+cd docs && python3 -m http.server 8000   # http://localhost:8000 を開く
+```
+
 ## 手元での確認
 
 ```bash
