@@ -1,0 +1,63 @@
+name: DAYBREAK Settings
+
+# アプリの設定画面から起動される(手動実行も可。changes を空にすると設定DBを読み直すだけ)
+on:
+  workflow_dispatch:
+    inputs:
+      changes:
+        description: "設定画面からの変更(JSON)。空なら設定DBを読み直して docs/settings.json を更新するだけ"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+# 設定の保存同士は順番に処理する(アプリ側も実行中は次の保存を受け付けない)
+concurrency:
+  group: daybreak-settings
+  cancel-in-progress: false
+
+jobs:
+  settings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Apply changes to Notion
+        id: sync
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          DAYBREAK_CATEGORIES_DB_ID: ${{ vars.DAYBREAK_CATEGORIES_DB_ID }}
+          # 入力はシェルに埋め込まず環境変数で渡す(中身の検証は settings_sync.py が行う)
+          DAYBREAK_CHANGES: ${{ inputs.changes }}
+        run: python settings_sync.py
+
+      # 一部の変更が失敗しても、結果(エラー内容)をアプリに返すためにコミットする
+      - name: Commit settings.json
+        if: always() && hashFiles('docs/settings.json') != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add docs/settings.json
+          if git diff --cached --quiet; then
+            echo "変更なし"
+            exit 0
+          fi
+          git commit -m "chore: update settings.json"
+          # 毎朝の配信と同時に push した場合に備えて数回やり直す
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

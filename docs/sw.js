@@ -1,13 +1,14 @@
-// DAYBREAK Service Worker(P4)
+// DAYBREAK Service Worker(P4、P5 で settings を追加)
 // - news.json と画面(HTML)はネット優先。つながらないときだけ前回の内容を返す
 // - CSS・JS・アイコンはキャッシュを先に返し、裏で更新する
 // 画面のファイルを変えたら VERSION を上げる(古いキャッシュが消える)
-const VERSION = "daybreak-v1";
+const VERSION = "daybreak-v2";
 const SHELL = [
   "./",
   "index.html",
   "style.css",
   "app.js",
+  "settings.js",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/favicon-32.png",
@@ -63,9 +64,10 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // 記事リンクなど外部には触らない
 
-  if (url.pathname.endsWith("/news.json")) {
+  if (url.pathname.endsWith("/news.json") || url.pathname.endsWith("/settings.json")) {
     // ?t=... の付いた URL でも同じキーで保存する
-    event.respondWith(networkFirst(req, new URL("news.json", self.registration.scope).href));
+    const name = url.pathname.endsWith("/news.json") ? "news.json" : "settings.json";
+    event.respondWith(networkFirst(req, new URL(name, self.registration.scope).href));
   } else if (req.mode === "navigate") {
     event.respondWith(networkFirst(req, new URL("./", self.registration.scope).href));
   } else {
