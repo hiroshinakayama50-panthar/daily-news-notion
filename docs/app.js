@@ -59,9 +59,9 @@
     const diff = (Date.now() - new Date(iso).getTime()) / 60000;
     if (!isFinite(diff)) return "";
     if (diff < 1) return "たった今";
-    if (diff < 60) return `${Math.round(diff)}分前`;
-    if (diff < 60 * 24) return `${Math.round(diff / 60)}時間前`;
-    return `${Math.round(diff / 60 / 24)}日前`;
+    if (diff < 60) return `${Math.floor(diff)}分前`;
+    if (diff < 60 * 24) return `${Math.floor(diff / 60)}時間前`;
+    return `${Math.floor(diff / 60 / 24)}日前`;
   }
 
   // 「ITmedia AI＋ 最新記事一覧」「Foo | Bar」などを短く
@@ -74,7 +74,7 @@
   }
 
   // ── 描画 ────────────────────────────────
-  function renderHeader(data) {
+  function renderHeader(data, fromCache) {
     const { main, sub } = formatDateHeading(data.date);
     const date = $("date");
     date.replaceChildren(main, el("small", {}, sub));
@@ -84,7 +84,10 @@
 
     const notice = $("notice");
     const today = jstToday();
-    if (data.date < today) {
+    if (fromCache) {
+      notice.textContent = "オフラインのため、前回読み込んだ内容を表示しています。";
+      notice.hidden = false;
+    } else if (data.date < today) {
       const { main: m } = formatDateHeading(data.date);
       notice.textContent = `今日の配信はまだ届いていません。${m}の内容を表示しています。`;
       notice.hidden = false;
@@ -165,11 +168,11 @@
     if (retry) retry.addEventListener("click", load);
   }
 
-  function render(data) {
+  function render(data, fromCache = false) {
     if (!data || !Array.isArray(data.categories) || !data.date) {
       throw new Error("news.json の形式が想定と違います");
     }
-    renderHeader(data);
+    renderHeader(data, fromCache);
     if (data.categories.length === 0) {
       renderEmpty("🌅", "この日は新着ニュースがありませんでした。", false);
       return;
@@ -186,7 +189,7 @@
     try {
       const resp = await fetch(`${NEWS_URL}?t=${Date.now()}`, { cache: "no-store" });
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-      render(await resp.json());
+      render(await resp.json(), resp.headers.get("x-daybreak-cache") === "1");
       lastLoaded = Date.now();
     } catch (err) {
       console.error(err);
@@ -208,4 +211,12 @@
   window.DAYBREAK = { shortSource, formatDateHeading, relativeTime };
 
   load();
+
+  // P4: ホーム画面から開いたときもオフラインで前回の内容を見られるようにする
+  // (Service Worker は https か localhost でしか動かない。ブラウザ側で判定される)
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("sw.js").catch((err) => console.warn("SW 登録失敗", err));
+    });
+  }
 })();

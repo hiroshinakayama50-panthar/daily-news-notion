@@ -7,20 +7,21 @@
   <meta name="description" content="毎朝のニュース要約 DAYBREAK">
   <meta name="theme-color" content="#FFC21A" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0E1830" media="(prefers-color-scheme: dark)">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFC21A'/%3E%3Cpath d='M14 38a18 18 0 0 1 36 0z' fill='%23E8472A'/%3E%3Crect x='8' y='38' width='48' height='4' rx='2' fill='%2314213D'/%3E%3Crect x='14' y='46' width='36' height='3' rx='1.5' fill='%2314213D' opacity='.55'/%3E%3Crect x='14' y='52' width='24' height='3' rx='1.5' fill='%2314213D' opacity='.55'/%3E%3C/svg%3E">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="DAYBREAK">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="masthead">
     <div class="masthead-inner">
       <div class="brand">
-        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
-          <rect width="64" height="64" rx="14" fill="#FFC21A"/>
-          <path d="M14 38a18 18 0 0 1 36 0z" fill="#E8472A"/>
-          <rect x="8" y="38" width="48" height="4" rx="2" fill="#14213D"/>
-          <rect x="14" y="46" width="36" height="3" rx="1.5" fill="#14213D" opacity=".55"/>
-          <rect x="14" y="52" width="24" height="3" rx="1.5" fill="#14213D" opacity=".55"/>
-        </svg>
+        <img class="logo" src="icons/icon.svg" alt="" width="30" height="30">
         <span class="wordmark">DAYBREAK</span>
       </div>
       <button class="refresh" id="refresh" type="button" aria-label="再読み込み">
