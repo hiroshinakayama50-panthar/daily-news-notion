@@ -80,6 +80,14 @@ Source を「Deploy from a branch」、Branch を `main` / `/docs` にして Sav
 数分後に `https://hiroshinakayama50-panthar.github.io/daily-news-notion/` で開ける。
 ※ 非公開リポジトリで Pages を使うには GitHub Pro 以上が必要。Pages のサイト自体は誰でも見られる。
 
+### ホーム画面に追加(DAYBREAK P4)
+
+- **Android(Chrome)**: アプリを開き、右上「︙」→「ホーム画面に追加」または「アプリをインストール」
+- **iPhone(Safari)**: 共有ボタン →「ホーム画面に追加」
+- ホーム画面から開くとアドレスバーなしの全画面で起動する。オフラインでも前回読み込んだ内容を表示する
+- アイコンの元データは `docs/icons/icon.svg`(角丸)と `icon-maskable.svg`(全面)。PNG はここから書き出したもの
+- `docs/` の画面ファイル(HTML/CSS/JS)を変えたら `docs/sw.js` の `VERSION` を上げる(端末側の古いキャッシュを捨てるため)。`news.json` は毎回ネットから取るので不要
+
 手元で見る場合:
 
 ```bash
