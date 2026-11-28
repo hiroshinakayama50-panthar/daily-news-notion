@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-27T17:54:24+09:00",
+  "fetched_at": "2026-11-28T12:19:57+09:00",
   "categories": [
     {
       "id": "tech",
@@ -35,7 +35,9 @@
       "query": "mountaineering climbing outdoor hiking",
       "language": "en",
       "feeds": [
-        "https://yamahack.com/feed"
+        "https://yamahack.com/feed",
+        "https://funq.jp/peaks/feed/",
+        "https://www.climbing-net.com/feed"
       ],
       "order": 3
     },
