@@ -88,6 +88,29 @@ Source を「Deploy from a branch」、Branch を `main` / `/docs` にして Sav
 - アイコンの元データは `docs/icons/icon.svg`(角丸)と `icon-maskable.svg`(全面)。PNG はここから書き出したもの
 - `docs/` の画面ファイル(HTML/CSS/JS)を変えたら `docs/sw.js` の `VERSION` を上げる(端末側の古いキャッシュを捨てるため)。`news.json` は毎回ネットから取るので不要
 
+### アプリ内のカテゴリ設定(DAYBREAK P5)
+
+右上の設定ボタン(スライダーのアイコン)から、カテゴリのオン/オフ・並べ替え・追加・編集・削除ができる。
+**次回の配信から反映**される。Notion の設定DBを直接編集してもよい(アプリで「Notion から読み直す」を押すと表示が更新される)。
+
+仕組み: アプリは Notion を直接呼べないので、GitHub の **「DAYBREAK Settings」ワークフロー**(`.github/workflows/settings.yml`)を起動する。
+Actions が `settings_sync.py` で設定DBを更新し、全行(オフの行も含む)を `docs/settings.json` に書き出してコミットする。
+アプリは `settings.json` の `last_request` を見て反映完了を確認する(30秒〜1分)。
+
+**最初に1回だけ**:
+
+1. GitHub で Fine-grained token を作る(https://github.com/settings/personal-access-tokens/new)
+   - Repository access: **Only select repositories** → `daily-news-notion`
+   - Permissions → Repository permissions → **Actions: Read and write**(他は不要)
+2. アプリの設定画面の「GitHub との接続」に貼り付けて保存(その端末のブラウザにだけ保存される。期限が切れたら貼り直す)
+3. 「Notion から読み込む」を押す(`docs/settings.json` が作られる)
+   ※ Actions タブから「DAYBREAK Settings」を `Run workflow`(changes は空)で実行しても同じ
+
+メモ:
+- 削除は Notion のゴミ箱へ移動(30日以内なら Notion で復元できる)。一時的に止めるならオフにする
+- トークンは github.io の同じドメインで動く自分の他のアプリからも読める点に注意(権限はこのリポジトリの Actions だけに絞る)
+- 反映に失敗した項目は画面にエラーとして表示され、Actions の実行も失敗(赤)になる
+
 手元で見る場合:
 
 ```bash
@@ -99,6 +122,7 @@ cd docs && python3 -m http.server 8000   # http://localhost:8000 を開く
 ```bash
 pip install -r requirements.txt
 python -m unittest discover -s tests -v   # ユニットテスト(キー不要)
+python settings_sync.py                   # 設定DBを docs/settings.json に書き出すだけ(要 NOTION_TOKEN)
 python news_fetcher.py --show-categories  # 使われるカテゴリ設定だけ表示
 python news_fetcher.py --fetch-only       # 取得と選別の結果だけ表示(費用ゼロ)
 python news_fetcher.py --dry-run          # 要約まで実行し news.dry-run.json に出力
