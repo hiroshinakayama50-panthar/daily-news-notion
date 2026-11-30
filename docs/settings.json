@@ -1,0 +1,80 @@
+{
+  "app": "DAYBREAK",
+  "schema_version": 1,
+  "updated_at": "2026-11-30T19:49:56+09:00",
+  "max_enabled": 8,
+  "notion_db_url": "https://www.notion.so/425ac7c3d2da8170a12bef4446e8deb5",
+  "categories": [
+    {
+      "id": "425ac7c3d2da8123a87effd8385a342f",
+      "key": "tech",
+      "label": "テクノロジー・AI",
+      "emoji": "🤖",
+      "enabled": true,
+      "order": 1,
+      "query": "artificial intelligence OR AI technology OR tech",
+      "feeds": [
+        "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+        "https://www.publickey1.jp/atom.xml"
+      ],
+      "language": "en",
+      "color": "blue",
+      "url": "https://app.notion.com/p/AI-425ac7c3d2da8123a87effd8385a342f"
+    },
+    {
+      "id": "425ac7c3d2da81b6af88d735da7225f9",
+      "key": "business",
+      "label": "ビジネス・経済",
+      "emoji": "💹",
+      "enabled": true,
+      "order": 2,
+      "query": "business economy market Japan",
+      "feeds": [
+        "https://rss.itmedia.co.jp/rss/2.0/business.xml",
+        "https://toyokeizai.net/list/feed/rss"
+      ],
+      "language": "en",
+      "color": "green",
+      "url": "https://app.notion.com/p/425ac7c3d2da81b6af88d735da7225f9"
+    },
+    {
+      "id": "425ac7c3d2da8162be29f9c1841f4853",
+      "key": "outdoor",
+      "label": "登山・アウトドア",
+      "emoji": "🏔️",
+      "enabled": true,
+      "order": 3,
+      "query": "mountaineering climbing outdoor hiking",
+      "feeds": [
+        "https://yamahack.com/feed",
+        "https://funq.jp/peaks/feed/",
+        "https://www.climbing-net.com/feed"
+      ],
+      "language": "en",
+      "color": "brown",
+      "url": "https://app.notion.com/p/425ac7c3d2da8162be29f9c1841f4853"
+    },
+    {
+      "id": "425ac7c3d2da81ca8dd5d00ff7820c7f",
+      "key": "f1",
+      "label": "F1・モータースポーツ",
+      "emoji": "🏎️",
+      "enabled": true,
+      "order": 4,
+      "query": "Formula 1 F1 motorsport racing",
+      "feeds": [
+        "https://www.as-web.jp/f1/feed",
+        "https://jp.motorsport.com/rss/f1/news/"
+      ],
+      "language": "en",
+      "color": "red",
+      "url": "https://app.notion.com/p/F1-425ac7c3d2da81ca8dd5d00ff7820c7f"
+    }
+  ],
+  "warnings": [],
+  "last_request": {
+    "id": "2984948c-140b-4918-b6db-8f0ede6f55e2",
+    "applied": 0,
+    "errors": []
+  }
+}
