@@ -1,8 +1,8 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T11:44:36+09:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T18:58:03+09:00",
   "categories": [
     {
       "id": "tech",
@@ -10,83 +10,83 @@
       "emoji": "🤖",
       "color": "blue",
       "top": {
-        "title": "参天製薬が1年で4000のAIエージェント創出",
-        "body": "参天製薬はMicrosoft Copilotを導入し、現場主導で約1年間に約4000個のAIエージェントを生み出した。MRの面談練習用AI活用や業務時間削減を実現し、導入後1年でプラスのROIを達成するなど、企業のAI活用の成功モデルとして注目される。",
-        "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html"
+        "title": "Google、AI学習利用を拒否可能に",
+        "body": "Googleは検索履歴などの利用履歴について、保存を維持したまま生成AIモデルのトレーニングへの利用だけを拒否できる新設定を追加すると発表した。今後数カ月かけて世界で段階的に提供される予定で、ユーザーのプライバシー管理の選択肢が広がる。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/"
       },
-      "trend": "企業のAI活用が実導入フェーズへ本格移行し、現場主導のエージェント活用や月額固定AIサービスなど、実践的・経済的なAI利用の形が具体化してきている。",
+      "trend": "AIのプライバシー管理・著作権・品質保証など、AI活用の拡大に伴う信頼性・透明性への対応が各社・各機関で加速している。",
       "items": [
         {
-          "title": "さくらインターネットが月額固定AIサービス発表",
-          "original_title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定",
-          "summary": "さくらインターネットがシステム組み込み向けに月額固定料金でAIを提供する「シンプルAI」を発表した。",
-          "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+          "title": "日立、生成AI融合で工数50%削減の新基盤",
+          "original_title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+          "summary": "日立製作所が製造ナレッジを生成AIで一元管理する新プラットフォームを提供開始し、検索時間を月14時間削減する効果を確認した。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-30T11:00+09:00"
+          "published_at": "2026-12-01T16:00+09:00"
         },
         {
-          "title": "AI時代におけるERPとFit to Standardの限界",
-          "original_title": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
-          "summary": "業務を標準機能に合わせるFit to Standardの現状とAI時代のERPの役割を専門家が解説する。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-11-30T09:00+09:00"
-        },
-        {
-          "title": "AI時代の緊急パッチ対応、企業が決めるべき3点",
-          "original_title": "AI時代の「緊急パッチ」、どう対応？ 企業が事前に決めておくべき3つのこと",
-          "summary": "AI時代に増加する緊急パッチへの対応として、企業が事前に決めておくべき3つのポイントを解説する。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-11-30T08:00+09:00"
-        },
-        {
-          "title": "Claude Codeでエンジニアの役割はどう変わるか",
-          "original_title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
-          "summary": "AIコーディングエージェントの普及でエンジニアの仕事は変化しつつも、米国では求人数が15％増加している。",
-          "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-11-30T07:00+09:00"
-        },
-        {
-          "title": "Autodeskが鉄道設計向け3層AI技術戦略を披露",
-          "original_title": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」",
-          "summary": "Autodeskが点群からの線路抽出やAI設計支援など鉄道設計を支える3層技術戦略をローマで発表した。",
-          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-11-30T07:00+09:00"
-        },
-        {
-          "title": "参天製薬が1年で4000のAIエージェントを創出",
-          "original_title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-          "summary": "参天製薬はCopilot導入から約1年で4000個のAIエージェントを現場主導で生み出しROIを達成した。",
-          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-11-30T06:30+09:00"
-        },
-        {
-          "title": "MCP仕様、半年ごとの定期アップデートを発表",
-          "original_title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
-          "summary": "Agentic AI FoundationがMCPの仕様更新を3月と9月の年2回定期的に行うと発表した。",
-          "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+          "title": "AWS、数学的厳密デバッグ「Project C2」発表",
+          "original_title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+          "summary": "AWSがAIエージェントとLeanコードを活用し、極めて稀なバグも発見・修正できる数学的検証ツールをre:Inventで発表した。",
+          "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
           "source": "Publickey",
           "lang": "ja",
-          "published_at": "2026-11-30T00:08+09:00"
+          "published_at": "2026-12-01T15:09+09:00"
         },
         {
-          "title": "新規開発ブラウザ「Ladybird」がアルファ版に到達",
-          "original_title": "ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に",
-          "summary": "独自のレンダリングエンジンとJavaScriptエンジンをゼロから開発するブラウザLadybirdがアルファ版に達した。",
-          "url": "https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html",
-          "source": "Publickey",
+          "title": "AI歓迎の「星新一賞」が14年の歴史に幕",
+          "original_title": "AIも歓迎「星新一賞」終了 最終回の応募、3割増の2725編 創設14年で「役割果たした」",
+          "summary": "AIを活用した作品も受け入れた星新一賞が最終回を迎え、応募数が前回比3割増の2725編を記録して役割を終えた。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/",
+          "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-30T00:06+09:00"
+          "published_at": "2026-12-01T13:07+09:00"
+        },
+        {
+          "title": "CursorがGrok Buildに改称し高速化",
+          "original_title": "Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化",
+          "summary": "SpaceXSIがAIコーディングツールCursorをGrok Buildに改称し、イチから書き直したことで高速化を実現したと発表した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-12-01T11:24+09:00"
+        },
+        {
+          "title": "Apple、SiriのニュースAI回答でBBC等と契約",
+          "original_title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+          "summary": "AppleがSiri AIのニュース回答強化のためAP通信やBBCなど世界の報道機関と商業契約を締結し、参照元リンクも表示する。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-12-01T08:31+09:00"
+        },
+        {
+          "title": "デジ庁AI「源内」をネギま作者が漫画化",
+          "original_title": "デジ庁のAI「源内」がまさかの擬人化 「メロい」「漫画出している場合じゃない」など賛否 「ネギま！」作者の政務官が描き下ろし",
+          "summary": "デジタル庁が政府向けAI基盤「源内」を擬人化した漫画を公式SNSで公開し、ネット上で賛否両論の反響を呼んでいる。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-12-01T08:00+09:00"
+        },
+        {
+          "title": "Google、AI学習への履歴利用を拒否可能に",
+          "original_title": "Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持",
+          "summary": "Googleが検索履歴の保存を維持したまま生成AIのトレーニング利用だけを拒否できる新設定を今後段階的に提供すると発表した。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-12-01T07:52+09:00"
+        },
+        {
+          "title": "キオクシア技師長、AI時代のSSD勝ち筋語る",
+          "original_title": "キオクシア技師長「夢というか野望がある」 AI時代に描く、SSDの勝ち筋",
+          "summary": "キオクシアのSSD開発技師長が「夢というか野望がある」と語り、AI時代にSSDの活躍領域を広げる戦略への意欲を示した。",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/01/news019.html",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-12-01T07:00+09:00"
         }
       ]
     },
@@ -96,83 +96,83 @@
       "emoji": "💹",
       "color": "green",
       "top": {
-        "title": "AIで税務調査の精度が向上",
-        "body": "国税庁がAIを活用して税務調査先の選定精度を高めており、企業は「選ばれない会社」になるための対策が急務となっている。国税庁OBの袖山喜久造氏が、税務リスクを抑えながら経理DXを進めるポイントを解説している。",
-        "url": "https://www.itmedia.co.jp/business/articles/2611/30/news024.html"
+        "title": "高市首相側から1291万円の不透明支出",
+        "body": "高市早苗首相側がスピーチ会社「カエカ」に総額1291万円以上を支払い、その内訳にメイク代121万円やビジュアルブランディング支援330万円などが含まれることが判明。カエカ代表が朝日新聞で首相会見を論評していたことも発覚し、SNSで大炎上となっている。政治資金の値付けの不透明さとメディアのガバナンス欠如が問われている。",
+        "url": "https://toyokeizai.net/articles/-/966426?utm_source=rss&utm_medium=http&utm_campaign=link_back"
       },
-      "trend": "AIによる税務調査の高度化や金融機関の経営課題など、企業を取り巻くリスク管理への関心が高まっている。",
+      "trend": "政治資金の透明性とメディアガバナンスへの関心が高まる一方、教育格差やODAの在り方など社会課題への視点も注目されている。",
       "items": [
         {
-          "title": "全信組連が500億円増資へ",
-          "original_title": "【独自】信組の中央機関｢全信組連｣が500億円増資へ､自己資本を上回る巨額含み損などが原因 | ビジネス | 東洋経済オンライン",
-          "summary": "全国信用協同組合連合会が2027年1月に500億円規模の増資を実施することが判明した。",
-          "url": "https://toyokeizai.net/articles/-/966285?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "高市首相側→カエカへ1291万円の不透明な政治支出",
+          "original_title": "｢メイク121万円｣｢ビジュアルブランディング支援330万円｣…高市首相側→カエカへ1291万円で見えた\"政治の値付け\"の不透明 | 政治・経済・投資 | 東洋経済オンライン",
+          "summary": "高市首相側がスピーチ会社に総額1291万円以上を支払い、費用の根拠やメディアのガバナンス欠如が問題視されSNSで炎上。",
+          "url": "https://toyokeizai.net/articles/-/966426?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-11-30T11:33+09:00"
+          "published_at": "2026-12-01T18:50+09:00"
         },
         {
-          "title": "全信組連、巨額含み損で増資決断",
-          "original_title": "【独自】信組の中央機関｢全信組連｣が500億円増資へ､自己資本を上回る巨額含み損､大規模な預金減にも直面､理事長を直撃 | ビジネス | 東洋経済オンライン",
-          "summary": "全信組連が自己資本を上回る含み損や大規模な預金減に直面し、500億円増資の詳細が明らかになった。",
-          "url": "https://toyokeizai.net/articles/-/966286?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "猫で学ぶ三国志「ねこねこ三国志」第2話公開",
+          "original_title": "《関羽･張飛･劉備が猫に》最強の武将･呂布の武器は猫じゃらし､悪の限りは｢レモン攻撃｣…漫画｢ねこねこ三国志｣第2話 | ライフ | 東洋経済オンライン",
+          "summary": "呂布の武器が猫じゃらしになるなど、三国志の武将を猫キャラで描いたゆるい漫画の第2話が公開された。",
+          "url": "https://toyokeizai.net/articles/-/965554?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-11-30T11:30+09:00"
+          "published_at": "2026-12-01T12:00+09:00"
         },
         {
-          "title": "APEC、中国のフィリピン冷遇が顕著",
-          "original_title": "高市総理だけじゃない…APEC首脳会議で中国が見せた\"もう1つの冷遇\" フィリピンとの微妙な関係 | 政治・経済・投資 | 東洋経済オンライン",
-          "summary": "APEC首脳会議で中国がフィリピンを冷遇する一方、複雑な事情から完全な対立を避けている構図が浮かんだ。",
-          "url": "https://toyokeizai.net/articles/-/966023?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "こま切れ肉を昆布1枚でうま味8倍に格上げ",
+          "original_title": "安い｢こま切れ肉｣格上げの裏ワザ､3cm角昆布1枚でうま味8倍…人気料理研究家が教える｢失敗しない豚汁｣Q&A | ライフ | 東洋経済オンライン",
+          "summary": "料理研究家が教える豚汁の裏ワザとして、3cm角の昆布1枚でうま味を大幅アップさせる方法が注目を集めている。",
+          "url": "https://toyokeizai.net/articles/-/966013?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-11-30T11:30+09:00"
+          "published_at": "2026-12-01T11:00+09:00"
         },
         {
-          "title": "地図帳と付箋で子どもの地理力を育てる",
-          "original_title": "《子どもの｢地理力｣がぐんぐん育つ！》親子ですぐにできる｢地図帳と付箋を用いた｣空想の旅とは？ | キャリア・教育 | 東洋経済オンライン",
-          "summary": "地図帳と付箋を使った空想の旅が、子どもの地理力を伸ばす効果的な学習法として紹介されている。",
-          "url": "https://toyokeizai.net/articles/-/964151?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済オンライン",
-          "lang": "ja",
-          "published_at": "2026-11-30T11:00+09:00"
-        },
-        {
-          "title": "VWのコンパクトSUV「T-Cross」に注目",
-          "original_title": "苦境のフォルクスワーゲンに｢王道｣あり――1LターボのコンパクトSUV｢T-CROSS｣が今､逆に新鮮な理由 | ビジネス | 東洋経済オンライン",
-          "summary": "経営危機のVWだが、堅実な技術と最新装備を融合したT-Crossが今改めて新鮮な魅力を放っている。",
-          "url": "https://toyokeizai.net/articles/-/965548?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済オンライン",
-          "lang": "ja",
-          "published_at": "2026-11-30T10:00+09:00"
-        },
-        {
-          "title": "ポーラ初の女性社長が語るキャリア観",
-          "original_title": "失敗を避けたくなる時代だからこそ…｢三振が多くても打席に立ち続ける｣ ポーラ初の女性社長･及川美紀さんのキャリア観 | キャリア・教育 | 東洋経済オンライン",
-          "summary": "ポーラ初の女性社長・及川美紀氏が、失敗を恐れず打席に立ち続けることの大切さを語っている。",
-          "url": "https://toyokeizai.net/articles/-/964965?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済オンライン",
-          "lang": "ja",
-          "published_at": "2026-11-30T09:00+09:00"
-        },
-        {
-          "title": "東大生が実践する「クロス読み」勉強法",
-          "original_title": "｢参考書が難しい！｣と思った人ほど\"効果大\" 東大生の約7割が実践する｢やらなきゃ損｣な【クロス読み】とは？ | ライフ | 東洋経済オンライン",
-          "summary": "東大生の約7割が複数の参考書を比べて読む「クロス読み」を実践し、理解を深めていることが紹介されている。",
-          "url": "https://toyokeizai.net/articles/-/965738?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済オンライン",
-          "lang": "ja",
-          "published_at": "2026-11-30T08:30+09:00"
-        },
-        {
-          "title": "AIで税務調査の精度が向上、企業は対策を",
-          "original_title": "「もう逃げられない」と国税庁OB AIで「税務調査」の“打率“アップ、“ごまかし“利かない中、企業は何を見直すべき？",
-          "summary": "AIを活用した税務調査先の選定精度向上により、企業は税務リスク管理と経理DXの見直しが求められている。",
-          "url": "https://www.itmedia.co.jp/business/articles/2611/30/news024.html",
+          "title": "9割が「記憶に残る顧客体験」を経験していない実態",
+          "original_title": "9割が「記憶に残る顧客体験」経験ナシの衝撃 企業の「CX改善」がなかなかうまくいかない実態",
+          "summary": "ECや購買管理システム利用者のうち良い顧客体験を得たのはわずか9.8％で、企業のCX改善がうまくいかない実態が明らかに。",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/01/news024.html",
           "source": "ITmedia ビジネスオンライン 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-11-30T08:00+09:00"
+          "published_at": "2026-12-01T10:25+09:00"
+        },
+        {
+          "title": "日本の過去最大ODAを注ぎ込んだバングラデシュ開発の光と影",
+          "original_title": "日本が｢過去最大規模｣のODAを注ぎ込んだバングラデシュのエネルギー開発拠点｢マタバリ｣の光と影 | 政治・経済・投資 | 東洋経済オンライン",
+          "summary": "日本が巨額ODAで推進するバングラデシュのエネルギー開発が地域社会や環境に大きな影響を与えている。",
+          "url": "https://toyokeizai.net/articles/-/966295?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-12-01T10:00+09:00"
+        },
+        {
+          "title": "ポーラ初の女性社長が語る「ねばならない」を手放す生き方",
+          "original_title": "101歳から見れば50代も若い…ポーラ初の女性社長･及川美紀さんが語る\"心の潤し方\" ｢ねばならない｣を手放す | ライフ | 東洋経済オンライン",
+          "summary": "ポーラ初の女性社長・及川美紀氏が40代後半の不安を乗り越え自分らしい人生を築く方法を語った。",
+          "url": "https://toyokeizai.net/articles/-/964964?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-12-01T10:00+09:00"
+        },
+        {
+          "title": "フィンランドの大人の優しさあふれるクリスマス習慣",
+          "original_title": "スーパーに｢サンタクロースやります｣の貼り紙も…大人の優しさあふれるフィンランドのクリスマス—｢週末北欧部 chika｣ | ライフ | 東洋経済オンライン",
+          "summary": "フィンランド在住の漫画家がスーパーの「サンタクロースやります」貼り紙など現地の温かなクリスマス文化を紹介。",
+          "url": "https://toyokeizai.net/articles/-/966102?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-12-01T09:00+09:00"
+        },
+        {
+          "title": "国公立志望減少でも東大志望者が増えるワケ",
+          "original_title": "国公立志望減でも｢なぜ東大志望は増加｣？テレビの東大ブームだけでは語れない､小1から塾の都内中高一貫×地方格差の現実 | ライフ | 東洋経済オンライン",
+          "summary": "受験生全体が減少する中で東大志望者が増加する背景に、都内中高一貫校の台頭と地方との教育格差がある。",
+          "url": "https://toyokeizai.net/articles/-/965987?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-12-01T08:30+09:00"
         }
       ]
     },
@@ -182,56 +182,65 @@
       "emoji": "🏔️",
       "color": "brown",
       "top": {
-        "title": "初詣は山で！関西おすすめ6選",
-        "body": "日本古来の山岳信仰に基づき、山頂や麓に神社・寺院がある関西の山々を初詣スポットとして紹介。登山と初詣を同時に楽しめるおすすめの6つの山をまとめています。新年の始まりを山で迎えるという特別な体験ができる情報です。",
-        "url": "https://yamahack.com/2119"
+        "title": "ワカンvsスノーシュー徹底比較",
+        "body": "雪山登山で必要となるワカンとスノーシューの違いや使い分けを初心者向けにわかりやすく解説。フカフカの雪上でのスノーハイクを楽しむために、それぞれの特徴と適したシーンを比較検証しています。おすすめアイテムも紹介されており、これから雪山デビューを目指す方に必見の内容です。",
+        "url": "https://yamahack.com/3245"
       },
-      "trend": "新年を앞두고、初詣登山や初日の出登山など、山で新年を迎えるスタイルが関西エリアを中心に注目を集めている。",
+      "trend": "雪山装備から夏のUVケアまで季節をまたいだギア選びの情報需要が高まっており、シーン別・用途別の比較解説コンテンツが注目を集めている。",
       "items": [
         {
-          "title": "初詣におすすめ！関西の山6選",
-          "original_title": "初詣は山に行こう！おすすめの山６選【関西】",
-          "summary": "山岳信仰の地でもある関西の山を初詣スポットとして紹介し、登山と参拝を同時に楽しめる6つの山をまとめた。",
-          "url": "https://yamahack.com/2119",
+          "title": "ワカンとスノーシューどっちを買う？雪上で比較",
+          "original_title": "【雪山登山】ワカンとスノーシューどっち買えば良いの？ 実力をスノーフィールドで比較検証！",
+          "summary": "雪山登山初心者向けにワカンとスノーシューの違いと使い分けをわかりやすく解説。",
+          "url": "https://yamahack.com/3245",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-30T10:48+09:00"
+          "published_at": "2026-12-01T18:32+09:00"
         },
         {
-          "title": "ロープウェイで初日の出！関西4山",
-          "original_title": "ロープウェイで安心登山！初日の出が見られる山4選【関西地方】",
-          "summary": "元旦に運行するロープウェイを利用して、安心・安全に山頂から初日の出を楽しめる関西の山4選を紹介。",
-          "url": "https://yamahack.com/2114",
+          "title": "2025年マイルストーンのヘッドランプ最新ラインナップ",
+          "original_title": "【2025年】マイルストーンのヘッドランプ｜特徴や最新ラインナップを解説！",
+          "summary": "登山やトレランに対応するマイルストーンの最新ヘッドランプモデルを特徴別に紹介。",
+          "url": "https://yamahack.com/5950",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-30T10:37+09:00"
+          "published_at": "2026-12-01T17:54+09:00"
         },
         {
-          "title": "電車で行ける大阪の個性派9山を解説",
-          "original_title": "大阪は山も個性万歳｜電車で登山に行ける９つの山と魅力を徹底解説！",
-          "summary": "アクセス良好な大阪の低山9つを摂津・河内・和泉エリア別に紹介し、それぞれの個性的な魅力を詳しく解説。",
-          "url": "https://yamahack.com/2595",
+          "title": "ノースフェイスのUVカットパーカーを使用シーン別に選ぶ",
+          "original_title": "“使うシーン”で選ぶのが正解！ザ・ノース・フェイスのUVカットパーカーはこの夏手放せない1着に",
+          "summary": "登山・キャンプ・街歩きなど使用シーンに合わせたノースフェイスのUVカットパーカーを解説。",
+          "url": "https://yamahack.com/6747",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-11-30T10:20+09:00"
+          "published_at": "2026-12-01T17:21+09:00"
         },
         {
-          "title": "大西土夢×スーパーナチュラルの山Tシャツ",
-          "original_title": "[sn]super.natural×大西土夢が描く、山との向き合い方。ふたつの絵に込めた「歩く」と「登る」",
-          "summary": "アーティスト大西土夢とコラボしたメリノウール混紡Tシャツ2型が、歩くと登るをテーマに山との向き合い方を表現。",
-          "url": "https://www.funq.jp/peaks/article/1102054/",
+          "title": "メレルのトレッキングシューズ人気の理由とシリーズ解説",
+          "original_title": "メレルのトレッキングシューズはなぜ人気？ロングセラー＆新作をシリーズ別に解説",
+          "summary": "人気のモアブから新作スピードアークマティスまでメレルのシューズをシリーズ別に比較解説。",
+          "url": "https://yamahack.com/6769",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-12-01T17:15+09:00"
+        },
+        {
+          "title": "読者が選んだウィンドシェル＆ソフトシェルTOP10",
+          "original_title": "【ウィンドシェル＆ソフトシェルランキング】YAMA HACK読者が購入した山道具TOP10",
+          "summary": "YAMA HACK読者が2025年4月に購入したウィンドシェル・ソフトシェルの人気ランキングを紹介。",
+          "url": "https://yamahack.com/6734",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-12-01T17:14+09:00"
+        },
+        {
+          "title": "ミレーのハイブリッドインシュレーション2種が登場",
+          "original_title": "歩き続けるための暖かさを。ミレーからハイブリッドインシュレーション2種が登場",
+          "summary": "秋冬の山行で動きながら保温できるミレーの新作ハイブリッドインシュレーション2種を紹介。",
+          "url": "https://www.funq.jp/peaks/article/1101859/",
           "source": "【公式】PEAKS（ピークス） | 山との出会いに喜びを感じるアウトドア専門誌",
           "lang": "ja",
-          "published_at": "2026-11-30T07:00+09:00"
-        },
-        {
-          "title": "SUUNTOのGPSウォッチが最大22%OFF",
-          "original_title": "SUUNTO（スント）のGPSウォッチが最大約22％OFF！「Vertical 2」や「Race 2」も対象の公式セール開催中",
-          "summary": "スントの公式ブラックフライデー＆ウィンターセールで、登山・トレラン向けGPSウォッチ全10モデルが特別価格で販売中。",
-          "url": "https://yamahack.com/8115",
-          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
-          "lang": "ja",
-          "published_at": "2026-11-29T13:00+09:00"
+          "published_at": "2026-12-01T17:00+09:00"
         }
       ]
     },
@@ -241,83 +250,83 @@
       "emoji": "🏎️",
       "color": "red",
       "top": {
-        "title": "アントネッリがカタールGP圧勝",
-        "body": "2026年F1第22戦カタールGPで、メルセデスのアンドレア・キミ・アントネッリがチームメイトのラッセルに31秒差をつけて圧勝した。3位にはオスカー・ピアストリが入り、今季未勝利のピアストリに復調の兆しが見られた。",
-        "url": "https://www.as-web.jp/f1/1378937"
+        "title": "ラッセル、破片で優勝逃す",
+        "body": "カタールGPでポールポジションから首位を走行していたジョージ・ラッセルは、リンドブラッドのマシンから脱落したフロントウイングの破片を引っ掛けてしまい、1周あたり最大1秒のタイムロスを強いられた。この不運な出来事により、ラッセルは勝利を逃す結果となった。",
+        "url": "https://jp.motorsport.com/f1/news/george-russell-inspects-fidget-spinner-mercedes-damage-as-qatar-gp-sums-up-our-season/10879535/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
       },
-      "trend": "2026年F1カタールGPはデブリやバッテリートラブルなどトラブル続出の中、アントネッリが圧勝しメルセデスの強さが際立った一戦となった。",
+      "trend": "2026年F1カタールGPはアントネッリが優勝し、ラッセルの不運な破片トラブルやハミルトンの疲弊発言など話題が集中している。",
       "items": [
         {
-          "title": "ラッセル、デブリ被弾で優勝逃す",
-          "original_title": "メルセデス代表、デブリ拾ったラッセルに反撃の余地はなかったと説明。チーム内バトル容認も、序盤にはヒヤリ「近付きすぎだよ！」",
-          "summary": "メルセデスのウルフ代表が、ラッセルのフロアダメージの深刻さを説明し反撃の余地がなかったと語った。",
-          "url": "https://jp.motorsport.com/f1/news/toto-wolff-reveals-extent-of-george-russells-qatar-gp-damage-had-no-tools-to-fight-back/10879275/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "ハミルトン、疲弊でF1継続に疑問",
+          "original_title": "冬休みが待ち遠しい！ ハミルトン、長いシーズンに疲労困憊で「自分がどうしてまだF1を続けられているか分からないよ」",
+          "summary": "41歳のハミルトンがシーズンの疲労を告白し、フィジオセラピストに継続の不思議を漏らした。",
+          "url": "https://jp.motorsport.com/f1/news/lewis-hamilton-opens-up-on-toll-of-f1-season-jokes-i-dont-know-how-im-still-doing-this/10879299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-11-30T11:38+09:00"
+          "published_at": "2026-12-01T18:34+09:00"
         },
         {
-          "title": "アストン2台リタイアの全容",
-          "original_title": "アストンは2台リタイア。アロンソはPUトラブル、ストロールは背中の痛みで運転が困難に。ピットでの事故には多額の罰金",
-          "summary": "アロンソはPUトラブル、ストロールは背中の痛みでリタイアし、ピットでの事故で多額の罰金も科された。",
-          "url": "https://www.as-web.jp/f1/1379026",
-          "source": "F1 最新ニュース・レース速報 | autosport web",
-          "lang": "ja",
-          "published_at": "2026-11-30T08:28+09:00"
-        },
-        {
-          "title": "フェルスタッペン、砂利ダメージで4位",
-          "original_title": "フェルスタッペン、ハジャーが巻き上げた砂利で穴だらけに？ 4位は最善の結果も「僕らは優勝しか目指していない」",
-          "summary": "1周目にチームメイトのハジャーが巻き上げた砂利でマシン左半分が損傷し、苦しいレースで4位に終わった。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd22-qatar-gp-race-verstappen-comments/10879221/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "ラッセル、破片引っ掛け優勝逃す",
+          "original_title": "ラッセルの不運。引っかかったリンドブラッドのフロントウイング……その悪影響は1周約1秒だった「レース中ずっと上下に動いていた」",
+          "summary": "カタールGPでラッセルが脱落フロントウイング破片をマシンに引っ掛け、1周最大1秒のロスで勝利を失った。",
+          "url": "https://jp.motorsport.com/f1/news/george-russell-inspects-fidget-spinner-mercedes-damage-as-qatar-gp-sums-up-our-season/10879535/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-11-30T08:23+09:00"
+          "published_at": "2026-12-01T17:40+09:00"
         },
         {
-          "title": "アロンソ、バッテリー問題再発でリタイア",
-          "original_title": "アロンソがバッテリートラブルでリタイア 「サンパウロ＆メキシコと同じ問題と見られる。対策が不十分だった」とホンダ",
-          "summary": "ホンダのバッテリートラブルが再発し、アロンソは34周目にリタイア、対策が不十分だったとホンダが認めた。",
-          "url": "https://www.as-web.jp/f1/1379010",
+          "title": "アントネッリがカタールGPで優勝",
+          "original_title": "「僕の1年を象徴するような出来事だ」「メルセデス以外での最速チームだった」／F1第22戦決勝トップ10コメント（2）",
+          "summary": "アントネッリが初優勝を含むトップ5ドライバーがカタールGPを振り返りコメントを発表した。",
+          "url": "https://www.as-web.jp/f1/1379581",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-11-30T07:28+09:00"
+          "published_at": "2026-12-01T17:24+09:00"
         },
         {
-          "title": "ラッセル、今年を象徴する不運な結果",
-          "original_title": "まさに厄年。ラッセル、脱落した他車のパーツで大ダメージ、カタールGP勝利逃す「早く今年が終わらないかな……」",
-          "summary": "ポールポジションから快走したラッセルが他車脱落パーツでダメージを受け、カタールGP優勝を逃した。",
-          "url": "https://jp.motorsport.com/f1/news/unacceptable-george-russell-questions-lack-of-vsc-as-debris-leads-to-qatar-f1-heartbreak/10879203/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-11-30T07:13+09:00"
-        },
-        {
-          "title": "ホンダのバッテリー問題、対策も不発",
-          "original_title": "ホンダF1のバッテリー問題再発……講じた対策は功を奏さず。折原エンジニア「新たな対策が不可欠」",
-          "summary": "サンパウロ・メキシコで発生したバッテリー問題が再発し、ホンダの折原エンジニアは新対策が必要と語った。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd22-qatar-gp-race-honda-orihara-review-comment/10879237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-11-30T05:14+09:00"
-        },
-        {
-          "title": "アントネッリが圧勝、ピアストリ3位",
-          "original_title": "【F1第22戦決勝の要点】今季未勝利のピアストリに復調の兆し。2戦連続の3位表彰台掴む",
-          "summary": "アントネッリがラッセルに31秒差をつけて圧勝し、ピアストリが2戦連続3位で復調の兆しを見せた。",
-          "url": "https://www.as-web.jp/f1/1378937",
+          "title": "ハミルトンら6〜10位がレースを回顧",
+          "original_title": "「最初の2周でダメージを負った」「選手権2位は全員の献身と努力の賜物」／F1第22戦決勝トップ10コメント（1）",
+          "summary": "カタールGP決勝で6〜10位となったハミルトンら各ドライバーがレースのコメントを語った。",
+          "url": "https://www.as-web.jp/f1/1379555",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-11-30T04:15+09:00"
+          "published_at": "2026-12-01T17:23+09:00"
         },
         {
-          "title": "カタールGP終了時点のポイントランキング",
-          "original_title": "【ポイントランキング】2026年F1第22戦カタールGP終了時点",
-          "summary": "アントネッリ優勝、ラッセル2位、ピアストリ3位でカタールGPが終了し、最新ランキングが更新された。",
-          "url": "https://www.as-web.jp/f1/1378930",
+          "title": "キャデラック、カタールで大苦戦",
+          "original_title": "苦戦覚悟で挑んだキャデラック。ペレス「前のマシンとの差があまりにも大きかった」ボッタス「後半は毎周青旗に対処」",
+          "summary": "ペレス18位・ボッタス19位と振るわず、前車との大きな差と青旗対応に終始した。",
+          "url": "https://www.as-web.jp/f1/1379134",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-11-30T03:24+09:00"
+          "published_at": "2026-12-01T13:50+09:00"
+        },
+        {
+          "title": "サインツ15位、アルボンはウイング問題再発",
+          "original_title": "サインツ、カマラとの攻防を制すも15位「これがマシンの現実」アルボンはフロントウイングの問題が再発",
+          "summary": "ウイリアムズのサインツは15位完走も「マシンの現実」と嘆き、アルボンはフロントウイングトラブルで17位に終わった。",
+          "url": "https://www.as-web.jp/f1/1379146",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-12-01T13:40+09:00"
+        },
+        {
+          "title": "アルピーヌ、ダウンフォース不足に苦悩",
+          "original_title": "アルピーヌはダウンフォース不足に苦しむ。ガスリー「何が起きたのかよく分からない」コラピント「早く忘れたい週末」",
+          "summary": "ガスリー14位・コラピント13位と低迷し、ガスリーは状況把握できず困惑を示した。",
+          "url": "https://www.as-web.jp/f1/1379123",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-12-01T13:30+09:00"
+        },
+        {
+          "title": "ベアマン、アンダーカットで逆転許す",
+          "original_title": "ベアマン「あってはならないが、アンダーカットされてしまった」第2スティントでアウディに逆転を許す。選手権争いは2点差",
+          "summary": "ハースのベアマンは第2スティントでアウディにアンダーカットされ11位、選手権争いは2点差に迫った。",
+          "url": "https://www.as-web.jp/f1/1379388",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-12-01T13:20+09:00"
         }
       ]
     }
