@@ -1,8 +1,8 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T01:49:48+09:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:00:57+09:00",
   "categories": [
     {
       "id": "tech",
@@ -10,83 +10,83 @@
       "emoji": "🤖",
       "color": "blue",
       "top": {
-        "title": "AWS、野良AIエージェントを自動検出",
-        "body": "AWSはre:Invent 2026にて、AWS・Azure・Google Cloud上で稼働する全AIエージェントを自動検出・管理する「AWS Continuum for agents」のプレビューを公開した。マルチクラウド環境における野良AIエージェントの把握・統制を可能にする画期的な機能で、企業のAIガバナンス強化に直結する。AIエージェントの乱立が課題となる中、クラウドを横断した一元管理の需要に応える動きとして注目される。",
-        "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html"
+        "title": "OpenAI、Grok Buildへの提供継続",
+        "body": "OpenAIはSpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供終了方針を撤回し、新契約を締結した。最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する予定で、AI業界における企業間の競争と協調の複雑な関係が改めて浮き彫りになった。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/"
       },
-      "trend": "AWS re:Invent 2026を中心に、AIエージェントの管理・統制とオープンモデルの拡充が今日のAI業界の主要トレンドとなっている。",
+      "trend": "OpenAIやGoogleを中心にAIモデルの提供形態や進化が急速に進み、企業間の協業・競争とAI活用の実態が同時に問われる一日となった。",
       "items": [
         {
-          "title": "AWSとOpenAIがFDE展開で協力へ",
-          "original_title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
-          "summary": "AWS re:Invent 2026でAWSとOpenAIがFDE（前線展開エンジニアリング）での協力関係を発表した。",
-          "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+          "title": "AWSがPostgreSQLにブランチ機能をプレビュー公開",
+          "original_title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+          "summary": "Amazon Aurora PostgreSQLでDBのブランチ作成機能がプレビュー公開され、DBコピーの簡単な作成が可能になった。",
+          "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
           "source": "Publickey",
           "lang": "ja",
-          "published_at": "2026-12-03T00:55+09:00"
+          "published_at": "2026-12-04T00:34+09:00"
         },
         {
-          "title": "AWS、マルチクラウドのAIエージェントを自動検出",
-          "original_title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
-          "summary": "AWSがAzureやGoogle Cloudを含む全AIエージェントを自動把握する「AWS Continuum for agents」をプレビュー公開した。",
-          "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+          "title": "AWS AI FactoriesがクロードとChatGPTを顧客DCで提供",
+          "original_title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+          "summary": "AWSが顧客のデータセンターにAI基盤を構築するサービスでAnthropicとOpenAIのモデル対応を発表した。",
+          "url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
           "source": "Publickey",
           "lang": "ja",
-          "published_at": "2026-12-03T00:53+09:00"
+          "published_at": "2026-12-04T00:29+09:00"
         },
         {
-          "title": "ClaudeがMCP経由でスキル提供機能を追加",
-          "original_title": "MCPサーバがスキルも提供する「Skills over MCP」 ClaudeとClaude Codeで何ができる？",
-          "summary": "AnthropicがMCPサーバ向けに「Skills over MCP」パブリックβ版や「Tasks」「Elicitation」正式版を発表した。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
+          "title": "OpenAIの常時稼働エージェント「dots」がPlusに拡大",
+          "original_title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+          "summary": "OpenAIの常時稼働エージェント「dots」がPlusを含む複数プランのユーザーに利用可能となった。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-02T17:30+09:00"
+          "published_at": "2026-12-03T17:44+09:00"
         },
         {
-          "title": "Kong KonnectがAIエージェント管理機能を拡充",
-          "original_title": "AIエージェントの利用量・コスト、IDまでを一元管理 「Kong Konnect」に6つの新機能",
-          "summary": "KongがAPIプラットフォーム「Kong Konnect」にAIエージェントのコストやID管理など6つの新機能を追加した。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
+          "title": "安川電機がカメラ内蔵の双腕AIロボットを発売",
+          "original_title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+          "summary": "安川電機が15軸自由度と内蔵カメラを持つ双腕AIロボットを発売し、複雑な作業の自動化を支援する。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-02T17:00+09:00"
+          "published_at": "2026-12-03T14:00+09:00"
         },
         {
-          "title": "NVIDIAががん原因解明の医療AIモデルを発表",
-          "original_title": "NVIDIA「がんの新たな原因を解明する」オープンモデルを発表 「Nemotron 4」シリーズや同社初の意思決定モデルなども登場",
-          "summary": "NVIDIAが医療・生物学向けオープンモデル「CodonFM 5B」など「Nemotron 4」シリーズ含む新モデル群を発表した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/",
+          "title": "OpenAIがGrok Buildへのモデル提供継続を発表",
+          "original_title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
+          "summary": "OpenAIは提供終了方針を撤回しGrok Buildへの新契約を締結、最上位モデル「Astra」も提供する。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-02T16:56+09:00"
+          "published_at": "2026-12-03T13:06+09:00"
         },
         {
-          "title": "AWSがAIネイティブなオフィス製品群を発表",
-          "original_title": "AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
-          "summary": "AWSがワープロ・表計算・プレゼン機能を持つAIネイティブなオフィススイート「Quick Docs/Sheets/Slides」を発表した。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
+          "title": "Gemini 4 Argonが早くもサポート終了へ",
+          "original_title": "Gemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト",
+          "summary": "GoogleはリリースからわずかでAIモデル「Gemini 4 Argon」のサポート終了を発表し、後継のCarbonに移行する。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-02T15:21+09:00"
+          "published_at": "2026-12-03T13:01+09:00"
         },
         {
-          "title": "GoogleがAI検索のクリック数をSearch Consoleで提供",
-          "original_title": "Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
-          "summary": "GoogleがSearch ConsoleでAIモードやAI Overviewsからのクリック数・CTRを世界で確認できるようにした。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+          "title": "生成AI活用で浮いた時間の行方を調査",
+          "original_title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+          "summary": "生成AI活用で時短できても新ツール検証などに時間が消え、真の余裕につながらないケースがある。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-02T14:32+09:00"
+          "published_at": "2026-12-03T12:00+09:00"
         },
         {
-          "title": "AWSがオープンモデル「Amazon Ergo」発表",
-          "original_title": "AWSからオープンモデル「Amazon Ergo」登場 ねらうは“中国の牙城”切り崩し？",
-          "summary": "AWSがre:Invent 2026で中国勢に対抗するオープンモデル「Amazon Ergo」を発表した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003612/",
+          "title": "PTCがCreoとOnshapeのAI機能を拡充",
+          "original_title": "「Creo」と「Onshape」はどう進化する？ PTCが設計支援AI機能を拡充",
+          "summary": "PTCがCADツールのCreoとOnshapeに設計支援AIエージェントや予測型モデリング機能を追加した。",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-02T14:02+09:00"
+          "published_at": "2026-12-03T10:00+09:00"
         }
       ]
     },
@@ -96,83 +96,83 @@
       "emoji": "💹",
       "color": "green",
       "top": {
-        "title": "バフェット氏、96歳で死去",
-        "body": "「投資の神様」と称されたウォーレン・バフェット氏が96歳で逝去した。大恐慌翌年に生まれ、生涯を通じて投資と慈善活動に多大な功績を残した。日本の商社株への投資でも注目を集め、英文四季報を丹念に読み込む姿勢が知られていた。",
-        "url": "https://toyokeizai.net/articles/-/966486?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        "title": "AI投資ブーム、2027年の崩壊リスク",
+        "body": "AI投資ブームが世界経済を牽引する一方、巨額設備投資の回収見通しに不透明感が増している。ネット広告とは異なる収益構造を持つAI産業が自律的な収益基盤を築けるか、2027年が分水嶺となりそうだ。",
+        "url": "https://toyokeizai.net/articles/-/966616?utm_source=rss&utm_medium=http&utm_campaign=link_back"
       },
-      "trend": "「投資の神様」ウォーレン・バフェット氏の逝去が大きな注目を集める中、パナソニックの最高益予想やりそなのM&A戦略など、日本企業の経営動向も引き続き関心を集めている。",
+      "trend": "AI投資の持続可能性や東京不動産の高騰、企業の新興国開拓など、将来リスクと成長機会を見極める視点が今日のビジネス・経済ニュースのキーテーマとなっている。",
       "items": [
         {
-          "title": "りそながM&A大手と提携した真の狙い",
-          "original_title": "りそながM＆A大手と組んだ真の理由 南社長が「制約が出る」と明かした自組織の限界",
-          "summary": "りそなHDの南社長が自組織の限界を認め、M&A仲介から経営統合まで一貫支援体制を強化する方針を示した。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/02/news089.html",
-          "source": "ITmedia ビジネスオンライン 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-02T21:00+09:00"
-        },
-        {
-          "title": "44歳と60歳に潜む「老化負債」のサイン",
-          "original_title": "【44歳と60歳のその変化「老化負債」蓄積のサイン】ブレない生活を送る“長寿エリート”たち／44歳の兆し／60歳の芽生え／負債病の正体「メタボリックドミノ」／老化負債を返済すれば100歳まで元気に！ | ビジネス | 東洋経済オンライン",
-          "summary": "抗加齢医学の専門家が提唱する「老化負債」の概念と、メタボリックドミノを防ぐ長寿の秘訣を解説する。",
-          "url": "https://toyokeizai.net/articles/-/966569?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "AI投資ブームは調整か崩壊か、2027年の岐路",
+          "original_title": "（徹底予測〉AI投資ブームは｢調整｣か｢崩壊｣か､それが2027年の問題だ！…装置産業化したAI産業は投資を回収できるか | 政治・経済・投資 | 東洋経済オンライン",
+          "summary": "装置産業化したAI産業が巨額投資を回収できるか、2027年に向けて持続可能性が問われている。",
+          "url": "https://toyokeizai.net/articles/-/966616?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-02T19:00+09:00"
+          "published_at": "2026-12-04T05:50+09:00"
         },
         {
-          "title": "パナソニックHD、42年ぶり過去最高益の裏側",
-          "original_title": "パナソニックHD絶好調、なぜ？ 「家電は苦戦」「半導体は撤退」なのに……42年ぶり「過去最高益」予想のウラ側",
-          "summary": "家電苦戦・半導体撤退にもかかわらず、パナソニックHDが2026年度に42年ぶりの過去最高益を見込む理由を探る。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/02/news020.html",
-          "source": "ITmedia ビジネスオンライン 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-02T17:00+09:00"
-        },
-        {
-          "title": "バフェット氏の日本株投資と英文四季報",
-          "original_title": "｢投資の神様｣バフェット氏が死去…転機となった日本商社株投資の裏に2000ページの分厚い英文｢四季報｣ | ビジネス | 東洋経済オンライン",
-          "summary": "投資の神様バフェット氏が日本商社株に投資した背景には、2000ページに及ぶ英文四季報の精読があった。",
-          "url": "https://toyokeizai.net/articles/-/966505?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "北洋銀行が純利益500億円目標、道内信金統合も視野",
+          "original_title": "道内信金との統合は｢頭の体操的にはありうる｣…北洋銀行･津山頭取が語る純利益倍増計画の勝算､第二地銀協の今後 | ビジネス | 東洋経済オンライン",
+          "summary": "北洋銀行の津山頭取が中期経営計画で純利益倍増を掲げ、道内信金との統合可能性にも言及した。",
+          "url": "https://toyokeizai.net/articles/-/966541?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-02T13:00+09:00"
+          "published_at": "2026-12-04T05:50+09:00"
         },
         {
-          "title": "TVerとUdemyを成功に導いた巻き込み術",
-          "original_title": "｢視聴率を下げる気か！｣と責められたTVer､｢鬼門｣と呼ばれたベネッセのUdemy…逆風を越えた2人の【謙虚で真摯な】巻き込み術 | キャリア・教育 | 東洋経済オンライン",
-          "summary": "新規事業の逆風を乗り越えたリーダーたちが、カリスマ性ではなく謙虚と気配りで社内を巻き込んだ手法を紹介する。",
-          "url": "https://toyokeizai.net/articles/-/966176?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "アラムコが出光株を純投資に変更、資本関係に転機か",
+          "original_title": "アラムコが出光株を｢純投資｣に変更…22年の資本関係に転機か､川下事業再編の中で問われる出光株の行方 | ビジネス | 東洋経済オンライン",
+          "summary": "サウジアラムコが出光興産株の位置づけを純投資に見直し、両社の資本・取引関係に変化の兆しが生じている。",
+          "url": "https://toyokeizai.net/articles/-/966495?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-02T12:00+09:00"
+          "published_at": "2026-12-04T05:50+09:00"
         },
         {
-          "title": "A4→A3拡大がなぜ141%なのかの数学的理由",
-          "original_title": "｢面積は2倍｣なのに｢141％拡大｣はなぜ？ コピー機に疑問を持ったら｢なるほどな｣と気づいた数学的思考 | ライフ | 東洋経済オンライン",
-          "summary": "コピー機のA4からA3への拡大倍率が200%でなく141%である理由を、面積と長さの違いから数学的に解説する。",
-          "url": "https://toyokeizai.net/articles/-/966070?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "PwC副代表が語る人月請求廃止とAI時代の生存戦略",
+          "original_title": "｢コンサルの人月請求はおかしい｣…独自組織次々立ち上げるPwC 副代表が語るガバナンスの新機軸とAI時代の生存戦略 | ビジネス | 東洋経済オンライン",
+          "summary": "PwC Japanが従来のコンサル人月請求モデルを批判し、AI時代に対応した新たなガバナンスと人材戦略を推進している。",
+          "url": "https://toyokeizai.net/articles/-/966493?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-02T12:00+09:00"
+          "published_at": "2026-12-04T05:50+09:00"
         },
         {
-          "title": "天職の「心の報酬」と意外なリスクとは",
-          "original_title": "天職は良いことばかり？2676人を4カ月追った調査で見えた､年収よりもはるかに大きな｢心の報酬｣と本当の｢影｣の正体 | キャリア・教育 | 東洋経済オンライン",
-          "summary": "2676人を4カ月追った調査で、天職に就いた人が得る年収を超える心の報酬と、天職が持つ意外な影の正体が明らかになった。",
-          "url": "https://toyokeizai.net/articles/-/966077?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "オリックスが売上10億円の中小企業にも投資できる理由",
+          "original_title": "オリックス､｢売上高10億円｣の中小企業にも投資できる理由､銀行やM&A仲介､投資ファンドとは一線画すそのノウハウとは | ビジネス | 東洋経済オンライン",
+          "summary": "オリックスが銀行やファンドとは異なる独自ノウハウで中小企業投資を積極展開している実態が明らかになった。",
+          "url": "https://toyokeizai.net/articles/-/966474?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-02T09:30+09:00"
+          "published_at": "2026-12-04T05:50+09:00"
         },
         {
-          "title": "投資の神様バフェット氏が96歳で逝去",
-          "original_title": "大恐慌の翌年に生まれた｢投資の神様｣ウォーレン･バフェット氏が死去､96歳…慈善活動でも多くの功績 | 政治・経済・投資 | 東洋経済オンライン",
-          "summary": "大恐慌翌年生まれの伝説的投資家ウォーレン・バフェット氏が96歳で死去し、投資・慈善活動両面での多大な功績が称えられている。",
-          "url": "https://toyokeizai.net/articles/-/966486?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "資産5000万円でも買えない、東京マンションの残酷な現実",
+          "original_title": "｢資産を増やしてから買おう｣と思ってたら…資産5000万円の38歳会社員が10年越しに知った\"東京のマンション\"の残酷な現実 | ライフ | 東洋経済オンライン",
+          "summary": "金融資産5000万円を持つ38歳会社員でも東京23区のマンション購入に踏み切れない価格高騰の実態が浮き彫りになった。",
+          "url": "https://toyokeizai.net/articles/-/966346?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-02T09:00+09:00"
+          "published_at": "2026-12-04T05:45+09:00"
+        },
+        {
+          "title": "西武ライオンズがウガンダ・インドに人材を求める事情",
+          "original_title": "アメリカでも中南米でもない…西武ライオンズが｢ウガンダ｣｢インド｣に人材を求める切実な事情 | ライフ | 東洋経済オンライン",
+          "summary": "西武ライオンズが中南米ではなくウガンダやインドなど野球新興国から選手を獲得するグローバル育成戦略を推進している。",
+          "url": "https://toyokeizai.net/articles/-/965520?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-12-04T05:30+09:00"
+        },
+        {
+          "title": "ホームドア整備遅れ、1回10円加算料金の不思議な制度",
+          "original_title": "《ホームドア設置が遅すぎる》JR東､西武は｢1回10円の整備代｣を早々に廃止…それでも再度上乗せできる\"不思議な制度\" | ライフ | 東洋経済オンライン",
+          "summary": "JR東日本や西武鉄道が1乗車10円のバリアフリー料金を廃止後も再上乗せできる制度の問題点が再燃している。",
+          "url": "https://toyokeizai.net/articles/-/966625?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-12-04T05:15+09:00"
         }
       ]
     },
@@ -182,65 +182,56 @@
       "emoji": "🏔️",
       "color": "brown",
       "top": {
-        "title": "カナダ秘峰への挑戦記",
-        "body": "名も知らなかったカナダの山・マウント・ロブソンの北西壁に挑む3人の遠征記が始まった。同い年の3人が秋のカナディアンロッキーへと旅立ち、挑戦を決めた理由から入山前夜までが描かれる。未知の山への情熱と冒険心が詰まった連載第1回。",
-        "url": "https://www.funq.jp/peaks/article/1101314/"
+        "title": "SchottとNANGAが夢のコラボ",
+        "body": "老舗レザーブランド「Schott」と国産ダウンメーカー「NANGA」がコラボしたダウンジャケットが新発売。防水透湿素材と高品質リサイクルダウンに牛革パネルを融合し、防寒性とスタイルを両立した本格アウターです。冬のアウトドアから街使いまで対応できる注目の一着です。",
+        "url": "https://yamahack.com/8123"
       },
-      "trend": "秋冬登山シーズンに向けて、保温性と軽量性を兼ね備えたウェア・ギア選びへの関心が高まっている。",
+      "trend": "今季の登山・アウトドアトレンドは、軽量・コンパクトなギアとタウンユースも意識したスタイリッシュなウェアの両立に注目が集まっている。",
       "items": [
         {
-          "title": "ライトダウンジャケットの選び方と人気商品紹介",
-          "original_title": "薄くても保温性抜群！「ライトダウンジャケット」は“山”でも“街”でも大活躍",
-          "summary": "山でも街でも使えるライトダウンジャケットの選び方とおすすめ商品をメンズ・レディース別に紹介。",
-          "url": "https://yamahack.com/5315",
+          "title": "モンベルの3,000円以下ギフト10選",
+          "original_title": "「これ、3,000円以下って嘘でしょ…！」モンベルの“絶対よろこばれる”殿堂入りギフト10選",
+          "summary": "予算3,000円以内で贈れるモンベルの人気ギフトアイテムを厳選して紹介。",
+          "url": "https://yamahack.com/7213",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-02T18:29+09:00"
+          "published_at": "2026-12-03T23:40+09:00"
         },
         {
-          "title": "カナダの秘峰マウント・ロブソン北西壁への挑戦",
-          "original_title": "名も知らなかった山に惹かれて。【カナディアンロッキー「果てしなき忍耐」への挑戦 vol.1】",
-          "summary": "名も知らなかった山に惹かれた3人がカナディアンロッキーの難峰に挑む遠征記の第1回。",
-          "url": "https://www.funq.jp/peaks/article/1101314/",
-          "source": "【公式】PEAKS（ピークス） | 山との出会いに喜びを感じるアウトドア専門誌",
-          "lang": "ja",
-          "published_at": "2026-12-02T17:00+09:00"
-        },
-        {
-          "title": "シュラフカバーおすすめ人気ランキング最新版",
-          "original_title": "最新シュラフカバーおすすめ人気ランキング！選び方や活用方法も解説",
-          "summary": "ゴアテックスやタイベック採用モデルなど、人気シュラフカバーを選び方とともにランキング形式で紹介。",
-          "url": "https://yamahack.com/66",
+          "title": "モンベルの薄手インナーダウンが優秀",
+          "original_title": "薄手なのにぽかぽか！モンベルの名作インナーダウンは今年もヘビロテ確実です",
+          "summary": "モンベルのスペリオダウンジャケットは薄手でも暖かく、今季もヘビロテ必至の名作。",
+          "url": "https://yamahack.com/6476",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-02T15:04+09:00"
+          "published_at": "2026-12-03T23:14+09:00"
         },
         {
-          "title": "初心者向けハイカット登山靴おすすめランキング2026",
-          "original_title": "初めての一足に！ハイカット＆ミドルカットのおすすめ登山靴ランキング【2026年】",
-          "summary": "初めての登山靴に最適なハイカット・ミドルカットモデル30選をランキング形式で解説。",
-          "url": "https://yamahack.com/6037",
+          "title": "片足59gの超軽量サンダル「BAREFOOT 1」",
+          "original_title": "サンダルが片足59gって軽すぎない？ザックの隙間に収まる！登山後に履きたい超軽量サンダル「BAREFOOT 1」",
+          "summary": "登山後の足を解放する超軽量・コンパクトなサンダルをフィールドで実際に検証した。",
+          "url": "https://yamahack.com/8124",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-02T14:54+09:00"
+          "published_at": "2026-12-03T18:30+09:00"
         },
         {
-          "title": "カリマーのOcta素材秋冬新作ウェアが登場",
-          "original_title": "軽くて暖かいのに蒸れにくい！”オクタ”を使ったカリマーの24年秋冬の新作ウェアで、秋冬登山をもっと楽しく、快適に",
-          "summary": "軽量・保温・蒸れにくさを兼ね備えたOcta素材を使ったカリマーの2024年秋冬新作ミドルレイヤーを紹介。",
-          "url": "https://yamahack.com/6347",
+          "title": "アウトドアブランドの多用途リュック特集",
+          "original_title": "山だけじゃない！お出かけやビジネスにも使えるアウトドアブランドの人気リュック",
+          "summary": "登山だけでなく通勤や普段使いにも対応するアウトドアブランドの人気リュックを紹介。",
+          "url": "https://yamahack.com/1509",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-02T14:43+09:00"
+          "published_at": "2026-12-03T17:02+09:00"
         },
         {
-          "title": "登山向けレインウェアの選び方と定番モデル紹介",
-          "original_title": "登山におすすめのレインウェアはどれ？選び方とメーカー別定番モデル",
-          "summary": "ゴアテックスや軽量モデルなど、モンベルやノースフェイスなど人気ブランドの定番レインウェアを徹底解説。",
-          "url": "https://yamahack.com/2438",
+          "title": "SchottとNANGAのコラボダウン登場",
+          "original_title": "NANGAの本格ダウンに無骨なレザーを融合！「Schott × NANGA」のコラボモデルは、冬のアウトドアから街まで頼れる一着",
+          "summary": "レザーとダウンを融合した本格コラボアウターが冬のアウトドアと街使いを両立。",
+          "url": "https://yamahack.com/8123",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-02T14:41+09:00"
+          "published_at": "2026-12-03T17:00+09:00"
         }
       ]
     },
@@ -250,83 +241,83 @@
       "emoji": "🏎️",
       "color": "red",
       "top": {
-        "title": "ラッセル、デブリで苦闘",
-        "body": "F1カタールGPでメルセデスのジョージ・ラッセルは、リンドブラッドのフロントウイング翼端板をマシンに引っかけたままレースを戦い、1周1秒以上のタイムロスを強いられた。それでも2位でフィニッシュするという底力を見せた一方、チームメイトのアントネッリが快勝するという対照的な結果となった。",
-        "url": "https://jp.motorsport.com/f1/news/F1-2026-rd22-qatar-race-bunseki-russell-damages/10879642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
+        "title": "ロズベルグ、ラッセルを来季王座候補から外す",
+        "body": "2016年王者ニコ・ロズベルグは、チームメイトのアントネッリに王座を奪われたジョージ・ラッセルを2027年のタイトル候補として挙げなかった。ラッセルは精神的に大きなダメージを受けており、アントネッリが史上最年少王者となる中で苦しいシーズンを過ごした。",
+        "url": "https://jp.motorsport.com/f1/news/nico-rosberg-rules-george-russell-out-of-2027-f1-title-fight-he-dug-himself-into-a-mental-hole/10877780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
       },
-      "trend": "カタールGPを中心にレース中のデブリ問題やチームオーダーの判断が大きな注目を集めており、メルセデスの強さと現場判断の難しさが際立つ一日となった。",
+      "trend": "アントネッリの史上最年少王座獲得を軸に、ラッセルの失速やカタールGPのコース問題、アブダビGP直前の各チームの動向が注目を集めている。",
       "items": [
         {
-          "title": "ロズベルグ、電撃引退から10年の真相",
-          "original_title": "あの電撃引退からちょうど10年。ロズベルグが決断の裏話明かす「とても怖かったけど、自分にとっては正しい選択だった」",
-          "summary": "2016年王者ロズベルグがタイトル獲得5日後の電撃引退から10年を迎え、決断の内幕を語った。",
-          "url": "https://jp.motorsport.com/f1/news/nico-rosberg-reveals-how-toto-wolff-niki-lauda-reacted-to-his-shock-f1-exit/10879841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-02T20:16+09:00"
-        },
-        {
-          "title": "アルボン、プロゴルファーと結婚発表",
-          "original_title": "アレクサンダー・アルボン、婚約者のリリーさんとの結婚を発表",
-          "summary": "ウイリアムズのアレクサンダー・アルボンが婚約者のリリー・ムニ・ヒーさんとの結婚を発表した。",
-          "url": "https://www.as-web.jp/f1/1379980",
+          "title": "パドックの人気者、700戦目のGPを迎える",
+          "original_title": "グランプリのうわさ話：パドックの人気者“スマッジ”が迎えた700戦目のグランプリ",
+          "summary": "パドック内外で囁かれる未確認情報をまとめたうわさ話で、スマッジが700戦目のグランプリという節目を迎えた。",
+          "url": "https://www.as-web.jp/f1/1380169",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-02T19:49+09:00"
+          "published_at": "2026-12-03T19:30+09:00"
         },
         {
-          "title": "ローソン、接触でチームメイトを謝罪",
-          "original_title": "ローソン、オープニングラップでのリンドブラッドとの接触を謝罪「彼がそこにいると思っていなかった」",
-          "summary": "カタールGPでローソンがチームメイトのリンドブラッドをコース外に押し出し、謝罪の意を示した。",
-          "url": "https://jp.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-f1-qatar-gp/10879785/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "ロズベルグ、ラッセルを来季王座候補から外す",
+          "original_title": "ロズベルグ、来季F1タイトル争い有力候補にラッセルを挙げず「彼は精神的にどん底まで落ちてしまった」",
+          "summary": "ロズベルグはアントネッリに王座を奪われたラッセルを2027年のチャンピオン候補として評価しないと語った。",
+          "url": "https://jp.motorsport.com/f1/news/nico-rosberg-rules-george-russell-out-of-2027-f1-title-fight-he-dug-himself-into-a-mental-hole/10877780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-02T19:42+09:00"
+          "published_at": "2026-12-03T19:29+09:00"
         },
         {
-          "title": "フェラーリ代表、チームオーダー質問に困惑",
-          "original_title": "フェラーリ代表、ペース不足よりチームオーダーをめぐる質問に困惑「“今日は何が起こらなかったのか”しか聞かれていない」",
-          "summary": "バスール代表はカタールGP後、チームオーダーを発動しなかったことへの質問が相次ぎ困惑を見せた。",
-          "url": "https://www.as-web.jp/f1/1379966",
-          "source": "F1 最新ニュース・レース速報 | autosport web",
-          "lang": "ja",
-          "published_at": "2026-12-02T19:13+09:00"
-        },
-        {
-          "title": "ラッセル、デブリで1秒超のロスを強いられる",
-          "original_title": "F1分析｜不運すぎるラッセル。リンドブラッドのパーツが引っかかって失ったタイムは、1周1秒どころではない……段階的に悪化していった影響",
-          "summary": "ラッセルはリンドブラッド車のパーツを拾い、段階的にペースが悪化しながらも2位でゴールした。",
-          "url": "https://jp.motorsport.com/f1/news/F1-2026-rd22-qatar-race-bunseki-russell-damages/10879642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "アストンマーティン、アブダビFP1に代替ドライバー起用",
+          "original_title": "アストンマーティン、アブダビGPのFP1はレギュラーふたりが欠席。開発作業のためクロフォードとバンドーンがドライブ",
+          "summary": "アストンマーティンはアブダビGPのFP1でアロンソとストロールを外し、クロフォードとバンドーンを起用する。",
+          "url": "https://jp.motorsport.com/f1/news/alonso-y-stroll-no-estaran-en-la-fp1-de-abu-dhabi-aston-sube-a-crawford-y-vandoorne-/10880015/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-02T18:44+09:00"
+          "published_at": "2026-12-03T18:34+09:00"
         },
         {
-          "title": "メルセデス代表、順位入れ替えなかった理由説明",
-          "original_title": "順位を入れ替えなかった経緯をメルセデス代表が説明。ラッセル車のデブリ除去に時間を要したことが一因に",
-          "summary": "トト・ウォルフはラッセルのデブリ除去に時間を要したため順位を入れ替えなかったと説明した。",
-          "url": "https://www.as-web.jp/f1/1379954",
-          "source": "F1 最新ニュース・レース速報 | autosport web",
-          "lang": "ja",
-          "published_at": "2026-12-02T18:00+09:00"
-        },
-        {
-          "title": "アルボン、パートナーと「生涯契約」締結",
-          "original_title": "アレクサンダー・アルボン、結婚。パートナーのプロゴルファーと「生涯契約を締結」",
-          "summary": "アレクサンダー・アルボンがプロゴルファーのパートナーと結婚し、生涯契約と表現した。",
-          "url": "https://jp.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "加藤大翔、2027年もFIA F3にART継続参戦",
+          "original_title": "加藤大翔、2027年もFIA F3参戦継続が決定。ARTグランプリでの2年目は「目標は明確。共にチャンピオンを目指します」",
+          "summary": "加藤大翔はARTグランプリから2027年もFIA F3に参戦し、チャンピオン獲得を目標に掲げた。",
+          "url": "https://jp.motorsport.com/fia-f3/news/kato-set-for-second-season-with-art/10880008/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-02T17:18+09:00"
+          "published_at": "2026-12-03T18:07+09:00"
         },
         {
-          "title": "カタールGP、CEO判断で開催決定の経緯",
-          "original_title": "紛争当事者から得た情報に基づくCEOの判断で開催が決まった中東2戦。F1カタールGPの警備体制は例年通り",
-          "summary": "F1カタールGPは批判を受けながらもCEOの判断で開催が決定され、週末は円滑に進行した。",
-          "url": "https://www.as-web.jp/f1/1379783",
+          "title": "ハミルトンを苦しめたVSC情報画面の混乱",
+          "original_title": "ハミルトンを襲った奇妙なトラブル。危険な速度差を生んだVSC情報画面の”混乱”",
+          "summary": "カタールGPでフェラーリが苦戦した背景に、VSC情報の混乱によるハミルトンへの影響があったことが明らかになった。",
+          "url": "https://jp.motorsport.com/f1/news/what-actually-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-03T17:23+09:00"
+        },
+        {
+          "title": "アントネッリがラッセルに勝利を譲る提案",
+          "original_title": "ラッセルに勝利を譲ると申し出たアントネッリ。異例の提案がそれぞれにもたらしたプラスとマイナス",
+          "summary": "カタールGPでアントネッリがラッセルへ勝利を譲ると申し出た異例の行動が、両者に異なる影響をもたらした。",
+          "url": "https://www.as-web.jp/f1/1380269",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-02T12:44+09:00"
+          "published_at": "2026-12-03T17:05+09:00"
+        },
+        {
+          "title": "ドライバーたちがカタールのコースを批判",
+          "original_title": "オーバーテイクできないカタールのコースをドライバーたちが批判「改修するか、開催をやめるかだ」とハミルトン",
+          "summary": "カタールGP後、ハミルトンら複数ドライバーがルサイルのオーバーテイク困難なレイアウトを強く批判した。",
+          "url": "https://www.as-web.jp/f1/1380180",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-12-03T12:36+09:00"
+        },
+        {
+          "title": "アロンソ、2週連続でメディアデーを欠席",
+          "original_title": "フェルナンド・アロンソ、2戦連続のメディアデー欠席。今回は”個人的な事情”が理由",
+          "summary": "アロンソは個人的な事情を理由にアブダビGPの木曜メディアデーを欠席し、2週連続の不参加となった。",
+          "url": "https://jp.motorsport.com/f1/news/fernando-alonso-tampoco-estara-el-jueves-en-abu-dhabi-por-razones-personales/10879978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-03T12:30+09:00"
         }
       ]
     }
