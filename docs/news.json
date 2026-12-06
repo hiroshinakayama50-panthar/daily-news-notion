@@ -1,8 +1,8 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T11:55:39+09:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T11:21:48+09:00",
   "categories": [
     {
       "id": "tech",
@@ -10,83 +10,83 @@
       "emoji": "🤖",
       "color": "blue",
       "top": {
-        "title": "NvidiaチップのC中国密輸問題",
-        "body": "NvidiaのCEOジェンスン・ファン氏は、同社の高性能AIチップが中国に密輸されていることを認めた。米国の輸出規制にもかかわらず、中国のスタートアップ企業はリモートアクセスや密輸を通じてNvida技術を利用し続けている。米国は違法な密輸を防ぐため輸出規制をさらに強化しており、国際的な半導体サプライチェーンに緊張が高まっている。",
-        "url": "https://m.economictimes.com/news/international/world-news/nvidia-chips-in-china-how-smuggling-and-remote-access-bypass-us-curbs/articleshow/136438468.cms"
+        "title": "AIが暗号の弱点を発見",
+        "body": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告したと共同声明で発表した。NISTの耐量子暗号標準には影響しないとしながらも、自社システムの耐量子暗号への移行を2027年上半期に前倒しすると表明した。AIが安全保障インフラに与える影響が現実的な課題として浮上している。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/"
       },
-      "trend": "NvidiaのAIチップ密輸問題を巡る米中半導体摩擦が激化し、TSMCへの投資家心理にも影響を与えるなど、AI技術覇権争いが国際的なリスクとして注目されている。",
+      "trend": "AIが暗号セキュリティや著作権、映画制作など社会インフラへの影響を広げており、技術的リスクと法的整備の両面で議論が加速している。",
       "items": [
         {
-          "title": "ローソンがロボット調理ラーメンを販売",
-          "original_title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
-          "summary": "ローソンが鍋さばきロボットで調理したラーメンをスマホ注文・店内調理で3店舗限定販売する。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+          "title": "AIが暗号脆弱性発見、移行前倒しへ",
+          "original_title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+          "summary": "AnthropicとOpenAIがAIによる暗号の弱点発見を米政府に報告し、耐量子暗号移行を前倒しすると発表。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-05T08:00+09:00"
+          "published_at": "2026-12-06T07:42+09:00"
         },
         {
-          "title": "ClaudeがApple Watchの音声対話に対応",
-          "original_title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
-          "summary": "AnthropicのAI「Claude」がApple Watchでの音声対話に対応し、無料プランを含む全プランで利用可能になった。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-05T07:00+09:00"
-        },
-        {
-          "title": "Qwen4 35B A3Bの性能評価結果公開",
-          "original_title": "Qwen4 35B A3B – Artificial Analysis",
-          "summary": "Artificial AnalysisがQwen4 35B A3BのAIインテリジェンス指数を独自に評価・公開した。",
-          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-          "source": "Artificialanalysis.ai",
-          "lang": "en",
-          "published_at": "2026-12-04T11:55+09:00"
-        },
-        {
-          "title": "NvidiaチップのC中国密輸とリモートアクセス問題",
-          "original_title": "Nvidia chips in China: How smuggling and remote access bypass US curbs",
-          "summary": "米輸出規制にもかかわらずNvidiaのAIチップが中国に密輸され、中国企業が技術利用を続けていることが明らかになった。",
-          "url": "https://m.economictimes.com/news/international/world-news/nvidia-chips-in-china-how-smuggling-and-remote-access-bypass-us-curbs/articleshow/136438468.cms",
-          "source": "Economictimes.com",
-          "lang": "en",
-          "published_at": "2026-12-04T11:54+09:00"
-        },
-        {
-          "title": "上院公聴会でNvidia CEOが厳しい追及を受ける",
-          "original_title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
-          "summary": "ジェンスン・ファン氏が米上院の公聴会でAIチップの中国流出問題について激しい追及を受けた。",
-          "url": "https://m.economictimes.com/tech/artificial-intelligence/takeaways-from-a-combative-senate-hearing-for-nvidia-ceo-jensen-huang/articleshow/136438458.cms",
-          "source": "Economictimes.com",
-          "lang": "en",
-          "published_at": "2026-12-04T11:52+09:00"
-        },
-        {
-          "title": "Nvidiaスキャンダルが示す中国の米チップへのアクセス",
-          "original_title": "How the Nvidia scandal exposes Chinese access to US chips",
-          "summary": "NvidiaのCEOが高性能AIチップの海外密輸を認め、中国の米国半導体へのアクセス問題が浮き彫りになった。",
-          "url": "https://www.digitaljournal.com/article/how-the-nvidia-scandal-exposes-chinese-access-to-us-chips/",
-          "source": "Digital Journal",
-          "lang": "en",
-          "published_at": "2026-12-04T11:50+09:00"
-        },
-        {
-          "title": "AWSがデータセンターのリードタイムを12カ月に短縮",
-          "original_title": "AWS cuts data center lead time to 12 months",
-          "summary": "AWSはモジュール工法を活用しデータセンター準備期間を約12カ月に短縮、さらなる半減も目指している。",
-          "url": "https://www.digitimes.com/news/a20261204VL217/aws-data-center-capacity-revenue.html",
-          "source": "Digitimes",
-          "lang": "en",
-          "published_at": "2026-12-04T11:48+09:00"
-        },
-        {
-          "title": "TSMCの株式への世界的投資家の関心が20年来最低に",
-          "original_title": "Global investors cool on TSMC shares amid fallout of Nvidia scandal",
-          "summary": "Nvidiaスキャンダルや米国の半導体規制の影響でTSMC株への世界的な投資家の関心が20年ぶりの低水準に落ち込んだ。",
-          "url": "https://biztoc.com/x/d861a74b515fc16c",
+          "title": "ASML、記録的売上も株価低迷",
+          "original_title": "ASML Can't Build Enough Machines. Is the Stock Still Worth Holding?",
+          "summary": "EUV露光装置の独占メーカーASMLは過去最高売上を記録したが、株価は直近6ヶ月で21%下落している。",
+          "url": "https://biztoc.com/x/62a77b06fb2d53de",
           "source": "Biztoc.com",
           "lang": "en",
-          "published_at": "2026-12-04T11:47+09:00"
+          "published_at": "2026-12-05T11:20+09:00"
+        },
+        {
+          "title": "AmazonがAI価格戦争に参入",
+          "original_title": "Amazon Ergo Just Changed the AI Price War — What Leaders Should Actually Watch",
+          "summary": "AmazonがオープンウェイトのAIモデル「Ergo」を発表し、AI市場の価格競争に新たな局面をもたらした。",
+          "url": "https://bradenkelley.com/2026/12/amazon-ergo-ai-pricing-open-models-nvidia/",
+          "source": "Bradenkelley.com",
+          "lang": "en",
+          "published_at": "2026-12-05T11:10+09:00"
+        },
+        {
+          "title": "全編AI生成映画が劇場公開",
+          "original_title": "Fully AI movie hits theaters as Hollywood grapples with its growing use",
+          "summary": "全画像をAIで生成したSF映画「Gods Don't Give Gifts」が公開され、ハリウッドでのAI活用論争が加速。",
+          "url": "https://www.cbsnews.com/news/gods-dont-give-gifts-first-fully-ai-movie-theaters/",
+          "source": "CBS News",
+          "lang": "en",
+          "published_at": "2026-12-05T11:05+09:00"
+        },
+        {
+          "title": "ムンバイが先端技術で都市刷新",
+          "original_title": "Mumbai reset to run into next decade, reimagining its homes, mobility and livability: CM Devendra Fadnavis",
+          "summary": "ムンバイが住宅・交通・生活環境の改善を目指し、先端テクノロジーを活用した都市再生計画を推進中。",
+          "url": "https://timesofindia.indiatimes.com/city/mumbai/cm-mumbai-reset-to-run-into-next-decade-reimagining-its-homes-mobility-livability/articleshow/136463039.cms",
+          "source": "The Times of India",
+          "lang": "en",
+          "published_at": "2026-12-05T11:02+09:00"
+        },
+        {
+          "title": "OpenAI著作権訴訟が控訴審で再開",
+          "original_title": "US Appeals Court Reopens News Outlets’ Copyright Suit Against OpenAI",
+          "summary": "米連邦控訴裁判所が、ニュースメディアによるOpenAIへの著作権侵害訴訟の審理を再開すると決定した。",
+          "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+          "source": "TheWrap",
+          "lang": "en",
+          "published_at": "2026-12-05T11:00+09:00"
+        },
+        {
+          "title": "今週のサッカーユニフォーム特集",
+          "original_title": " This week's kit launches feature tributes, retro shirts and more!",
+          "summary": "今週は複数クラブが追悼や優勝記念のレトロデザインを含む新ユニフォームを発表した。",
+          "url": "https://onefootball.com/en/news/this-weeks-kit-launches-feature-tributes-retro-shirts-and-more-43900377",
+          "source": "Onefootball.com",
+          "lang": "en",
+          "published_at": "2026-12-05T10:59+09:00"
+        },
+        {
+          "title": "NvidiaがSEC報告書提出を延期",
+          "original_title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
+          "summary": "NvidiaはCEOファン・ジェンスンの調査に伴い内部統制の重大な欠陥を認め、四半期報告書の提出を延期した。",
+          "url": "https://biztoc.com/x/c08482625bc77ebd",
+          "source": "Biztoc.com",
+          "lang": "en",
+          "published_at": "2026-12-05T10:48+09:00"
         }
       ]
     },
@@ -96,83 +96,83 @@
       "emoji": "💹",
       "color": "green",
       "top": {
-        "title": "バフェットが選んだ日本株の魅力",
-        "body": "ウォーレン・バフェット氏が買い増し続けた日本の商社株に注目が集まっている。三菱商事の配当は10年で4倍超となり、年間804万円の配当を得る個人投資家が「株を売らない」長期保有戦略の神髄を語る。",
-        "url": "https://toyokeizai.net/articles/-/966666?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        "title": "福祉事業の「制度ハック」問題",
+        "body": "障害者福祉ビジネスが金儲けの手段として悪用される実態を、共同通信記者の市川亨氏が著書で告発。税金と利用者が「食いもの」にされる構造的問題に行政も対応に苦慮している。福祉制度の抜け穴を巧みに利用するビジネスの実態に社会的関心が高まっている。",
+        "url": "https://toyokeizai.net/articles/-/966602?utm_source=rss&utm_medium=http&utm_campaign=link_back"
       },
-      "trend": "投資・資産形成への関心が高まる中、バフェット流長期投資戦略と日本株の配当利回りに注目が集まっている。",
+      "trend": "今日はビジネスや社会制度の「抜け穴」や「格差」に関する問題提起系コンテンツへの関心が高まっている。",
       "items": [
         {
-          "title": "ビジネス書3冊まとめ書評",
-          "original_title": "〈書評〉『プライベート･ガバメント』『スキルとデキル ｢能力｣から見る近現代労働史』『メンタルメンテナンス大全』 | ライフ | 東洋経済オンライン",
-          "summary": "会社支配・労働史・メンタルケアをテーマにした3冊のビジネス書を東洋経済が紹介する。",
-          "url": "https://toyokeizai.net/articles/-/966603?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "障害者福祉が金儲けの手段に、制度ハックの実態",
+          "original_title": "金儲けの手段と化す福祉事業､｢制度ハック｣に行政は苦戦 『障害者福祉ビジネス』市川亨氏に聞く | ライフ | 東洋経済オンライン",
+          "summary": "障害者福祉ビジネスが税金と利用者を食いものにする実態を共同通信記者が告発。",
+          "url": "https://toyokeizai.net/articles/-/966602?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-05T11:00+09:00"
+          "published_at": "2026-12-06T11:00+09:00"
         },
         {
-          "title": "コーヒー「モカ」の名前の由来",
-          "original_title": "コーヒーの｢モカ｣は産地名じゃない！ 世界史の教科書は教えてくれない名前に影響する\"最強\"のビジネス拠点 | ライフ | 東洋経済オンライン",
-          "summary": "コーヒーのモカはイエメンの港町に由来し、商品名に港名が残る歴史的背景を解説する。",
-          "url": "https://toyokeizai.net/articles/-/966072?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "秀吉の実子誕生で秀長との距離が生じた背景",
+          "original_title": "秀吉が｢我が子の誕生｣で一族にも警戒心\"秀長ですら距離が生じた\"背景と､《秀長の晩年》にまつわる｢恐ろしい噂｣ | キャリア・教育 | 東洋経済オンライン",
+          "summary": "豊臣秀長の晩年と秀吉との関係悪化の背景、恐ろしい噂について歴史的に解説。",
+          "url": "https://toyokeizai.net/articles/-/966412?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-05T11:00+09:00"
+          "published_at": "2026-12-06T10:00+09:00"
         },
         {
-          "title": "豊臣秀長、死の間際の決断",
-          "original_title": "《豊臣兄弟！》大病を患った秀長､生前には｢死亡説｣が何度も流布…死の間際に下した\"最後の決断\" | キャリア・教育 | 東洋経済オンライン",
-          "summary": "大病を患った豊臣秀長が、死を前にして下した最後の決断を歴史ドラマとともに紹介する。",
-          "url": "https://toyokeizai.net/articles/-/963827?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "価格を下げずに売上を最大化するPR戦略",
+          "original_title": "｢売り上げを伸ばすために価格を下げる｣は一切不要→\"当たり前\"にあるお宝に気づくことで売り上げは最大化する | ライフ | 東洋経済オンライン",
+          "summary": "PRのプロが「当たり前」の中に眠る自社の価値を見出し価格競争から抜け出す方法を提案。",
+          "url": "https://toyokeizai.net/articles/-/964312?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-05T10:00+09:00"
+          "published_at": "2026-12-06T09:00+09:00"
         },
         {
-          "title": "12月5日注目の経済ニュース",
-          "original_title": "編集部厳選､注目の経済ニュース！【12月5日】 今週のトピックス＆来週のスケジュール | ビジネス | 東洋経済オンライン",
-          "summary": "東洋経済編集部が今週の注目トピックスと来週のスケジュールをまとめて届ける。",
-          "url": "https://toyokeizai.net/articles/-/966723?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "獣医病理医が見たペットの死のリアル",
+          "original_title": "【ぼくのネコはなぜ死んだの？】獣医病理医が見た､動物たちの壮絶な\"生と死のリアル\"がスゴかった｢日常に潜む危険も｣ | ライフ | 東洋経済オンライン",
+          "summary": "獣医病理医の視点からペットの死の真相と日常に潜む危険を明らかにした話題の新刊を紹介。",
+          "url": "https://toyokeizai.net/articles/-/966399?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-05T09:00+09:00"
+          "published_at": "2026-12-06T08:30+09:00"
         },
         {
-          "title": "薄毛・白髪にまつわる噂の真偽",
-          "original_title": "｢白髪の人は薄毛にならない｣｢帽子をかぶると薄毛｣は本当？ ｢ヘアカラーの盲点｣は？ AGA治療医が答える\"ウワサ\"の真偽 | ライフ | 東洋経済オンライン",
-          "summary": "AGA治療医が白髪や帽子・ヘアカラーに関する薄毛の俗説について科学的に解説する。",
-          "url": "https://toyokeizai.net/articles/-/965260?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "ヒューリック会長「事務は仕事ではない」の真意",
+          "original_title": "少数精鋭の組織だからこそ､社員には｢事務は作業であって仕事ではない。仕事とは考え抜くこと｣と伝えている | 政治・経済・投資 | 東洋経済オンライン",
+          "summary": "少数精鋭のヒューリックが社員に「考え抜くこと」を求める意識改革と経営戦略を紹介。",
+          "url": "https://toyokeizai.net/articles/-/966608?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-05T08:30+09:00"
+          "published_at": "2026-12-06T08:00+09:00"
         },
         {
-          "title": "丸亀製麺の緻密なマーケ戦略",
-          "original_title": "「うまい、安い、早い」は大前提 丸亀製麺、“緻密なマーケティング戦略”の全体像",
-          "summary": "丸亀製麺が「おいしいうどん」を軸にブランド育成を成功させたマーケティング戦略を紹介する。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/05/news017.html",
-          "source": "ITmedia ビジネスオンライン 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-05T08:00+09:00"
-        },
-        {
-          "title": "バフェットが選んだ日本商社株",
-          "original_title": "バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳 | ライフ | 東洋経済オンライン",
-          "summary": "三菱商事など日本商社株への長期投資で年804万円の配当を得る個人投資家の戦略を紹介する。",
-          "url": "https://toyokeizai.net/articles/-/966666?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "働く女性がおじさんに抱く絶望とは",
+          "original_title": "｢これ言うと怒られそう｣ならなぜ黙っていられない？ 働く女性が｢おじいさん｣｢おじさん｣に抱くひそかな絶望 | ビジネス | 東洋経済オンライン",
+          "summary": "文学紹介者の連載最終回で、職場の世代間ギャップに働く女性が感じる絶望感を考察。",
+          "url": "https://toyokeizai.net/articles/-/966605?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-05T08:00+09:00"
+          "published_at": "2026-12-06T08:00+09:00"
         },
         {
-          "title": "ゴミ屋敷になった部屋の真相",
-          "original_title": "｢ゴミは毎週出していたのに…｣入居2年で\"床が見えなくなった\"男性の部屋に《断トツで溜まったゴミ》の正体 | ライフ | 東洋経済オンライン",
-          "summary": "毎週ゴミ出しをしていても部屋が片付かなくなる原因と、断トツで溜まるゴミの正体を解説する。",
-          "url": "https://toyokeizai.net/articles/-/966736?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "クリスマスディナーでの婚活NGな行動",
+          "original_title": "そりゃ断られるわ…クリスマスディナーで40代女性がしでかしたNG行動とは？ \"記念日プロポーズ\"にこだわる婚活の盲点 | ライフ | 東洋経済オンライン",
+          "summary": "記念日プロポーズにこだわりすぎた婚活女性が交際終了を告げられた失敗談を紹介。",
+          "url": "https://toyokeizai.net/articles/-/966333?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-05T07:30+09:00"
+          "published_at": "2026-12-06T08:00+09:00"
+        },
+        {
+          "title": "松本人志新作は酷評、藤井健太郎は大絶賛の差",
+          "original_title": "《明暗くっきり》松本人志｢ピクチャログ｣に酷評の声､水ダウ藤井健太郎｢ハニートラップ｣は絶賛…大差ついた納得の理由 | ライフ | 東洋経済オンライン",
+          "summary": "松本人志のNetflix新作への厳しい評価と藤井健太郎の新企画への好評が対照的な明暗を示す。",
+          "url": "https://toyokeizai.net/articles/-/966835?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-12-06T07:45+09:00"
         }
       ]
     },
@@ -182,29 +182,29 @@
       "emoji": "🏔️",
       "color": "brown",
       "top": {
-        "title": "サロモン高尾店がリニューアル",
-        "body": "高尾山の玄関口にある「サロモン ストア 東京 高尾」が12月5日に大幅リニューアルオープンします。売り場面積を拡張し、新複合施設『YAMATOBIRA SALOMON』も誕生するなど、単なるショップを超えた新たな登山拠点として進化します。",
-        "url": "https://yamahack.com/8134"
+        "title": "楽天セールで登山ダウンがお得",
+        "body": "楽天スーパーSALEでNANGAやザ・ノース・フェイス、ミレーなどの登山用ダウンアイテムが特価で販売中です。ジャケットからパンツ、シュラフまで幅広いアイテムが対象で、セールは2026年12月11日1:59まで。人気商品は売り切れる前に早めのチェックがおすすめです。",
+        "url": "https://yamahack.com/8128"
       },
-      "trend": "冬山シーズン本番を迎え、登山ギアの最新情報や登山拠点の充実化に注目が集まっている。",
+      "trend": "冬の登山シーズンに向け、保温性の高いダウンウェアやパンツのセール・選び方情報への関心が高まっている。",
       "items": [
         {
-          "title": "登山者が選んだ冬グローブTOP15発表",
-          "original_title": "この冬どれ買った？登山者がリアルに選んだ「グローブ」TOP15。1位は話題の“あの新作”",
-          "summary": "YAMA HACK読者が実際に購入した冬の登山グローブ人気ランキングTOP15を紹介。",
-          "url": "https://yamahack.com/8133",
+          "title": "山でも街でも使える冬の黒パンツ7選",
+          "original_title": "暖かいのに着ぶくれしにくい！山でも街でも履きたい冬の黒パンツ７選",
+          "summary": "ノースフェイスやミレーなど人気ブランドの保温性・デザイン性に優れた冬用黒パンツを厳選紹介。",
+          "url": "https://yamahack.com/8135",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-05T09:00+09:00"
+          "published_at": "2026-12-06T08:00+09:00"
         },
         {
-          "title": "サロモン高尾店が12月5日リニューアル",
-          "original_title": "「サロモン ストア 東京 高尾」が12月5日に大幅リニューアルオープン！新たな拠点『YAMATOBIRA SALOMON』も誕生",
-          "summary": "高尾山玄関口のサロモン直営店が大幅リニューアルし、新複合施設も誕生する。",
-          "url": "https://yamahack.com/8134",
+          "title": "楽天セールで登山ダウンがお買い得に",
+          "original_title": "「NANGAも安くなってる！」登山で本当に使えるダウンが楽天スーパーSALEでお買い得に",
+          "summary": "NANGAやノースフェイスなどの登山用ダウンが楽天スーパーSALEで期間限定特価販売中。",
+          "url": "https://yamahack.com/8128",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-04T22:32+09:00"
+          "published_at": "2026-12-05T11:41+09:00"
         }
       ]
     },
@@ -214,83 +214,83 @@
       "emoji": "🏎️",
       "color": "red",
       "top": {
-        "title": "ノリスFP2首位、決勝へ注目",
-        "body": "F1アブダビGPのFP2でマクラーレンのランド・ノリスがトップタイムを記録し、レッドブルのフェルスタッペンが僅差で続いた。上位4台を異なる4チームが占める激戦模様で、コンストラクターズ選手権3位争いも含め決勝への注目度が高まっている。",
-        "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-fp2-detail-report/10880404/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
+        "title": "ハジャー初ポール獲得",
+        "body": "2026年F1アブダビGP予選で、レッドブルのアイザック・ハジャーがQ1からQ3まで全セッショントップという完璧な内容でキャリア初のポールポジションを獲得した。チームのエース、マックス・フェルスタッペンに0.2秒の差をつける堂々たる結果で、決勝での初優勝にも期待がかかる。",
+        "url": "https://www.as-web.jp/f1/1381045"
       },
-      "trend": "F1最終戦アブダビGPを前にFP2ではノリスとフェルスタッペンが速さを見せ、コンストラクターズ選手権3位争いを含む決勝への期待が高まっている。",
+      "trend": "2026年F1最終戦アブダビGPはハジャーの衝撃的な初ポール獲得とアストンマーティン・ホンダの苦戦が対照的な話題となっている。",
       "items": [
         {
-          "title": "ストロール＆ガスリーがFP2で戒告処分",
-          "original_title": "トラブル抱えたストロールがピアストリとニアミス。誤ってピットリミッターを作動、危険につながり得る妨害行為で戒告処分",
-          "summary": "ストロールが誤ってピットリミッターを作動させピアストリに接近、妨害行為で戒告を受けた。",
-          "url": "https://www.as-web.jp/f1/1380815",
+          "title": "小松代表がベアマンの戦略批判を解決",
+          "original_title": "「正面から話し合える関係性がある」戦略批判のベアマンに理解を示しつつ、解決に導いた小松代表の姿勢／F1 Topic",
+          "summary": "ハースの小松代表がベアマンの戦略批判に理解を示しつつ、正面から話し合い問題を解決した。",
+          "url": "https://www.as-web.jp/f1/1381094",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-05T10:39+09:00"
+          "published_at": "2026-12-06T11:11+09:00"
         },
         {
-          "title": "ホンダF1、アブダビ初日でデータ収集",
-          "original_title": "ホンダF1、最終戦初日は「有益なデータを収集できた」バッテリー問題の解析も進める",
-          "summary": "ホンダはFP2でバッテリー問題の解析と来季向けソフトウェア更新を同時に進めた。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-Friday-honda/10880563/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-05T10:18+09:00"
-        },
-        {
-          "title": "アロンソ「今週末も何も期待せず」18番手",
-          "original_title": "アストンマーティン・ホンダのアロンソ、アブダビ初日FP2は18番手「特に何も期待していない……他の22戦と同じだ」",
-          "summary": "アロンソはFP2で18番手にとどまり、今季の厳しい状況を率直に語った。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-friday-alonso-comments/10880473/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-05T09:07+09:00"
-        },
-        {
-          "title": "ホンダ、4人のデータでPU最適化を推進",
-          "original_title": "ホンダF1「4人のドライバーが集めたデータを活用し、PU設定の最適化を進める」前戦発生したバッテリー問題のテストも実施",
-          "summary": "アストンマーティン・ホンダはFP1にサードドライバーを起用し、PU設定最適化を図った。",
-          "url": "https://www.as-web.jp/f1/1380795",
+          "title": "ホンダ折原GM、予選の悔しさを語る",
+          "original_title": "ホンダF1折原GM「予選でPUパッケージの性能を最大限に引き出せた。開幕からポジションが変わらなかったことが非常に悔しい」",
+          "summary": "アストンマーティン・ホンダの折原GMが予選でPU性能を引き出せたと語りつつ、順位改善できなかった悔しさを明かした。",
+          "url": "https://www.as-web.jp/f1/1381091",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-05T07:57+09:00"
+          "published_at": "2026-12-06T10:27+09:00"
         },
         {
-          "title": "岩佐歩夢FP1で5番手の好走",
-          "original_title": "岩佐歩夢がFP1で5番手「良いパフォーマンスに満足」フェルスタッペンと0.3秒差の好走も、最大限のタイムではなかったと示唆",
-          "summary": "岩佐歩夢がレッドブルのFP1でフェルスタッペンと0.3秒差の5番手を記録した。",
-          "url": "https://www.as-web.jp/f1/1380787",
-          "source": "F1 最新ニュース・レース速報 | autosport web",
-          "lang": "ja",
-          "published_at": "2026-12-05T06:00+09:00"
-        },
-        {
-          "title": "FP2ノリス首位、ソフトタイヤ戦略も焦点",
-          "original_title": "ノリス＆フェルスタッペンが今回の主役！ アタックもロングランも抜きん出た速さ。決勝はソフトタイヤの出番もある？｜F1アブダビGPフリー走行2回目",
-          "summary": "ノリスとフェルスタッペンがアタック・ロングランともに速さを見せ、決勝のタイヤ戦略が注目される。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-fp2-detail-report/10880404/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "アロンソ、今季最後もQ1敗退で不満",
+          "original_title": "フェルナンド・アロンソ、今季最後の予選もQ1敗退「普通のパワーがあれば、タイヤを3セットも使えば、Q1トップになれるはずだよ」｜F1アブダビGP予選",
+          "summary": "アロンソは今季最終戦アブダビGP予選でもQ1敗退となり、パワー不足への不満を口にした。",
+          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-qf-alonso-comments/10880769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-04T23:19+09:00"
+          "published_at": "2026-12-06T09:35+09:00"
         },
         {
-          "title": "FP2結果：ノリス首位、ラッセル3番手",
-          "original_title": "選手権3位を争うマクラーレンのノリスが初日トップ、レッドブルは僅差でフェルスタッペン2番手／F1アブダビGP FP2",
-          "summary": "FP2はノリスがトップ、フェルスタッペン2番手、ラッセル3番手と選手権争いに直結する結果となった。",
-          "url": "https://www.as-web.jp/f1/1380713",
+          "title": "フェルスタッペン予選4番手でバランス苦心",
+          "original_title": "フェルスタッペン予選4番手「ハジャーは絶好調。僕はバランスに苦しんでいる」マクラーレンとの戦いについてはポジティブ",
+          "summary": "フェルスタッペンはアブダビGP予選でバランスに苦しみながら4番手、チームメイトのハジャーにポールを譲った。",
+          "url": "https://www.as-web.jp/f1/1381081",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-04T23:14+09:00"
+          "published_at": "2026-12-06T09:17+09:00"
         },
         {
-          "title": "FP2速報：4チームがトップ4を分け合う",
-          "original_title": "F1アブダビGP FP2速報｜ノリスが最速、フェルスタッペン2番手。トップ4を異なる4チームが占める激戦に！",
-          "summary": "FP2上位4台をマクラーレン・レッドブル・メルセデス・フェラーリが占め、混戦模様となった。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-fp2-sokuho-report/10880403/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "ハジャーが初ポール、フェルスタッペンを下す",
+          "original_title": "ハジャーが予選完全制覇で初ポール、フェルスタッペンに0.2秒の差「速さは元々ある。感情のコントロールを覚えて成長できた」",
+          "summary": "ハジャーが予選全セッションを制しキャリア初ポールポジションを獲得、感情コントロールの成長を語った。",
+          "url": "https://www.as-web.jp/f1/1381045",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-12-06T07:33+09:00"
+        },
+        {
+          "title": "ホンダ折原エンジニア、順位改善できず悔しい",
+          "original_title": "開幕時からポジションを上げられなかったのは悔しい……ホンダF1折原エンジニア「最終戦、ひとつでも順位を上げるべく準備を進める」",
+          "summary": "ホンダF1の折原エンジニアが開幕から最終戦まで順位を上げられなかったシーズンへの悔しさを語った。",
+          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-qf-honda-orihara-comments/10880811/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-04T23:01+09:00"
+          "published_at": "2026-12-06T02:20+09:00"
+        },
+        {
+          "title": "ハジャーがポール、選手権3位争いも混沌",
+          "original_title": "【F1アブダビGP予選の要点】ラッセルが3番手。混沌とする両選手権の3位争い",
+          "summary": "アブダビGP予選はハジャーがポールを獲得し、コンストラクターズ選手権の3位争いも白熱している。",
+          "url": "https://www.as-web.jp/f1/1381011",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-12-06T02:08+09:00"
+        },
+        {
+          "title": "ハジャー、岩佐走行のFP1から手応えあり",
+          "original_title": "ハジャー、フェルスタッペンも退け自身初のポールポジション獲得「岩佐がドライブしたFP1から、マシンは良い感じに見えた」",
+          "summary": "ハジャーはFP1から好調なマシンを感じており、初ポール獲得後も初優勝へ気負わず臨む姿勢を示した。",
+          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-qf-hadjar-comments-1/10880790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-06T01:49+09:00"
         }
       ]
     }
