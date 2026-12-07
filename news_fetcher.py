@@ -15,12 +15,18 @@ P2 の変更点:
 - 読めなかったときは前回読めた設定(data/categories.json)→ 内蔵の DEFAULT_TOPICS の順に使う
 - カテゴリ数が増えても1日の要約対象は合計 ARTICLE_BUDGET 件まで(費用を一定に保つ)
 
+P6 の変更点:
+- RSS の見出しから末尾の「 | 分類 | 媒体名」(東洋経済など)や「 - 媒体名」(Google ニュース)を除去
+- 半角の「｢｣､｡･」を全角に揃える
+- --probe-feeds で、追加したいRSSの直近の新着件数を確認できる(費用ゼロ)
+
 使い方:
   python news_fetcher.py               # 本番(Notion 投稿・seen 更新・news.json 出力)
   python news_fetcher.py --fetch-only  # 取得と重複除外の結果だけ表示(Anthropic キー不要、費用ゼロ)
   python news_fetcher.py --dry-run     # Claude 要約まで行い news.dry-run.json に出力
                                        # (Notion 投稿と seen 更新はしない)
   python news_fetcher.py --show-categories  # 使われるカテゴリ設定だけ表示
+  python news_fetcher.py --probe-feeds URL [URL ...]  # RSSごとに直近72時間の新着件数を表示
 """
 
 import argparse
@@ -352,6 +358,39 @@ def clean_text(value: str, limit: int = 300) -> str:
     return text[:limit]
 
 
+HALFWIDTH_PUNCT = str.maketrans({"｢": "「", "｣": "」", "､": "、", "｡": "。", "･": "・"})
+TITLE_SEPARATORS = re.compile(r"\s+[|｜]\s+")
+SECTION_LABEL_MAX = 12  # これより長い末尾の区切りは「分類名」ではなく見出しの一部とみなす
+
+
+def _same_source(segment: str, source: str) -> bool:
+    a = re.sub(r"\s+", "", segment).lower()
+    b = re.sub(r"\s+", "", source).lower()
+    return bool(a and b) and (a == b or a in b or b in a)
+
+
+def clean_feed_title(title: str, feed_title: str = "", entry_source: str = "") -> str:
+    """RSS の見出しを読みやすく整える。
+    - 半角の「｢｣､｡･」を全角に揃える
+    - 末尾の「 - 媒体名」を除去(Google ニュースのように記事ごとの媒体名があるとき)
+    - 末尾の「 | 分類 | 媒体名」「 | 媒体名」を除去(東洋経済オンラインなど)
+      分類名は媒体名を除けたときだけ、短い(SECTION_LABEL_MAX 文字以下)ものに限って除く"""
+    t = (title or "").translate(HALFWIDTH_PUNCT).strip()
+    if entry_source:
+        for sep in (" - ", " – ", " — "):
+            suffix = f"{sep}{entry_source}"
+            if t.endswith(suffix) and len(t) > len(suffix):
+                t = t[: -len(suffix)].rstrip()
+                break
+    parts = TITLE_SEPARATORS.split(t)
+    if len(parts) >= 2 and feed_title and _same_source(parts[-1], feed_title):
+        parts = parts[:-1]
+        if len(parts) >= 2 and len(parts[-1]) <= SECTION_LABEL_MAX:
+            parts = parts[:-1]
+        t = " | ".join(parts).strip()
+    return t
+
+
 # ── 取得: NewsAPI ───────────────────────────────────────
 def fetch_newsapi(topic: dict, since: datetime) -> list[dict]:
     if not topic.get("query"):
@@ -398,7 +437,8 @@ def parse_feed_entries(content: bytes, feed_url: str) -> list[dict]:
     feed_title = parsed.feed.get("title") or urlsplit(feed_url).netloc
     results = []
     for e in parsed.entries:
-        title = clean_text(e.get("title") or "", 200)
+        entry_source = (e.get("source") or {}).get("title") or ""
+        title = clean_feed_title(clean_text(e.get("title") or "", 200), feed_title, entry_source)
         link = e.get("link") or ""
         stamp = e.get("published_parsed") or e.get("updated_parsed")
         if not title or not link or not stamp:
@@ -407,7 +447,7 @@ def parse_feed_entries(content: bytes, feed_url: str) -> list[dict]:
             "title": title,
             "description": clean_text(e.get("summary") or ""),
             "url": link,
-            "source": feed_title,
+            "source": entry_source or feed_title,
             "published": datetime.fromtimestamp(timegm(stamp), tz=timezone.utc),
             "lang": "ja",
         })
@@ -783,13 +823,35 @@ def write_json(path: Path, data: dict) -> None:
 
 
 # ── メイン ──────────────────────────────────────────────
+def probe_feeds(urls: list[str]) -> int:
+    """取得元を追加する前の確認用。各RSSの件数・直近72時間の新着件数・見出しの例を表示する。"""
+    now = now_jst()
+    since = now - timedelta(hours=LOOKBACK_HOURS)
+    print(f"=== RSS 確認 ({since:%m/%d %H:%M} JST 以降を新着として数える) ===\n")
+    for url in urls:
+        entries = fetch_rss(url)
+        fresh = [e for e in entries if e["published"] >= since]
+        fresh.sort(key=lambda e: e["published"], reverse=True)
+        print(f"■ {url}")
+        print(f"  全{len(entries)}件 / 直近{LOOKBACK_HOURS}時間 {len(fresh)}件")
+        for e in fresh[:5]:
+            print(f"    - {e['published'].astimezone(JST):%m/%d %H:%M} [{e['source']}] {e['title'][:60]}")
+        print()
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="DAYBREAK ニュース収集")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--fetch-only", action="store_true", help="取得と選別の結果だけ表示する")
     mode.add_argument("--dry-run", action="store_true", help="要約まで行い Notion 投稿と seen 更新はしない")
     mode.add_argument("--show-categories", action="store_true", help="使われるカテゴリ設定だけ表示する")
+    mode.add_argument("--probe-feeds", nargs="+", metavar="URL",
+                      help="RSSごとに直近の新着件数と見出しの例を表示する(配信はしない)")
     args = parser.parse_args(argv)
+
+    if args.probe_feeds:
+        return probe_feeds(args.probe_feeds)
 
     generated_at = now_jst()
     today = generated_at.date()

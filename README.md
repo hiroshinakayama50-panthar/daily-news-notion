@@ -1,6 +1,6 @@
 # 📰 Daily News → Notion
 
-毎朝6:17(JST)に4ジャンルのニュースを自動収集し、Claudeで要約してNotionに投稿するツール。
+毎朝6時台(JST)に4ジャンルのニュースを自動収集し、Claudeで要約してNotionに投稿するツール。
 
 ## 必要なもの
 
@@ -127,7 +127,11 @@ python news_fetcher.py --show-categories  # 使われるカテゴリ設定だけ
 python news_fetcher.py --fetch-only       # 取得と選別の結果だけ表示(費用ゼロ)
 python news_fetcher.py --dry-run          # 要約まで実行し news.dry-run.json に出力
                                           # (Notion投稿・seen更新なし、要 ANTHROPIC_API_KEY)
+python news_fetcher.py --probe-feeds URL ...  # 追加したいRSSの直近72時間の新着件数を確認(費用ゼロ)
 ```
+
+取得元を追加する前の確認は、Actions の「DAYBREAK Daily News」→ Run workflow で
+**probe_feeds** に URL をスペース区切りで入れて実行してもよい(配信はしない)。
 
 ## カスタマイズ
 
@@ -157,19 +161,30 @@ python news_fetcher.py --dry-run          # 要約まで実行し news.dry-run.j
 **初回のみ**: 設定DBの右上「…」→「接続」から、ニュース投稿に使っている Notion インテグレーションを追加する
 (追加するまでは内蔵の初期設定で動く)。
 
-### 実行時刻の変更
+### 毎朝の配信(DAYBREAK P6: GAS から起動)
 
-`.github/workflows/daily_news.yml` の cron を変更：
+GitHub Actions の `schedule` は混雑時に数時間〜半日遅れる(2026年12月の実績で 01:49〜19:40 JST)。
+そのため **Google Apps Script(GAS)の時間主導型トリガーから毎朝6時台に `workflow_dispatch` で起動**する。
 
-```yaml
-# 毎朝6時（JST）にしたい場合
-- cron: "0 21 * * *"
-
-# 毎朝8時（JST）にしたい場合
-- cron: "0 23 * * *"
+```
+GAS(毎日6〜7時) ──POST /dispatches──▶ daily_news.yml ──▶ Notion・docs/news.json
+GitHub schedule(7:47・予備) ─────────▶ daily_news.yml ──▶ 今日の分が済んでいれば即終了
 ```
 
-> JST = UTC + 9時間
+- 同じ日に何度起動されても、ワークフロー冒頭の「今日の配信済みチェック」(`docs/news.json` の `date` が今日なら終了)で要約は1回だけ
+- やり直したいときは Actions の Run workflow で **force** をオンにする(Notion ページは重複作成しない)
+- 起動に失敗すると GAS が自分宛てにメールする(トークン期限切れなど)
+
+**初回の設定**
+
+1. GitHub → Settings → Developer settings → Fine-grained tokens で新しいトークンを作る
+   - Repository access: `daily-news-notion` のみ / Permissions: **Actions: Read and write**
+   - 期限を決め、切れる前に作り直す(切れるとメールが届く)
+2. [script.google.com](https://script.google.com) で新しいプロジェクトを作り、`gas/daybreak_trigger.gs` の中身を貼り付ける
+3. プロジェクトの設定 → タイムゾーンを「(GMT+09:00) 東京」に、スクリプト プロパティに `GITHUB_TOKEN` を追加
+4. `setupTrigger` を1回実行(権限を許可)→ `runDaybreak` を1回実行し、Actions に「起動元: gas」が出ることを確認
+
+時刻を変えるときは `setupTrigger` の `atHour(6)` を変えて再実行する。
 
 ---
 

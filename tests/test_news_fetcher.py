@@ -184,6 +184,59 @@ class RssParseTest(unittest.TestCase):
         self.assertEqual(e["published"], datetime(2026, 11, 22, 23, 0, tzinfo=UTC))
 
 
+TOYOKEIZAI_SAMPLE = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>東洋経済オンライン</title>
+<item><title>金儲けの手段と化す福祉事業､｢制度ハック｣に行政は苦戦 『障害者福祉ビジネス』市川亨氏に聞く | ライフ | 東洋経済オンライン</title>
+<link>https://toyokeizai.net/articles/-/966602</link><pubDate>Sun, 06 Dec 2026 02:00:00 GMT</pubDate></item>
+</channel></rss>""".encode("utf-8")
+
+GOOGLE_NEWS_SAMPLE = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>"登山" - Google ニュース</title>
+<item><title>北アルプスで初冠雪 - 信濃毎日新聞</title>
+<link>https://news.google.com/rss/articles/abc</link>
+<pubDate>Sun, 06 Dec 2026 02:00:00 GMT</pubDate>
+<source url="https://www.shinmai.co.jp">信濃毎日新聞</source></item>
+</channel></rss>""".encode("utf-8")
+
+
+class CleanFeedTitleTest(unittest.TestCase):
+    def test_toyokeizai_section_and_site_removed(self):
+        t = nf.clean_feed_title(
+            "少数精鋭の組織だからこそ､社員には｢考え抜くこと｣と伝えている | 政治・経済・投資 | 東洋経済オンライン",
+            "東洋経済オンライン")
+        self.assertEqual(t, "少数精鋭の組織だからこそ、社員には「考え抜くこと」と伝えている")
+
+    def test_site_only_suffix_removed(self):
+        self.assertEqual(nf.clean_feed_title("記事A | Publickey", "Publickey"), "記事A")
+
+    def test_unrelated_pipe_kept(self):
+        # 末尾が媒体名でなければ何も除かない
+        self.assertEqual(nf.clean_feed_title("前編 | 後編", "東洋経済オンライン"), "前編 | 後編")
+
+    def test_long_last_segment_not_treated_as_section(self):
+        t = nf.clean_feed_title("見出し | これは分類名にしては長すぎる見出しの続き | 東洋経済オンライン",
+                                "東洋経済オンライン")
+        self.assertEqual(t, "見出し | これは分類名にしては長すぎる見出しの続き")
+
+    def test_google_news_source_removed(self):
+        self.assertEqual(nf.clean_feed_title("初冠雪 - 信濃毎日新聞", "Google ニュース", "信濃毎日新聞"),
+                         "初冠雪")
+
+    def test_title_equal_to_source_kept(self):
+        self.assertEqual(nf.clean_feed_title("東洋経済オンライン", "東洋経済オンライン"), "東洋経済オンライン")
+
+    def test_parse_toyokeizai(self):
+        e = nf.parse_feed_entries(TOYOKEIZAI_SAMPLE, "https://toyokeizai.net/list/feed/rss")[0]
+        self.assertEqual(
+            e["title"], "金儲けの手段と化す福祉事業、「制度ハック」に行政は苦戦 『障害者福祉ビジネス』市川亨氏に聞く")
+        self.assertEqual(e["source"], "東洋経済オンライン")
+
+    def test_parse_google_news_uses_article_source(self):
+        e = nf.parse_feed_entries(GOOGLE_NEWS_SAMPLE, "https://news.google.com/rss/search?q=x")[0]
+        self.assertEqual(e["title"], "北アルプスで初冠雪")
+        self.assertEqual(e["source"], "信濃毎日新聞")
+
+
 class SummaryAndOutputTest(unittest.TestCase):
     def setUp(self):
         self.articles = [
