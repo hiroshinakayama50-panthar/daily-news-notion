@@ -1,11 +1,26 @@
 name: DAYBREAK Daily News
 
 on:
+  # P6: 本命は外部cron(Google Apps Script)から毎朝6時台に workflow_dispatch で起動する。
+  # GitHub の schedule は数時間〜半日遅れることがあるため、GAS が動かなかった日の予備としてだけ残す。
+  # 毎朝7:47（JST） = UTC 22:47（前日）。今日の配信が済んでいれば下の「今日の配信済みチェック」で即終了する。
   schedule:
-    # 毎朝6:17（JST） = UTC 21:17（前日）
-    # 毎時0分は GitHub 側が混雑して数時間遅れることがあるため、半端な分にずらしている
-    - cron: "17 21 * * *"
-  workflow_dispatch: # 手動実行も可能
+    - cron: "47 22 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "今日の配信が済んでいてもやり直す(Notion ページは重複作成しない)"
+        type: boolean
+        required: false
+        default: false
+      probe_feeds:
+        description: "取得元の確認だけ行う: RSS の URL をスペース区切りで(配信はしない・費用ゼロ)"
+        required: false
+        default: ""
+      caller:
+        description: "起動元の記録用(GAS は gas と送る)"
+        required: false
+        default: "manual"
 
 # data/seen_urls.json・data/categories.json・docs/news.json をコミットして戻すため
 permissions:
@@ -24,15 +39,45 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
+      # 1日2回以上起動されても(GAS + 予備の schedule、遅れて届いた schedule など)要約は1回だけにする
+      - name: 今日の配信済みチェック
+        id: guard
+        env:
+          FORCE: ${{ inputs.force }}
+          PROBE: ${{ inputs.probe_feeds }}
+          CALLER: ${{ inputs.caller || github.event_name }}
+        run: |
+          today=$(TZ=Asia/Tokyo date +%F)
+          last=$(python3 -c "import json;print(json.load(open('docs/news.json')).get('date',''))" 2>/dev/null || echo "")
+          echo "起動元: ${CALLER} / 今日(JST): ${today} / 最終配信: ${last:-なし}"
+          if [ -n "$PROBE" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          elif [ "$last" = "$today" ] && [ "$FORCE" != "true" ]; then
+            echo "⏭ 今日の配信は済んでいるため終了します(やり直すときは force をオンにして手動実行)"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up Python
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Install dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
+      - name: Probe feeds
+        if: inputs.probe_feeds != ''
+        env:
+          PROBE: ${{ inputs.probe_feeds }}
+        # URL はシェルに埋め込まず環境変数から分割して渡す
+        run: set -f; python news_fetcher.py --probe-feeds $PROBE
+
       - name: Run Daily News
+        if: steps.guard.outputs.skip != 'true' && inputs.probe_feeds == ''
         env:
           NEWSAPI_KEY:       ${{ secrets.NEWSAPI_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -43,6 +88,7 @@ jobs:
         run: python news_fetcher.py
 
       - name: Commit seen URLs, categories and news.json
+        if: steps.guard.outputs.skip != 'true' && inputs.probe_feeds == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
