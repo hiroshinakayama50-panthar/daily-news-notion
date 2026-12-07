@@ -1,8 +1,8 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T11:35:05+09:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:58:05+09:00",
   "categories": [
     {
       "id": "tech",
@@ -10,83 +10,83 @@
       "emoji": "🤖",
       "color": "blue",
       "top": {
-        "title": "AIエージェントで認証情報が漏えい",
-        "body": "Claude Codeなどのカーディングエージェントの設定ファイルや作業履歴に残された認証情報が、公開リポジトリ1122件で漏えいする事態が発生した。AIエージェントに渡した認証情報がどこに保存されるかを理解せずに使用することの危険性が浮き彫りとなり、早急な対策が求められている。",
-        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html"
+        "title": "ChatGPTforceが登場",
+        "body": "SalesforceとOpenAIが提携を強化し、ChatGPTにSalesforceを直接統合した「ChatGPTforce」を発表しました。営業担当者が会話するだけで顧客状況の把握や見積もり作成などの営業業務を自動化できます。AIエージェントが実業務に深く組み込まれる新時代の到来を示す象徴的な製品です。",
+        "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html"
       },
-      "trend": "AIの活用が開発・業務の現場に深く浸透する一方、セキュリティリスクや著作権・信頼性の問題が顕在化し、技術活用と安全管理のバランスが今日の最大の焦点となっている。",
+      "trend": "AIが営業・業務・セキュリティなど実業務へ深く浸透し、マルチベンダー連携や生産性の真価が問われる段階に突入している。",
       "items": [
         {
-          "title": "AdoさんがAIファンアートに警鐘",
-          "original_title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
-          "summary": "歌手のAdoさんが生成AIを使ったファンアートの投稿自粛を呼びかけ、クリエイターへの影響を訴えた。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
-          "source": "ITmedia AI＋ 最新記事一覧",
+          "title": "SalesforceとOpenAIが「ChatGPTforce」発表",
+          "original_title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+          "summary": "両社の統合製品により、会話だけで営業業務の状況把握や見積もり作成が可能になる。",
+          "url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+          "source": "Publickey",
           "lang": "ja",
-          "published_at": "2026-12-07T09:47+09:00"
+          "published_at": "2026-12-08T00:16+09:00"
         },
         {
-          "title": "ソブリンAIの信頼性に疑問符",
-          "original_title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
-          "summary": "ソブリンAIを名乗るベンダーの約3割がソブリン性の証拠を開示せず、その実態に問題があることが調査で判明した。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
-          "source": "ITmedia AI＋ 最新記事一覧",
+          "title": "KubeVirtがCNCF卒業プロジェクトに昇格",
+          "original_title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
+          "summary": "Kubernetes上で仮想マシンを扱えるKubeVirtが成熟段階に達し、CNCFの卒業プロジェクトに認定された。",
+          "url": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+          "source": "Publickey",
           "lang": "ja",
-          "published_at": "2026-12-07T09:45+09:00"
+          "published_at": "2026-12-08T00:14+09:00"
         },
         {
-          "title": "みんなの銀行がLLM利用を一元管理",
-          "original_title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
-          "summary": "みんなの銀行はAI駆動開発拡大に伴うコスト増や監査対応のため、LLMアクセスを一元管理する基盤を整備した。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+          "title": "表情1000通りの卓上AIロボット「NIA」日本上陸",
+          "original_title": "「目を見て話す」卓上AIロボット、国内クラファン開始 表情は1000通り以上、声や性格もユーザー好みに",
+          "summary": "中国FIGUROBOTの卓上型AIロボットNIAが国内クラウドファンディングを開始した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003788/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-07T08:00+09:00"
+          "published_at": "2026-12-07T17:21+09:00"
         },
         {
-          "title": "AI時代にエンジニアが磨くべきスキル",
-          "original_title": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
-          "summary": "生成AIがコーディングを担う時代に、プログラミング言語の知識だけでは強みにならないとの見解が示された。",
-          "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+          "title": "AIエージェントのマルチベンダー連携にSAPが回答",
+          "original_title": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
+          "summary": "複数ベンダーの業務ソフトを使う企業向けに、SAPがAIエージェントのマルチベンダー対応の課題と解決策を示した。",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-07T07:00+09:00"
+          "published_at": "2026-12-07T15:30+09:00"
         },
         {
-          "title": "関西電力がAI悪魔で会議を変革",
-          "original_title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
-          "summary": "関西電力がAIファーストを掲げ、会議にAI悪魔を導入するユニークなDX戦略で脱JTCを目指している。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+          "title": "国産AIで「発言裏取りチェッカー」を自作",
+          "original_title": "国産AI×複数エンジンで“発言裏取りチェッカー”を作ってみた #Sarashina #Haas-ja #PLaMo #LLM-jp",
+          "summary": "複数の国産LLMを組み合わせてGeminiの弱点を補う発言検証ツールを構築した実践レポート。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003768/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-07T07:00+09:00"
+          "published_at": "2026-12-07T15:08+09:00"
         },
         {
-          "title": "中国銀行が4カ月でAIアプリ開発",
-          "original_title": "銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略",
-          "summary": "中国銀行が厳格な統制下でローコード基盤を活用し、開発期間を50％短縮してAIアプリの内製化を実現した。",
-          "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
+          "title": "富士通の国産AIモデルは蒸留なしで高精度を実現",
+          "original_title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」 開発者が説明",
+          "summary": "富士通が3B規模モデルで学習データを徹底選別し、蒸留を使わずに高精度な国産AIを開発したと説明した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-07T07:00+09:00"
+          "published_at": "2026-12-07T13:15+09:00"
         },
         {
-          "title": "AIエージェント成功の鍵はモデル外に",
-          "original_title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
-          "summary": "IDCのアナリストがAWSの発表を分析し、AIエージェントの成果を左右するのはモデル性能ではないと指摘した。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+          "title": "AIで時短しても生産性が上がらない理由を調査",
+          "original_title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+          "summary": "韓国1.6万人調査で、生成AIによる業務時間短縮が実際の生産性向上に結びつかない実態が明らかになった。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-07T07:00+09:00"
+          "published_at": "2026-12-07T12:00+09:00"
         },
         {
-          "title": "AIコーディングで認証情報1122件漏えい",
-          "original_title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
-          "summary": "AIコーディングエージェントの設定ファイルや履歴に残った認証情報が公開リポジトリ経由で大量に漏えいした。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-07T05:00+09:00"
+          "title": "FBIがAI活用サイバー攻撃への自動防御を呼びかけ",
+          "original_title": "FBI urges automated defenses against AI-powered cyberattacks",
+          "summary": "FBIはハッカーがAIを使いサイバー攻撃を自動化していると警告し、インシデント対応の自動化を推奨した。",
+          "url": "https://biztoc.com/x/424e62464056bb15",
+          "source": "Biztoc.com",
+          "lang": "en",
+          "published_at": "2026-12-07T06:54+09:00"
         }
       ]
     },
@@ -96,83 +96,83 @@
       "emoji": "💹",
       "color": "green",
       "top": {
-        "title": "AIがスマホを自動操作する時代へ",
-        "body": "GoogleのGeminiやMetaのMuseなどAIエージェントが、スマートフォンのアプリ操作からタスク管理まで秘書のように自動化する時代が到来した。日常生活やビジネスの現場を大きく変えるAIエージェントの最新動向が注目を集めている。",
-        "url": "https://toyokeizai.net/articles/-/966629?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        "title": "エヌビディア「重大欠陥」発覚",
+        "body": "エヌビディアの報告書遅延により重大欠陥が明らかになり、株価は12月1日比で約16.5％下落する4日続落となった。台湾での再調査や日本が不正輸出の踏み台にされた疑惑も浮上し、市場の警戒感が高まっている。",
+        "url": "https://toyokeizai.net/articles/-/966933?utm_source=rss&utm_medium=http&utm_campaign=link_back"
       },
-      "trend": "AIエージェントの実用化と企業のサイバーセキュリティ対策、そして働き方・採用ルールの変化が今日のビジネス・経済領域の主要トレンドとなっている。",
+      "trend": "エヌビディアの不正輸出問題とAI時代のビジネスモデル変革が今日のビジネス・経済ニュースの主要テーマとなっている。",
       "items": [
         {
-          "title": "採用面接のNG質問をOK質問に変えるコツ",
-          "original_title": "結婚の予定は? 残業は大丈夫? 採用面接でつい口にしがちな｢NG質問｣を｢OK質問｣に変える\"絶妙な言い換え\"のコツ | キャリア・教育 | 東洋経済オンライン",
-          "summary": "2026年10月から就活セクハラ防止措置が全事業主に義務化され、面接での不適切な質問を適切に言い換える方法が求められている。",
-          "url": "https://toyokeizai.net/articles/-/965263?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "中学受験「親の追い込み」が子を傷つける",
+          "original_title": "中学受験目前に修羅場「偏差値急落」「髪を引き抜く」「大晦日に号泣」…よかれと思った親の\"追い込み\"に傷つく子どもの末路",
+          "summary": "受験直前期に親の過度な関与が親子関係を悪化させ、子どもに深刻なダメージを与える実態が明らかに。",
+          "url": "https://toyokeizai.net/articles/-/966615?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-07T09:00+09:00"
+          "published_at": "2026-12-08T06:45+09:00"
         },
         {
-          "title": "組織時間設計図でチームの成果を2.5倍に",
-          "original_title": "｢うちのメンバーが全員優秀だったら…｣と嘆くマネジャーの盲点 能力ゼロ変化で成果を2.5倍にした｢組織時間設計図｣の正体 | キャリア・教育 | 東洋経済オンライン",
-          "summary": "メンバーの能力に頼らず、時間と役割の組み合わせを工夫する「組織時間設計図」で成果を最大化できるとマネジャーへ提言している。",
-          "url": "https://toyokeizai.net/articles/-/964824?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "エヌビディア報告書遅延で重大欠陥発覚",
+          "original_title": "〈猶予はあと2日〉エヌビディア報告書遅延でわかった「重大欠陥」、台湾を「再調査」も…不正輸出は日本も踏み台に",
+          "summary": "エヌビディア株が4日続落し、不正輸出や内部管理の甘さをめぐる疑惑が市場の警戒を招いている。",
+          "url": "https://toyokeizai.net/articles/-/966933?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-07T08:30+09:00"
+          "published_at": "2026-12-08T06:30+09:00"
         },
         {
-          "title": "AIがスマホアプリを自動操作する時代到来",
-          "original_title": "スマホの操作はAIに任せる時代へ､Geminiがアプリを自動操作し､MetaのMuseは秘書のように仕事をこなす | ビジネス | 東洋経済オンライン",
-          "summary": "GeminiやMetaのMuseなどAIエージェントがスマホ操作やタスク管理を自動化し、日常生活を大きく変えつつある。",
-          "url": "https://toyokeizai.net/articles/-/966629?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "流行語大賞に「時代遅れ感」の本質とは",
+          "original_title": "「りくりゅう」が大賞… 流行語大賞に漂う\"時代遅れ感\"の正体「選考委員の人選や世間とのズレ」ではない本質とは",
+          "summary": "国民的イベントだった流行語大賞への関心低下の本質は、選考委員の問題だけではないと指摘される。",
+          "url": "https://toyokeizai.net/articles/-/966932?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-07T08:00+09:00"
+          "published_at": "2026-12-08T06:30+09:00"
         },
         {
-          "title": "高市成長戦略とAI相場第2幕の最大リスク",
-          "original_title": "｢AI相場第2幕｣を支える｢高市成長戦略｣の｢最大リスク｣､2027年はやっぱり｢金利の年｣になる | 政治・経済・投資 | 東洋経済オンライン",
-          "summary": "高市政権の成長戦略が注目される一方、金利上昇リスクが2027年の相場を左右する重要課題として浮上している。",
-          "url": "https://toyokeizai.net/articles/-/966855?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "医局を去った外科医が型破りな院長に変革",
+          "original_title": "「とにかく辞めたい」と医局を去った外科医が、年間数百万円《自腹で投資》する院長に…\"死ぬまで出られない病院\"を変えた",
+          "summary": "静岡・掛川東病院の院長が自腹投資と斬新な地域活動で経営難の病院を劇的に変革した軌跡。",
+          "url": "https://toyokeizai.net/articles/-/966513?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-07T07:30+09:00"
+          "published_at": "2026-12-08T06:15+09:00"
         },
         {
-          "title": "サイバー防御を阻む経営陣のズレと現場の絶望",
-          "original_title": "｢役員をおちょくるな！｣標的型メール訓練に激怒､｢うちは漏洩と無関係｣…サイバー防御を阻む経営陣のズレと現場の絶望 | キャリア・教育 | 東洋経済オンライン",
-          "summary": "標的型メール訓練に経営陣が激怒するなど、企業のサイバーセキュリティ対策は経営層と現場の意識格差が深刻な障壁となっている。",
-          "url": "https://toyokeizai.net/articles/-/966507?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "美尻フェスタで売上107%増の病院の秘密",
+          "original_title": "「お酒を控えましょう」とは言わない病院…美尻フェスタや心肺蘇生法ディスコで「売上107%増、離職率12%→4.5%」のカラクリ",
+          "summary": "掛川東病院が突飛なイベントで地域とのつながりを深め、医業収益増と離職率大幅低下を実現した。",
+          "url": "https://toyokeizai.net/articles/-/966512?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-07T07:30+09:00"
+          "published_at": "2026-12-08T06:15+09:00"
         },
         {
-          "title": "レゾナックが「脱・ケミカル」で次なる成長へ",
-          "original_title": "レゾナック高橋社長を導いた、NVIDIAフアン氏の「一言」 “脱・ケミカル“で目指すものは？",
-          "summary": "NVIDIAフアン氏の言葉に触発されたレゾナック高橋社長が、事業改革フェーズ2として脱ケミカルと3つの投資先を掲げた。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/07/news022.html",
-          "source": "ITmedia ビジネスオンライン 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-07T07:00+09:00"
-        },
-        {
-          "title": "『VIVANT』悪役まで全員ブレイクした理由",
-          "original_title": "なぜ『VIVANT』は悪役まで全員ブレイクしたのか？『悪役会議室』の熱狂と俳優たちの\"意外な素顔\" | ライフ | 東洋経済オンライン",
-          "summary": "ドラマ『VIVANT』では個性豊かな悪役キャラクターが脚光を浴び、脇役俳優の素顔が話題となり熱狂的な人気を生んだ。",
-          "url": "https://toyokeizai.net/articles/-/966669?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "日本人が来なくなった世界の観光地の現状",
+          "original_title": "中国人であふれる世界の観光地、「何で日本人は来なくなったの？」―ホテル支配人に聞かれて考えた日本の現在地",
+          "summary": "世界の観光地で中国人観光客の存在感が増す一方、日本人旅行者の減少が現地でも話題になっている。",
+          "url": "https://toyokeizai.net/articles/-/966839?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-07T07:00+09:00"
+          "published_at": "2026-12-08T06:05+09:00"
         },
         {
-          "title": "長引く咳の正体は風邪後遺症ではなかった",
-          "original_title": "風邪薬でも咳止めでも治らない長引く咳､実は風邪の後遺症じゃなかった? 研究で判明｢咳喘息｣｢後鼻漏｣とは【医師解説】 | ライフ | 東洋経済オンライン",
-          "summary": "風邪後の咳と診断されるケースは1割未満で、咳喘息や後鼻漏など別の疾患が原因である場合が多いと専門医が解説している。",
-          "url": "https://toyokeizai.net/articles/-/966543?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "エヌビディアAI半導体の中国密輸の実態",
+          "original_title": "エヌビディア半導体「中国密輸」対策の実態…自社の取引禁止リストを無視、1300億円相当のAI機器がメガスピードに",
+          "summary": "緩い内部管理と不透明な人物関係により1300億円相当のAI半導体が中国へ流出していた実態が判明。",
+          "url": "https://toyokeizai.net/articles/-/966952?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-07T06:30+09:00"
+          "published_at": "2026-12-08T06:00+09:00"
+        },
+        {
+          "title": "KPMGコンサルが採用抑制へ戦略転換",
+          "original_title": "人を採れば売り上げ増は誤り…KPMGコンサルが舵を切る採用ペース抑制 AI時代に直面する「作業代行モデル」の限界",
+          "summary": "AI時代に「頭数」依存モデルの限界を認識したKPMGコンサルが採用ペース抑制と人材育成へ舵を切った。",
+          "url": "https://toyokeizai.net/articles/-/966897?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-12-08T06:00+09:00"
         }
       ]
     },
@@ -182,29 +182,83 @@
       "emoji": "🏔️",
       "color": "brown",
       "top": {
-        "title": "グレゴリー初の日本製デイパック登場",
-        "body": "アメリカの人気ブランド「グレゴリー」が、ブランド史上初となる日本製デイパックを発表した。日本の職人技を活かした製品で、耐水圧20,000mmを超える高い防水性能を誇る。定番の名作が日本品質でさらに進化した注目作だ。",
-        "url": "https://yamahack.com/8136"
+        "title": "冬山遭難に備え山岳警備隊が合同訓練",
+        "body": "冬山での遭難事故に迅速に対応するため、栃木県警の山岳警備隊が宇都宮市で合同訓練を実施した。遭難救助技術の向上と連携強化を目的としており、冬山シーズンを前に備えを万全にする。",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rYjdwVjRseGMwYWlzVWJUMllGTEl4SzJOVFZWWTV2enp5T0xFUFVDZzZPc3REZm51bmUwSF9WRGxiS3IwS3BkZ3FWT2xOdDBuUVVlWjdhWEtnWUFmRURBUG9wc19NZERsNXRsS21sT0RQYVdHazhLRGtmb1lYWlU?oc=5"
       },
-      "trend": "国内外の人気アウトドアブランドが日本限定・日本製にこだわった高機能コラボ製品を相次いで展開し、品質とデザインの両立が注目されている。",
+      "trend": "冬山シーズンを前に山岳救助訓練の強化と登山用冬季ギアのセール情報が注目を集めている。",
       "items": [
         {
-          "title": "メレル×アトモス初コラボ限定シューズ登場",
-          "original_title": "【日本限定500足】メレル×アトモスが初コラボ！定番ハイキングシューズ「MOAB 3」が“ネコジャラシカモ”柄に",
-          "summary": "日本限定500足のコラボハイキングシューズ「MOAB 3」がネコジャラシカモ柄で登場、GORE-TEXとVibramを搭載。",
-          "url": "https://yamahack.com/8137",
-          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "title": "伊勢原警察署が山岳救助で合同訓練を実施",
+          "original_title": "伊勢原警察署 山岳救助で合同訓練 当直統合で連携強化",
+          "summary": "伊勢原警察署が当直統合による連携強化を目的とした山岳救助合同訓練を行った。",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mZjJ2a3lQS0kzaHdQZ0YzNUNGcloxWkpud3c4ZG1nalJmZnZHdWhlMlpYZUZIdlBQbWNWYl9nR3BELVVrY1ZmV0hNV2RHaEJic0EtX05ldG9CdXd2c05kcEhlcnk?oc=5",
+          "source": "タウンニュース",
           "lang": "ja",
-          "published_at": "2026-12-06T18:00+09:00"
+          "published_at": "2026-12-08T00:00+09:00"
         },
         {
-          "title": "グレゴリー史上初の日本製デイパック発売",
-          "original_title": "【グレゴリー史上初】あの名作が日本の職人技で進化！耐水圧20,000mm超の日本製デイパックが登場",
-          "summary": "グレゴリーが日本の職人技で作り上げたブランド初の日本製デイパックが登場、耐水圧20,000mm超を実現。",
-          "url": "https://yamahack.com/8136",
+          "title": "摂南大学が学生クライミング対校戦で男女V",
+          "original_title": "「ライバルでもあり味方でもある」 学生クライマーが競った対校戦、摂南大学が男女V【第13回日本学生対校選手権】",
+          "summary": "第13回日本学生対校選手権でスポーツクライミングの個人と団体が連動する対校戦が行われ、摂南大学が男女制覇した。",
+          "url": "https://www.climbers-web.jp/news/20261207-1/",
+          "source": "CLIMBERS",
+          "lang": "ja",
+          "published_at": "2026-12-07T22:37+09:00"
+        },
+        {
+          "title": "冬山遭難に備え山岳警備隊が合同訓練",
+          "original_title": "冬山の遭難に迅速な救助を 山岳警備隊が合同訓練 宇都宮市（とちぎテレビ）",
+          "summary": "栃木県の山岳警備隊が冬山での遭難救助を想定した合同訓練を宇都宮市で実施した。",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rYjdwVjRseGMwYWlzVWJUMllGTEl4SzJOVFZWWTV2enp5T0xFUFVDZzZPc3REZm51bmUwSF9WRGxiS3IwS3BkZ3FWT2xOdDBuUVVlWjdhWEtnWUFmRURBUG9wc19NZERsNXRsS21sT0RQYVdHazhLRGtmb1lYWlU?oc=5",
+          "source": "Yahoo!ニュース",
+          "lang": "ja",
+          "published_at": "2026-12-07T19:28+09:00"
+        },
+        {
+          "title": "栃木県警の山岳警備隊が遭難救助技術を強化",
+          "original_title": "冬山想定し山岳警備隊が合同訓練、遭難救助技術を向上 栃木県警",
+          "summary": "栃木県警の山岳警備隊が冬山を想定した合同訓練を行い、救助技術の向上を図った。",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80M2FNaHBrc00yYkthMW9vb2lxNkFXeGkyb0JVek1jTk13TG1IclNYRVJpYVVlb21oVVhIMFMteXFIbnZLenYzTlk2YW5sSThTOEpJMW9UVGdSNGM?oc=5",
+          "source": "下野新聞社",
+          "lang": "ja",
+          "published_at": "2026-12-07T19:00+09:00"
+        },
+        {
+          "title": "楽天スーパーSALEで人気ハイキングシューズが特価",
+          "original_title": "メレル、サロモン、ホカ、アルトラも！楽天スーパーSALEで人気シューズがお買い得",
+          "summary": "メレルやサロモン、ホカ、アルトラなど人気ブランドのシューズが楽天スーパーSALEでお得に購入できる。",
+          "url": "https://yamahack.com/8126",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-06T12:00+09:00"
+          "published_at": "2026-12-07T18:21+09:00"
+        },
+        {
+          "title": "スノーボーダー加藤彩也香が山を滑る理由を語る",
+          "original_title": "地形を読み、一本の線を描く。同じ山で見えた無数の可能性【スノーボーダー 加藤彩也香｜私が山を滑る理由】Vol.1",
+          "summary": "白馬を拠点に世界の山へ挑む加藤彩也香が地形と雪を読むフリーライドの魅力を綴る連載が始まった。",
+          "url": "https://www.funq.jp/peaks/article/1100768/",
+          "source": "【公式】PEAKS（ピークス） | 山との出会いに喜びを感じるアウトドア専門誌",
+          "lang": "ja",
+          "published_at": "2026-12-07T17:00+09:00"
+        },
+        {
+          "title": "登山用防寒小物42アイテムが最大60%OFF",
+          "original_title": "【最大60%OFF】クリスマスギフトにも！登山でも街でも使える防寒小物42アイテム【楽天スーパーSALE】",
+          "summary": "楽天スーパーSALEでノースフェイスやミレーなど人気ブランドのグローブや帽子などが最大60%オフになっている。",
+          "url": "https://yamahack.com/8131",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-12-07T16:22+09:00"
+        },
+        {
+          "title": "アクティブインサレーションが最大半額の楽天セール",
+          "original_title": "冬の登山に一着欲しい！アーク、ノースなどアクティブインサレーションが最大半額に【楽天スーパーSALE】",
+          "summary": "アークテリクスやノースフェイスなどのアクティブインサレーション22モデルが楽天スーパーSALEで最大半額となっている。",
+          "url": "https://yamahack.com/8129",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-12-07T14:52+09:00"
         }
       ]
     },
@@ -214,83 +268,83 @@
       "emoji": "🏎️",
       "color": "red",
       "top": {
-        "title": "マクラーレン、1点差で3位逃す",
-        "body": "F1最終戦アブダビGPでランド・ノリスに5秒加算ペナルティが科され、マクラーレンはコンストラクターズ3位をレッドブルにわずか1点差で奪われた。この結果、マクラーレンは約16億円の賞金を失う痛恨の結末となった。",
-        "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-aftertrace-norris-penalty/10881113/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
+        "title": "アブダビGP最終戦、フェルスタッペン逆転V",
+        "body": "2026年F1最終戦アブダビGPでマックス・フェルスタッペンが残り2周でピアストリをオーバーテイクし優勝を飾った。マクラーレンの1ストップ戦略は終盤まで有効だったが、レッドブルの2ストップ戦略が最終的に上回る結果となった。",
+        "url": "https://jp.motorsport.com/f1/news/F1-2026-rd23-abudhabi-race-bunseki-1stop/10881191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
       },
-      "trend": "F1最終戦アブダビGPを受け、ノリスへのペナルティとマクラーレンの3位陥落が最大の話題となっており、再審請求の行方に注目が集まっている。",
+      "trend": "2026年F1最終戦アブダビGPの結果を受け、戦略分析や来季シート動向・チーム人事など、シーズンオフに向けた話題が一斉に動き出している。",
       "items": [
         {
-          "title": "アロンソ、AMR26の遅さに危険を感じていた",
-          "original_title": "時には50〜60km/hも遅いこともあった……フェルナンド・アロンソ、AMR26での最終戦を終え安堵「この学びを活かし、来季の開幕までに問題を解決したい」",
-          "summary": "アロンソはライバルより50〜60km/h遅い場面もあり、危険すら感じていたと明かした。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-race-alonso-comments/10881092/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-07T09:39+09:00"
-        },
-        {
-          "title": "マクラーレン、ノリスペナルティの再審請求検討",
-          "original_title": "ランキング3位失ったマクラーレン、ペナルティ再審請求も検討か。「長い1日だった。裁定には納得していない」",
-          "summary": "ノリスへのペナルティでランキング3位を失ったマクラーレンが再審請求を視野に入れている。",
-          "url": "https://jp.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881150/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-07T08:57+09:00"
-        },
-        {
-          "title": "ホンダ折原エンジニア、来季へ手応えを語る",
-          "original_title": "ホンダのパフォーマンスは十分ではなかった……折原伸太郎エンジニア「チームとの関係は強固になった。次のシーズンに向けて活かす」",
-          "summary": "ホンダはパフォーマンス不足を認めつつ、チームとの関係強化を来季に活かすと語った。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-race-honda-orihara-comments/10881100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-07T08:15+09:00"
-        },
-        {
-          "title": "ホンダ、アストンと共に意味ある完走でシーズン終了",
-          "original_title": "ホンダF1、アストンと共に“意味ある完走”でシーズンを終える「関係はより強固に、大きく進化。来季への良い基盤を築けた」",
-          "summary": "アストンマーティン・ホンダの2台が完走し、来季へ向けた良い基盤を築いたと総括した。",
-          "url": "https://www.as-web.jp/f1/1381525",
+          "title": "角田裕毅の2027年シート、鍵は『水曜日』",
+          "original_title": "キーワードはテスト後の『水曜日』。マネージャーのひと言から、角田の2027年を読み解く／F1 Topic",
+          "summary": "角田のマネージャーが発した『水曜日』という言葉が、2027年シートの行方を示す重要なヒントとなっている。",
+          "url": "https://www.as-web.jp/f1/1381799",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-07T07:46+09:00"
+          "published_at": "2026-12-08T06:00+09:00"
         },
         {
-          "title": "マクラーレン、ノリスペナルティへ再審請求の可能性",
-          "original_title": "選手権3位を失ったマクラーレン、ノリスのペナルティに関し再審請求の可能性を検討「スチュワードの決定に同意していない」",
-          "summary": "マクラーレンはスチュワードの決定に同意せず、再審請求の可能性を正式に表明した。",
-          "url": "https://www.as-web.jp/f1/1381518",
+          "title": "アストンマーティン、マイク・クラックが離脱",
+          "original_title": "アストンマーティンF1、マイク・クラックのチーム離脱を発表「充実した5年間だった」",
+          "summary": "アストンマーティンF1はチーフ・トラックサイド・オフィサーのマイク・クラックが今シーズン限りで退任すると発表した。",
+          "url": "https://www.as-web.jp/f1/1381769",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-07T06:44+09:00"
+          "published_at": "2026-12-07T22:57+09:00"
         },
         {
-          "title": "アブダビGP、2040年まで開催延長が決定",
-          "original_title": "F1アブダビGPが契約を10年延長。2040年までの開催が決定",
-          "summary": "F1アブダビGPの開催契約が10年延長され、2040年までの継続開催が決まった。",
-          "url": "https://www.as-web.jp/f1/1381362",
-          "source": "F1 最新ニュース・レース速報 | autosport web",
-          "lang": "ja",
-          "published_at": "2026-12-07T06:00+09:00"
-        },
-        {
-          "title": "ノリス降格でマクラーレンが3位を1点差で失う",
-          "original_title": "ノリス、ペナルティで5位に後退。マクラーレンが1点差でコンストラクターズ3位を失う",
-          "summary": "ノリスがペナルティで5位に後退し、マクラーレンはコンストラクターズ3位を逃した。",
-          "url": "https://www.as-web.jp/f1/1381497",
-          "source": "F1 最新ニュース・レース速報 | autosport web",
-          "lang": "ja",
-          "published_at": "2026-12-07T03:45+09:00"
-        },
-        {
-          "title": "マクラーレン、1点差で約16億円を失う痛恨の結末",
-          "original_title": "マクラーレン痛恨！ ノリス5秒加算ペナルティでコンストラクターズランキング4位に後退……僅か1ポイントの差で約16億円を失う",
-          "summary": "ノリスの5秒加算ペナルティによりマクラーレンはランキング4位に転落し、巨額賞金を失った。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-rd23-abudhabi-aftertrace-norris-penalty/10881113/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "クラック離脱後、新チーム代表が近く就任か",
+          "original_title": "アストンマーティンF1、マイク・クラックの離脱を発表。近日中に新たなチーム代表が就任か？",
+          "summary": "アストンマーティンF1はクラックの正式離脱を発表し、近日中に新たなチーム代表が就任する見通しだ。",
+          "url": "https://jp.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-07T03:10+09:00"
+          "published_at": "2026-12-07T20:36+09:00"
+        },
+        {
+          "title": "アブダビGP戦略分析、1ストップvs2ストップ",
+          "original_title": "F1分析｜マクラーレン勢が採用した1ストップ戦略が大正解！ 前が開けた後、性能劣化がゼロに。フェルスタッペンのオーバーテイクセンスもデータでわかる",
+          "summary": "フェルスタッペンが逆転優勝したアブダビGPで、マクラーレンの1ストップとレッドブルの2ストップ戦略の優劣を詳細に分析した。",
+          "url": "https://jp.motorsport.com/f1/news/F1-2026-rd23-abudhabi-race-bunseki-1stop/10881191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-07T19:49+09:00"
+        },
+        {
+          "title": "ガスリー9位、アルピーヌは選手権6位確保",
+          "original_title": "ガスリー、ペナルティ受けるも9位入賞「最後までレースをコントロールする十分なペースがあった」アルピーヌは選手権6位",
+          "summary": "アルピーヌのガスリーはペナルティを受けながらも9位入賞し、チームはコンストラクターズ選手権6位でシーズンを終えた。",
+          "url": "https://www.as-web.jp/f1/1381730",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-12-07T19:24+09:00"
+        },
+        {
+          "title": "ラッセルがランキング3位、来年はタイトルへ",
+          "original_title": "メルセデスが最終戦の目標達成、ラッセルがランキング3位に「来年はタイトルを狙いたい」",
+          "summary": "メルセデスはアブダビGPでラッセル4位・アントネッリ3位と目標を達成し、ラッセルはドライバーズランキング3位を獲得した。",
+          "url": "https://www.as-web.jp/f1/1381729",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-12-07T19:00+09:00"
+        },
+        {
+          "title": "坪井翔、F2テストで新たな発見を語る",
+          "original_title": "坪井翔、テストで体験したF2マシンの感覚はある意味“予想通り”か「考え方が全然違う。今まで聞いていた話が頭でリンクした」",
+          "summary": "坪井翔が2027年シーズンに向けてF2マシンをテストし、これまで聞いていた話と実際の感覚がリンクしたと語った。",
+          "url": "https://jp.motorsport.com/fia-f2/news/tsuboi-on-f2-car-impression/10881170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-07T18:44+09:00"
+        },
+        {
+          "title": "マクラーレン、逆転負けも予選に反省点",
+          "original_title": "マクラーレン、残り2周で優勝逃すもピット戦略に悔いなし「反省点があるとすれば決勝ではなく予選」",
+          "summary": "ピアストリは残り2周で首位を奪われたが、チームは1ストップ戦略を評価しており、反省点は決勝ではなく予選にあると語った。",
+          "url": "https://jp.motorsport.com/f1/news/andrea-stella-defend-mclarens-oscar-piastri-pit-timing-in-abu-dhabi-nailed-it/10881161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-07T18:03+09:00"
         }
       ]
     }

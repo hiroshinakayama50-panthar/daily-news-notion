@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T11:35:05+09:00",
+  "fetched_at": "2026-12-08T06:58:05+09:00",
   "categories": [
     {
       "id": "tech",
@@ -37,7 +37,9 @@
       "feeds": [
         "https://yamahack.com/feed",
         "https://funq.jp/peaks/feed/",
-        "https://www.climbing-net.com/feed"
+        "https://www.climbing-net.com/feed",
+        "https://www.climbers-web.jp/feed/",
+        "https://news.google.com/rss/search?q=intitle%3A%E7%99%BB%E5%B1%B1+OR+intitle%3A%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9F%E3%83%B3%E3%82%B0+OR+intitle%3A%E5%B1%B1%E5%B2%B3+OR+intitle%3A%E9%81%AD%E9%9B%A3+OR+intitle%3A%E5%B1%B1%E5%B0%8F%E5%B1%8B+-%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB+-%E9%9B%BB%E8%BB%8A+-%E9%89%84%E9%81%93&hl=ja&gl=JP&ceid=JP:ja"
       ],
       "order": 3
     },
