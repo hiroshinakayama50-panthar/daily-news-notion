@@ -2,6 +2,7 @@
 // - docs/settings.json(設定DBの全行)を表示し、オン/オフ・並べ替え・追加・編集・削除を行う
 // - 保存すると GitHub の「DAYBREAK Settings」ワークフローを起動し、Actions が Notion の設定DBを更新する
 // - 反映結果は settings.json の last_request で確認する(request_id が一致したら完了)
+// - P7: 通知のオン/オフ・テスト送信も同じ流れ(Actions が data/push_subscriptions.json を更新)
 (() => {
   "use strict";
 
@@ -31,6 +32,7 @@
     busy: false,      // 保存・読み直しの実行中
     status: null,     // { kind: "info" | "ok" | "error", text, detail?: string[], link?: bool }
     openedInApp: false,
+    push: { checked: false, id: null }, // この端末の通知の購読(id は endpoint の SHA-256 先頭12桁)
   };
 
   // ── 小さなユーティリティ ──────────────────
@@ -206,18 +208,19 @@
   }
 
   // 保存も「Notion から読み直す」も同じ流れ(ops が空なら読み直しだけ)
-  async function run(ops) {
+  // msg: { info, ok }(通知の操作など、カテゴリ以外の文言にしたいとき)
+  async function run(ops, msg = {}) {
     const requestId = newRequestId();
     state.busy = true;
     state.status = {
       kind: "info",
-      text: ops.length ? `${ops.length}件の変更を Notion に反映しています…(30秒〜1分ほど)` : "Notion から読み直しています…(30秒〜1分ほど)",
+      text: msg.info || (ops.length ? `${ops.length}件の変更を Notion に反映しています…(30秒〜1分ほど)` : "Notion から読み直しています…(30秒〜1分ほど)"),
     };
     render();
     try {
       await dispatch({ request_id: requestId, ops });
-      store.set(PENDING_KEY, JSON.stringify({ id: requestId, at: Date.now(), count: ops.length }));
-      await finish(requestId, ops.length);
+      store.set(PENDING_KEY, JSON.stringify({ id: requestId, at: Date.now(), count: ops.length, ok: msg.ok || null }));
+      await finish(requestId, ops.length, msg.ok);
     } catch (err) {
       state.busy = false;
       state.status = { kind: "error", text: err.message };
@@ -225,7 +228,7 @@
     }
   }
 
-  async function finish(requestId, count) {
+  async function finish(requestId, count, okText) {
     const result = await waitForResult(requestId);
     store.del(PENDING_KEY);
     state.busy = false;
@@ -243,8 +246,10 @@
     const errors = (result.last_request && result.last_request.errors) || [];
     if (errors.length) {
       state.status = { kind: "error", text: "一部の変更を反映できませんでした。", detail: errors, link: true };
+    } else if (okText) {
+      state.status = { kind: "ok", text: okText };
     } else if (count) {
-      state.status = { kind: "ok", text: "保存しました。次回の配信(毎朝 6:17)から反映されます。" };
+      state.status = { kind: "ok", text: "保存しました。次回の配信(毎朝6時台)から反映されます。" };
     } else {
       state.status = { kind: "ok", text: "Notion の最新の設定を読み込みました。" };
     }
@@ -261,7 +266,7 @@
     }
     state.busy = true;
     state.status = { kind: "info", text: "前回の保存の結果を確認しています…" };
-    finish(pending.id, pending.count || 0);
+    finish(pending.id, pending.count || 0, pending.ok || undefined);
     return true;
   }
 
@@ -273,6 +278,7 @@
       resetDraft();
       state.loaded = true;
       resumePending();
+      checkPush();
     } catch (err) {
       console.error(err);
       state.loaded = true;
@@ -463,6 +469,141 @@
       open ? renderEditor(d) : null);
   }
 
+  // ── 通知(P7) ───────────────────────────────
+  const pushSupported = () => "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+  const isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const isStandalone = () => window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+
+  function deviceLabel() {
+    const ua = navigator.userAgent;
+    if (/iPad/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) return "iPad";
+    if (/iPhone/.test(ua)) return "iPhone";
+    if (/Android/.test(ua)) return "Android";
+    if (/Macintosh/.test(ua)) return "Mac";
+    if (/Windows/.test(ua)) return "Windows";
+    return "端末";
+  }
+
+  function b64urlToBytes(s) {
+    const pad = "=".repeat((4 - (s.length % 4)) % 4);
+    const bin = atob((s + pad).replace(/-/g, "+").replace(/_/g, "/"));
+    return Uint8Array.from(bin, (c) => c.charCodeAt(0));
+  }
+
+  async function subId(endpoint) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(endpoint));
+    return Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, "0")).join("").slice(0, 12);
+  }
+
+  async function currentSubscription() {
+    if (!pushSupported()) return null;
+    const reg = await navigator.serviceWorker.getRegistration();
+    return reg ? reg.pushManager.getSubscription() : null;
+  }
+
+  async function checkPush() {
+    try {
+      const sub = await currentSubscription();
+      state.push = { checked: true, id: sub ? await subId(sub.endpoint) : null };
+    } catch {
+      state.push = { checked: true, id: null };
+    }
+    if (!root.hidden) render();
+  }
+
+  async function pushOn(publicKey) {
+    // 許可の確認は、ボタンを押した直後に呼ぶ必要がある(iPhone の決まり)
+    let perm;
+    try { perm = await Notification.requestPermission(); } catch { perm = "denied"; }
+    if (perm !== "granted") {
+      setStatus("error", perm === "denied"
+        ? "通知が許可されていません。iPhone の「設定 → 通知 → DAYBREAK」で許可してから、もう一度押してください。"
+        : "通知の許可がキャンセルされました。");
+      return;
+    }
+    let sub;
+    try {
+      const reg = await navigator.serviceWorker.ready;
+      const key = b64urlToBytes(publicKey);
+      const old = await reg.pushManager.getSubscription();
+      if (old) {
+        // 鍵が変わっていたら作り直す(同じ鍵ならそのまま使う)
+        const oldKey = old.options && old.options.applicationServerKey;
+        const same = oldKey && new Uint8Array(oldKey).join() === key.join();
+        if (!same) await old.unsubscribe();
+        else sub = old;
+      }
+      if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
+    } catch (err) {
+      console.error(err);
+      setStatus("error", "この端末で通知を登録できませんでした。ホーム画面の DAYBREAK から開いているか確認してください。");
+      return;
+    }
+    state.push = { checked: true, id: await subId(sub.endpoint) };
+    await run([{ op: "push_subscribe", subscription: sub.toJSON(), label: deviceLabel() }], {
+      info: "通知の登録を保存しています…(30秒〜1分ほど)",
+      ok: "通知をオンにしました。明日の朝から、配信が届いたらお知らせします。",
+    });
+  }
+
+  async function pushTest(id) {
+    await run([{ op: "push_test", id }], {
+      info: "テスト通知を送っています…(30秒〜1分ほど)",
+      ok: "テスト通知を送りました。届いていなければ、iPhone の通知設定(集中モードなど)を確認してください。",
+    });
+  }
+
+  async function pushOff(id) {
+    if (!confirm("この端末への通知をオフにしますか?")) return;
+    await run([{ op: "push_unsubscribe", id }], {
+      info: "通知をオフにしています…(30秒〜1分ほど)",
+      ok: "この端末への通知をオフにしました。",
+    });
+    try { const sub = await currentSubscription(); if (sub) await sub.unsubscribe(); } catch { /* 無視 */ }
+    state.push = { checked: true, id: null };
+    render();
+  }
+
+  function renderPush() {
+    const s = state.original;
+    const info = (s && s.push) || null;
+    const devices = (info && info.devices) || [];
+    const token = getToken();
+    const mine = state.push.id && devices.find((d) => d.id === state.push.id);
+    let badge, body;
+
+    if (!pushSupported() || (isIOS() && !isStandalone())) {
+      badge = el("span", { class: "warn" }, "この画面では不可");
+      body = el("p", { class: "set-hint" }, isIOS()
+        ? "iPhone では、ホーム画面に追加した DAYBREAK のアイコンから開くと通知を設定できます(iOS 16.4 以降)。"
+        : "このブラウザは Web 通知に対応していません。");
+    } else if (!info || !info.public_key) {
+      badge = el("span", { class: "warn" }, "準備中");
+      body = el("p", { class: "set-hint" },
+        "通知の鍵(VAPID_PRIVATE_KEY)がまだ設定されていません。設定後に「Notion から読み直す」を押すと使えるようになります。",
+        info && info.problem ? ` (${info.problem})` : "");
+    } else if (!state.push.checked) {
+      badge = el("span", {}, "確認中");
+      body = null;
+    } else {
+      const disabled = state.busy || !token;
+      badge = el("span", { class: mine ? "ok" : "warn" }, mine ? "オン" : "オフ");
+      body = el("div", {},
+        el("p", { class: "set-hint" }, "毎朝の配信が届いたら、各カテゴリのトップ見出しを通知します。"),
+        el("div", { class: "set-token" },
+          mine
+            ? [el("button", { type: "button", disabled, onclick: () => pushTest(mine.id) }, "テスト通知を送る"),
+               el("button", { type: "button", class: "danger", disabled, onclick: () => pushOff(mine.id) }, "オフにする")]
+            : el("button", { type: "button", class: "primary", disabled, onclick: () => pushOn(info.public_key) }, "通知をオンにする")),
+        !token ? el("p", { class: "set-hint" }, "先に下の「GitHub との接続」を設定してください。") : null,
+        devices.length ? el("p", { class: "set-hint" },
+          `登録中の端末: ${devices.map((d) => `${d.label}${d.id === state.push.id ? "(この端末)" : ""}`).join("、")}`) : null);
+    }
+    return el("details", { class: "set-conn", open: !mine },
+      el("summary", {}, "通知", badge), body);
+  }
+
   function renderConnection() {
     const token = getToken();
     const input = el("input", {
@@ -554,7 +695,7 @@
     put(root, head,
       !token && s ? el("div", { class: "set-status info" }, el("p", {}, "表示のみのモードです。編集するには下の「GitHub との接続」を設定してください。")) : null,
       el("div", { class: "set-status set-live", hidden: true, role: "status", "aria-live": "polite" }),
-      summary, body, tools, renderConnection(), bar);
+      summary, body, tools, s ? renderPush() : null, renderConnection(), bar);
     renderStatus();
     renderBar();
   }

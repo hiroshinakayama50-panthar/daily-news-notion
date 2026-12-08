@@ -20,6 +20,11 @@ DAYBREAK P5: アプリの設定画面 ⇄ Notion のカテゴリ設定DB
     ]
   }
   fields に使える項目: label, enabled, order, emoji, query, feeds, language, color, key(create のみ)
+
+P7 の通知用の op(Notion には触らず data/push_subscriptions.json を更新する):
+      {"op": "push_subscribe",   "subscription": {PushSubscription の JSON}, "label": "iPhone"}
+      {"op": "push_unsubscribe", "id": "<端末ID>"}
+      {"op": "push_test",        "id": "<端末ID>"}     # その端末にテスト通知を送る
 """
 
 import argparse
@@ -32,6 +37,7 @@ from pathlib import Path
 import requests
 
 import news_fetcher as nf
+import push_notify as pn
 
 SETTINGS_JSON_PATH = nf.BASE_DIR / "docs" / "settings.json"
 MAX_OPS = 40
@@ -252,6 +258,58 @@ def apply_changes(ops: list, pages: list[dict]) -> tuple[int, list[str]]:
     return applied, errors
 
 
+# ── 通知(P7) ───────────────────────────────────────────
+PUSH_OPS = {"push_subscribe", "push_unsubscribe", "push_test"}
+
+
+def is_push_op(raw) -> bool:
+    return isinstance(raw, dict) and raw.get("op") in PUSH_OPS
+
+
+def apply_push_ops(ops: list, today) -> tuple[int, list[str]]:
+    """通知の登録・解除・テスト送信。変更があれば data/push_subscriptions.json を書き直す。"""
+    subs = pn.load_subscriptions()
+    before = json.dumps(subs, sort_keys=True)
+    applied, errors = 0, []
+    for raw in ops:
+        kind = raw.get("op")
+        try:
+            if kind == "push_subscribe":
+                subs = pn.add_subscription(subs, raw.get("subscription"), raw.get("label"), today)
+                print(f"  ✓ 通知の登録「{subs[0]['label']}」({subs[0]['id']})")
+            elif kind == "push_unsubscribe":
+                n = len(subs)
+                subs = pn.remove_subscription(subs, raw.get("id"))
+                print(f"  ✓ 通知の解除({raw.get('id')}){'' if len(subs) < n else ' ※登録なし'}")
+            else:  # push_test
+                target = [s for s in subs if s.get("id") == str(raw.get("id") or "")]
+                if not target:
+                    raise pn.PushError("この端末は通知に登録されていません")
+                result = pn.send_one(target[0], pn.test_message())
+                if result == "gone":
+                    subs = pn.remove_subscription(subs, target[0]["id"])
+                    raise pn.PushError("購読が切れていました。通知をオンにし直してください")
+                if result != "ok":
+                    raise pn.PushError(f"テスト通知を送れませんでした({result})")
+                print(f"  ✓ テスト通知を送信({target[0]['label']})")
+            applied += 1
+        except pn.PushError as e:
+            errors.append(f"通知: {e}")
+    if json.dumps(subs, sort_keys=True) != before:
+        pn.save_subscriptions(subs)
+    return applied, errors
+
+
+def push_info() -> dict:
+    """アプリが通知の設定に使う情報(公開鍵と登録端末。endpoint や鍵は載せない)。"""
+    try:
+        key = pn.public_key()
+        problem = None if key else "VAPID_PRIVATE_KEY が未設定です"
+    except pn.PushError as e:
+        key, problem = None, str(e)
+    return {"public_key": key, "problem": problem, "devices": pn.devices_summary(pn.load_subscriptions())}
+
+
 # ── settings.json ─────────────────────────────────────
 def row_from_page(page: dict) -> dict:
     props = page.get("properties") or {}
@@ -287,6 +345,7 @@ def build_settings_json(pages: list[dict], request: dict | None, now) -> dict:
         "categories": rows,
         "warnings": warnings,
         "last_request": request,
+        "push": push_info(),
     }
 
 
@@ -318,6 +377,13 @@ def main(argv: list[str] | None = None) -> int:
     pages = nf.fetch_category_pages()
 
     applied, errors = 0, ([bad_request] if bad_request else [])
+    push_ops = [op for op in ops if is_push_op(op)]
+    ops = [op for op in ops if not is_push_op(op)]
+    if push_ops:
+        print(f"🔔 通知の変更 {len(push_ops)}件...")
+        p_applied, p_errors = apply_push_ops(push_ops, nf.now_jst().date())
+        applied += p_applied
+        errors += p_errors
     if ops:
         print(f"✏️ {len(ops)}件の変更を反映中...")
         applied, op_errors = apply_changes(ops, pages)

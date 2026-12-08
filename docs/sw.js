@@ -1,8 +1,8 @@
-// DAYBREAK Service Worker(P4、P5 で settings を追加)
+// DAYBREAK Service Worker(P4、P5 で settings、P7 で通知を追加)
 // - news.json と画面(HTML)はネット優先。つながらないときだけ前回の内容を返す
 // - CSS・JS・アイコンはキャッシュを先に返し、裏で更新する
 // 画面のファイルを変えたら VERSION を上げる(古いキャッシュが消える)
-const VERSION = "daybreak-v2";
+const VERSION = "daybreak-v3";
 const SHELL = [
   "./",
   "index.html",
@@ -73,4 +73,37 @@ self.addEventListener("fetch", (event) => {
   } else {
     event.respondWith(staleWhileRevalidate(req));
   }
+});
+
+// ── P7: 配信完了の通知 ─────────────────────────
+// Actions(push_notify.py)が {title, body, url, tag} の JSON を送る
+self.addEventListener("push", (event) => {
+  let msg = {};
+  try { msg = event.data ? event.data.json() : {}; } catch { msg = { body: event.data ? event.data.text() : "" }; }
+  const title = msg.title || "☀️ DAYBREAK";
+  event.waitUntil(self.registration.showNotification(title, {
+    body: msg.body || "今日のニュースが届きました",
+    tag: msg.tag || "daybreak",
+    icon: "icons/icon-192.png",
+    badge: "icons/icon-192.png",
+    data: { url: msg.url || self.registration.scope },
+  }));
+});
+
+// 通知をタップしたら、開いているアプリを前に出して最新を読み直す(なければ開く)
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const url = new URL((event.notification.data && event.notification.data.url) || "./", self.registration.scope);
+  url.hash = "";
+  event.waitUntil((async () => {
+    const wins = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
+    for (const w of wins) {
+      if (w.url.startsWith(self.registration.scope)) {
+        await w.focus();
+        w.postMessage({ type: "daybreak-refresh" });
+        return;
+      }
+    }
+    await self.clients.openWindow(url.href);
+  })());
 });

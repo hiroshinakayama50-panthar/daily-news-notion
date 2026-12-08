@@ -103,3 +103,18 @@ jobs:
           git commit -m "chore: daily news $(TZ=Asia/Tokyo date +%F)"
           git pull --rebase
           git push
+
+      # P7: 配信が終わったら登録端末へ通知する(失敗しても配信は成功のまま)
+      - name: Send push notification
+        if: steps.guard.outputs.skip != 'true' && inputs.probe_feeds == ''
+        continue-on-error: true
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+        run: |
+          python push_notify.py send --wait-pages 240
+          # 購読が切れた端末を外したときだけコミットする
+          if ! git diff --quiet -- data/push_subscriptions.json 2>/dev/null; then
+            git add data/push_subscriptions.json
+            git commit -m "chore: remove expired push subscriptions"
+            for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          fi
