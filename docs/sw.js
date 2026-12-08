@@ -1,14 +1,15 @@
-// DAYBREAK Service Worker(P4、P5 で settings、P7 で通知を追加)
+// DAYBREAK Service Worker(P4、P5 で settings、P7 で通知、P8 で読み上げを追加)
 // - news.json と画面(HTML)はネット優先。つながらないときだけ前回の内容を返す
 // - CSS・JS・アイコンはキャッシュを先に返し、裏で更新する
 // 画面のファイルを変えたら VERSION を上げる(古いキャッシュが消える)
-const VERSION = "daybreak-v3";
+const VERSION = "daybreak-v4";
 const SHELL = [
   "./",
   "index.html",
   "style.css",
   "app.js",
   "settings.js",
+  "radio.js",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/favicon-32.png",

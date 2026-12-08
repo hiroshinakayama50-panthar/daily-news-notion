@@ -107,7 +107,8 @@
     $("chips").replaceChildren(inner);
   }
 
-  function renderItem(it) {
+  // say: 読み上げ(P8 radio.js)で今読んでいる記事を光らせるための目印
+  function renderItem(it, say) {
     const href = safeUrl(it.url);
     const meta = el("div", { class: "item-meta" },
       el("span", {}, shortSource(it.source)),
@@ -118,7 +119,7 @@
       it.summary ? el("p", { class: "item-summary" }, it.summary) : null,
       meta,
     ];
-    return el("li", {},
+    return el("li", { "data-say": say },
       href ? el("a", { class: "item", href, target: "_blank", rel: "noopener" }, body)
            : el("div", { class: "item" }, body));
   }
@@ -132,7 +133,9 @@
     const color = pickColor(c, index);
     const topUrl = safeUrl(c.top && c.top.url);
     // トップに使った記事は一覧から外す(同じ記事が2回出ないように)
-    const rest = c.items.filter((it) => !topUrl || safeUrl(it.url) !== topUrl);
+    const rest = c.items
+      .map((it, i) => ({ it, say: `${c.id}:${i}` }))
+      .filter(({ it }) => !topUrl || safeUrl(it.url) !== topUrl);
 
     const topBody = [
       el("span", { class: "top-label" }, "TOP"),
@@ -140,8 +143,8 @@
       c.top.body ? el("p", {}, c.top.body) : null,
     ];
     const top = topUrl
-      ? el("a", { class: "top", href: topUrl, target: "_blank", rel: "noopener" }, topBody)
-      : el("div", { class: "top" }, topBody);
+      ? el("a", { class: "top", href: topUrl, target: "_blank", rel: "noopener", "data-say": `${c.id}:top` }, topBody)
+      : el("div", { class: "top", "data-say": `${c.id}:top` }, topBody);
 
     return el("section", {
         class: "category", id: `cat-${c.id}`,
@@ -153,7 +156,7 @@
         el("span", { class: "count" }, `${c.items.length}件`)),
       el("div", { class: "card" },
         top,
-        rest.length ? el("ul", { class: "items" }, rest.map(renderItem)) : null,
+        rest.length ? el("ul", { class: "items" }, rest.map(({ it, say }) => renderItem(it, say))) : null,
         c.trend ? el("p", { class: "trend" }, el("strong", {}, "💡 "), c.trend) : null));
   }
 
@@ -179,6 +182,8 @@
     }
     renderChips(data.categories);
     $("main").replaceChildren(...data.categories.map((c, i) => renderCategory(c, i)));
+    // P8: 読み上げ(radio.js)に今日のデータを渡す
+    window.dispatchEvent(new CustomEvent("daybreak:news", { detail: data }));
   }
 
   // ── 読み込み ──────────────────────────────
