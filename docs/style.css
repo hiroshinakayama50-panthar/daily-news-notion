@@ -296,7 +296,7 @@ main { padding: 4px 16px 24px; }
 .set-conn ol { margin: 10px 0 6px; padding-left: 20px; line-height: 1.7; }
 .set-token { display: flex; gap: 8px; margin-top: 10px; }
 .set-token button {
-  flex: none; border: 0; border-radius: 10px; padding: 0 14px; font-weight: 800;
+  flex: none; border: 0; border-radius: 10px; padding: 0 14px; min-height: 40px; font-weight: 800;
   background: var(--navy); color: #fff !important;
 }
 .set-token .danger { background: none; color: var(--sun) !important; border-radius: 10px; }

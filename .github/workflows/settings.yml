@@ -32,12 +32,14 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install requests
+        run: pip install requests pywebpush
 
       - name: Apply changes to Notion
         id: sync
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          # P7: 通知の公開鍵の計算とテスト送信に使う
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           DAYBREAK_CATEGORIES_DB_ID: ${{ vars.DAYBREAK_CATEGORIES_DB_ID }}
           # 入力はシェルに埋め込まず環境変数で渡す(中身の検証は settings_sync.py が行う)
           DAYBREAK_CHANGES: ${{ inputs.changes }}
@@ -50,11 +52,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add docs/settings.json
+          if [ -f data/push_subscriptions.json ]; then git add data/push_subscriptions.json; fi
           if git diff --cached --quiet; then
             echo "変更なし"
             exit 0
           fi
-          git commit -m "chore: update settings.json"
+          git commit -m "chore: update settings"
           # 毎朝の配信と同時に push した場合に備えて数回やり直す
           for i in 1 2 3; do
             git pull --rebase && git push && exit 0

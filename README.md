@@ -117,6 +117,25 @@ Actions が `settings_sync.py` で設定DBを更新し、全行(オフの行も�
 cd docs && python3 -m http.server 8000   # http://localhost:8000 を開く
 ```
 
+### 配信完了の通知(DAYBREAK P7: Web Push)
+
+毎朝の配信が終わると、登録した端末へ各カテゴリのトップ見出しを通知します。タップするとアプリが開き、最新を読み直します。
+
+**最初に一度だけ(Mac で)**: 通知用の鍵(VAPID)を作って GitHub Secret に入れ、設定を書き出し直します。鍵はファイルに残りません。
+
+```bash
+cd ~/daily-news-notion
+openssl ecparam -name prime256v1 -genkey -noout | openssl pkcs8 -topk8 -nocrypt | gh secret set VAPID_PRIVATE_KEY
+gh workflow run settings.yml
+```
+
+**端末ごと**: ホーム画面の DAYBREAK → 設定(右上)→「通知」→「通知をオンにする」→ 許可。「テスト通知を送る」で届くか確認できます。
+
+- iPhone は iOS 16.4 以降、ホーム画面に追加したアプリから開いたときだけ設定できます(Safari のタブからは不可)
+- 購読情報は `data/push_subscriptions.json` に保存されます。送信には Secret の秘密鍵が必要なため、この情報だけでは通知は送れません
+- 購読が切れた端末(アプリ削除など)は、次の配信時に自動で外れます
+- 鍵を作り直すと全端末の購読が無効になります。その場合は各端末で「通知をオンにする」を押し直してください
+
 ## 手元での確認
 
 ```bash

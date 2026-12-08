@@ -218,5 +218,9 @@
     window.addEventListener("load", () => {
       navigator.serviceWorker.register("sw.js").catch((err) => console.warn("SW 登録失敗", err));
     });
+    // P7: 通知をタップしてアプリが前に出たら最新を読み直す
+    navigator.serviceWorker.addEventListener("message", (e) => {
+      if (e.data && e.data.type === "daybreak-refresh") load();
+    });
   }
 })();
