@@ -1,7 +1,7 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "updated_at": "2026-12-07T18:28:48+09:00",
+  "updated_at": "2026-12-09T08:59:58+09:00",
   "max_enabled": 8,
   "notion_db_url": "https://www.notion.so/425ac7c3d2da8170a12bef4446e8deb5",
   "categories": [
@@ -74,9 +74,10 @@
     }
   ],
   "warnings": [],
-  "last_request": {
-    "id": "p6-outdoor-feeds",
-    "applied": 1,
-    "errors": []
+  "last_request": null,
+  "push": {
+    "public_key": "BJGacGDGGW4aybyWnMYUwkpwTQk7S0wQDI2Fl-ILFoh-kK7CFSZd0fsAbeMivJw10Cyl2xyu5zZqdwwyV-W7EPI",
+    "problem": null,
+    "devices": []
   }
 }
