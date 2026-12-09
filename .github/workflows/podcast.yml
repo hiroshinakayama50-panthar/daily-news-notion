@@ -40,3 +40,13 @@ jobs:
             script) python podcast.py --script-only ;;
             *)      bash scripts/podcast_publish.sh ;;
           esac
+
+  # 音声とフィードを公開する(台本だけのときは不要)
+  pages:
+    needs: podcast
+    if: inputs.mode != 'script'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

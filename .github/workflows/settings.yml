@@ -64,3 +64,13 @@ jobs:
             sleep 5
           done
           exit 1
+
+  # P8-B: settings.json を公開する(Actions 自身の push では pages.yml が起動しないため)
+  pages:
+    needs: settings
+    if: always() && needs.settings.result != 'cancelled'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

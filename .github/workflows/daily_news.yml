@@ -34,6 +34,8 @@ concurrency:
 jobs:
   daily-news:
     runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
 
     steps:
       - name: Checkout
@@ -104,13 +106,42 @@ jobs:
           git pull --rebase
           git push
 
-      # P7: 配信が終わったら登録端末へ通知する(失敗しても配信は成功のまま)
+  # P8-B: Pages を Actions で公開する(Actions 自身の push では pages.yml が起動しないため、ここから呼ぶ)
+  pages:
+    needs: daily-news
+    if: needs.daily-news.outputs.skip != 'true' && inputs.probe_feeds == ''
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+
+  # 公開が終わってから通知と Podcast(公開に失敗しても続ける)
+  after:
+    needs: [daily-news, pages]
+    if: always() && needs.daily-news.result == 'success' && needs.daily-news.outputs.skip != 'true' && inputs.probe_feeds == ''
+    runs-on: ubuntu-latest
+    outputs:
+      podcast: ${{ steps.podcast.outcome }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      # P7: 登録端末へ通知する(失敗しても配信は成功のまま)
       - name: Send push notification
-        if: steps.guard.outputs.skip != 'true' && inputs.probe_feeds == ''
         continue-on-error: true
         env:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           python push_notify.py send --wait-pages 240
           # 購読が切れた端末を外したときだけコミットする
           if ! git diff --quiet -- data/push_subscriptions.json 2>/dev/null; then
@@ -119,9 +150,9 @@ jobs:
             for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
           fi
 
-      # P8-B: 毎朝の Podcast(約4分)。OPENAI_API_KEY が未設定なら何もしない。失敗しても配信は成功のまま
+      # P8-B: 毎朝の Podcast(約4分)。OPENAI_API_KEY が未設定なら何もしない
       - name: Podcast
-        if: steps.guard.outputs.skip != 'true' && inputs.probe_feeds == ''
+        id: podcast
         continue-on-error: true
         env:
           OPENAI_API_KEY:    ${{ secrets.OPENAI_API_KEY }}
@@ -129,3 +160,13 @@ jobs:
           PODCAST_VOICE:     ${{ vars.PODCAST_VOICE }}
           GH_TOKEN:          ${{ github.token }}
         run: bash scripts/podcast_publish.sh
+
+  # Podcast の音声とフィードを公開する
+  pages-podcast:
+    needs: after
+    if: always() && needs.after.result == 'success'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

@@ -32,8 +32,11 @@ NEWS = {
 }
 
 
-def fake_client(text, input_tokens=900, output_tokens=1400):
-    msg = SimpleNamespace(content=[SimpleNamespace(text=text)],
+def fake_client(text, input_tokens=900, output_tokens=1400, stop="end_turn", thinking=False):
+    blocks = [SimpleNamespace(type="text", text=text)]
+    if thinking:
+        blocks.insert(0, SimpleNamespace(type="thinking", thinking="考え中", text=None))
+    msg = SimpleNamespace(content=blocks, stop_reason=stop,
                           usage=SimpleNamespace(input_tokens=input_tokens, output_tokens=output_tokens))
     client = mock.Mock()
     client.messages.create.return_value = msg
@@ -72,6 +75,13 @@ class ScriptTest(unittest.TestCase):
         self.assertEqual(source, "claude")
         self.assertLessEqual(len(text), pc.MAX_CHARS)
         self.assertEqual(client.messages.create.call_args.kwargs["model"], "claude-haiku-5-5")
+
+    def test_truncated_script_is_rejected_and_thinking_ignored(self):
+        body = "おはようございます。" + "ニュースです。" * 150
+        self.assertEqual(pc.write_script(NEWS, fake_client(body, stop="max_tokens"))[1], "template")
+        text, source = pc.write_script(NEWS, fake_client(body, thinking=True))
+        self.assertEqual(source, "claude")
+        self.assertNotIn("考え中", text)
 
     def test_short_or_failed_script_falls_back(self):
         text, source = pc.write_script(NEWS, fake_client("短すぎ。"))
@@ -122,7 +132,7 @@ class EpisodesAndFeedTest(unittest.TestCase):
     def test_make_episode(self):
         e = self.ep("2026-12-10")
         self.assertEqual(e["title"], "12月10日(木)のデイブレイク")
-        self.assertEqual(e["url"], f"https://github.com/{pc.REPO}/releases/download/podcast/daybreak-2026-12-10.mp3")
+        self.assertEqual(e["url"], f"{pc.APP_URL}podcast/audio/daybreak-2026-12-10.mp3")
         self.assertEqual(e["description"], "AIがABC予想を証明か / 岩佐が4番手")
 
     def test_merge_keeps_newest_and_replaces_same_day(self):
@@ -134,6 +144,11 @@ class EpisodesAndFeedTest(unittest.TestCase):
         eps = pc.merge_episodes(eps, {**self.ep("2026-12-19"), "bytes": 1})
         self.assertEqual(len(eps), pc.KEEP_EPISODES)
         self.assertEqual(eps[0]["bytes"], 1)
+
+    def test_old_release_urls_are_rewritten(self):
+        old = {**self.ep("2026-12-09"), "url": "https://github.com/x/y/releases/download/podcast/daybreak-2026-12-09.mp3"}
+        eps = pc.merge_episodes([old], self.ep("2026-12-10"))
+        self.assertTrue(all(e["url"].startswith(pc.APP_URL + "podcast/audio/") for e in eps))
 
     def test_feed_is_valid_rss(self):
         eps = [self.ep("2026-12-10"), {**self.ep("2026-12-09"), "title": "A & B <テスト>"}]
