@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DAYBREAK</title>
+    <link>https://hiroshinakayama50-panthar.github.io/daily-news-notion/</link>
+    <atom:link href="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>ja</language>
+    <description>毎朝のニュースを約4分でお届けする個人用のPodcast。台本: Claude / 音声: AI合成</description>
+    <itunes:author>DAYBREAK</itunes:author>
+    <itunes:image href="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/artwork.png"/>
+    <image><url>https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/artwork.png</url><title>DAYBREAK</title><link>https://hiroshinakayama50-panthar.github.io/daily-news-notion/</link></image>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <lastBuildDate>Wed, 09 Dec 2026 09:37:49 +0900</lastBuildDate>
+    <item>
+      <title>12月9日(水)のデイブレイク</title>
+      <description>AIがABC予想を証明か / オルツ事件にADKが関与か / 富士山遭難ヘリ救助に費用徴収 / アントネッリF1年間10勝の快挙</description>
+      <guid isPermaLink="false">daybreak-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 09:37:49 +0900</pubDate>
+      <enclosure url="https://github.com/hiroshinakayama50-panthar/daily-news-notion/releases/download/podcast/daybreak-2026-12-09.mp3" length="1136704" type="audio/mpeg"/>
+      <itunes:duration>00:02:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
