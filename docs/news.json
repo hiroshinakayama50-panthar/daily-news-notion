@@ -1,8 +1,8 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T06:58:07+09:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T06:58:12+09:00",
   "categories": [
     {
       "id": "tech",
@@ -10,83 +10,83 @@
       "emoji": "🤖",
       "color": "blue",
       "top": {
-        "title": "AIがABC予想を証明か",
-        "body": "AnthropicのAIツール「Claude」を活用し、数学者のアルポーゲ氏らが未解決問題「ABC予想」を証明したとXに投稿した。リーマン予想に続く数学的快挙として注目を集めており、AIが純粋数学の難問を解く時代の到来を示す可能性がある。",
-        "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/"
+        "title": "ITエンジニア雇用2031年に最大76%減",
+        "body": "米ハーバード大学の研究が655社を分析した結果、生成AIの普及によりITエンジニアの雇用が2031年までに最大76%減少する可能性があるという試算が示された。鍵となるのはAIのコードレビュー能力の向上であり、ソフトウェア開発の現場に根本的な変革をもたらすと警告している。",
+        "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/"
       },
-      "trend": "AIが数学の未解決問題に挑戦・著作権問題・国際規制議論など、AI技術の急速な進化とそれに伴う社会的・法的課題が同時進行で加速している。",
+      "trend": "生成AIがソフトウェア開発の生産性を飛躍的に向上させる一方、エンジニア雇用の大幅減少やUI・ツールのAI化が加速し、技術者の役割そのものが問われる転換点を迎えている。",
       "items": [
         {
-          "title": "高市政権、半導体・AI拠点に巨額投資計画",
-          "original_title": "半導体は15兆円、AI拠点も1000万キロワット追加へ 高市政権が示す「成長戦略」の勝ち筋",
-          "summary": "日本成長戦略実行計画の原案で半導体15兆円・AI拠点1000万キロワット追加を示した。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
+          "title": "AI生成UIの「臭い」8パターンと消し方",
+          "original_title": "AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方",
+          "summary": "AIが作ったUIに共通する見た目の特徴と、AIっぽさを消すための原因と対策を解説。",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news016.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-09T06:00+09:00"
+          "published_at": "2026-12-10T05:00+09:00"
         },
         {
-          "title": "DatadogがPostgreSQL向けプロキシをOSS公開",
-          "original_title": "PostgreSQLの大規模処理を支えるコネクションプーリング、ロードバランシング、ヘルスチェックなどを統合した「PG Proxy」、Datadogがオープンソースで公開",
-          "summary": "コネクションプーリングやロードバランシングなどを統合した「PG Proxy」をオープンソースで公開した。",
-          "url": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
+          "title": "ガートナーが予測するSDLCの再構築トレンド",
+          "original_title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+          "summary": "ガートナーがAI進展により2026年以降のソフトウェア開発ライフサイクルが再構築されると予想した。",
+          "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
           "source": "Publickey",
           "lang": "ja",
-          "published_at": "2026-12-09T00:04+09:00"
+          "published_at": "2026-12-10T00:50+09:00"
         },
         {
-          "title": "NYタイムズ、SpaceXのGrokを著作権侵害で提訴",
-          "original_title": "The New York Times、SpaceXのAI部門を著作権侵害で提訴 「Grokがペイウォールを回避して記事を出力」",
-          "summary": "GrokがペイウォールをAIで回避して記事全文を出力したとして、損害賠償とモデル破棄を求め提訴した。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+          "title": "富士通CTOが国産CPU「モナカ」に強い自信",
+          "original_title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
+          "summary": "富士通CTOが国産CPU「モナカ」は性能で断トツNo.1と豪語し、NVIDIAにも強気な姿勢を示した。",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-08T22:34+09:00"
+          "published_at": "2026-12-09T17:10+09:00"
         },
         {
-          "title": "Suno、AI楽曲の人間関与度示す機能を導入へ",
-          "original_title": "Suno、YouTubeのAI楽曲収益化除外に「趣旨に同意」 人間の関与度を示す「Liner Notes」導入へ",
-          "summary": "YouTubeの完全AI生成楽曲収益化除外方針に賛同し、人間の関与度を示す「Liner Notes」機能を近日導入する。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003843/",
+          "title": ".NET Frameworkに緊急脆弱性、AI活用で対応",
+          "original_title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+          "summary": "OpenAIのAIが発見した.NET Frameworkの緊急脆弱性に対し、Windowsの更新とAI活用による対策が呼びかけられている。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-08T21:30+09:00"
+          "published_at": "2026-12-09T15:27+09:00"
         },
         {
-          "title": "OpenAIら、AIツール間コンテキスト共有グループ発足",
-          "original_title": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論",
-          "summary": "OpenAIらがAIツール間のコンテキスト共有WGを設立したが、ObsidianのCEOが必要性に反論した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003835/",
+          "title": "Google、画像生成AI「Nano Banana 3」発表",
+          "original_title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+          "summary": "Googleが最新画像生成AIを発表し、無料ユーザーを含む18歳以上の全ユーザーが利用可能になった。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-08T17:39+09:00"
+          "published_at": "2026-12-09T14:33+09:00"
         },
         {
-          "title": "AnthropicCEO、AI開発の世界停止に条件付き賛成",
-          "original_title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-          "summary": "アモデイCEOが中国を含む世界的AI開発一時停止に条件付きで賛成しつつ、現実的な減速策を提案した。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+          "title": "生成AI社内規定ひな型を無料公開",
+          "original_title": "すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も",
+          "summary": "Uravationが生成AIの社内利用ルール整備のためのテンプレートやAIエージェント管理台帳を無料公開した。",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-08T12:19+09:00"
+          "published_at": "2026-12-09T13:00+09:00"
         },
         {
-          "title": "AnthropicのAI、難問「ABC予想」の証明に成功か",
-          "original_title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
-          "summary": "AnthropicのAI「Claude」を活用した数学者がABC予想を証明したとXに投稿し大きな注目を集めた。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
+          "title": "Google「Nano Banana 3」でプロ向け機能追加",
+          "original_title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に プロのニーズに対応",
+          "summary": "レイヤー分解や透過背景生成・SVG出力に対応し、プロクリエイター向けツールとしての機能を強化した。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-08T11:47+09:00"
+          "published_at": "2026-12-09T12:54+09:00"
         },
         {
-          "title": "SalesforceとOpenAIが「ChatGPTforce」を発表",
-          "original_title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現 「ChatGPTforce」発表",
-          "summary": "両社が提携を強化し、AIエージェント「dots」でSalesforce上の営業業務を自動化する統合製品を発表した。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+          "title": "ITエンジニア雇用、2031年に最大76%減の試算",
+          "original_title": "ITエンジニア雇用、2031年に最大76%減の試算 鍵は「AIのコードレビュー能力」 655社を米ハーバード大が分析",
+          "summary": "ハーバード大研究がAI導入により2031年までにITエンジニア雇用が最大76%減少する可能性を示した。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-08T10:42+09:00"
+          "published_at": "2026-12-09T12:00+09:00"
         }
       ]
     },
@@ -96,83 +96,83 @@
       "emoji": "💹",
       "color": "green",
       "top": {
-        "title": "オルツ事件にADKが関与か",
-        "body": "AIスタートアップ・オルツによる循環取引を利用した不正会計事件で、大手広告代理店ADKの関与が関係者の証言により明らかになってきた。元社長ら4人が金融商品取引法違反で問われる中、見過ごされてきた大手企業の役割に注目が集まっている。",
-        "url": "https://toyokeizai.net/articles/-/966992?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        "title": "ソニー生命の異常事態",
+        "body": "数十億円規模の金銭不祥事が相次ぐソニー生命保険が、一向に営業自粛に踏み切らない異常事態が続いている。金融庁元長官を親会社トップに据えながらも、監督当局は有効な対応を取れていないとして批判が高まっている。",
+        "url": "https://toyokeizai.net/articles/-/967113?utm_source=rss&utm_medium=http&utm_campaign=link_back"
       },
-      "trend": "企業不正・印鑑文化の再評価・物価高対応など、経済の光と影が交錯する話題が今日のビジネスシーンを賑わせている。",
+      "trend": "企業不祥事・防衛産業の再編・AI技術の社会浸透など、日本経済の構造的課題と変革の波が同時に押し寄せている。",
       "items": [
         {
-          "title": "辻希美の娘への過剰バッシング問題",
-          "original_title": "「親の七光り」「コネにも限度がある」との声まで⋯辻希美の娘・希空への過剰バッシングに見る「2世代でたたかれる」残酷さ",
-          "summary": "映画初主演の希空さんへの批判が加熱し、母・辻希美さんへの過去の中傷まで蒸し返される2世代たたきの実態。",
-          "url": "https://toyokeizai.net/articles/-/966999?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "AIがゲーム対戦を席巻、人間の価値に疑問符",
+          "original_title": "「もう人間が対戦ゲームやる意味ないわ」という声も…ポケモンやシャドバにAI利用で起こった\"異変\"",
+          "summary": "AIが対戦ゲームで人間を凌駕し、ゲームの楽しみ方や意義そのものが問われ始めている。",
+          "url": "https://toyokeizai.net/articles/-/967114?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-09T06:50+09:00"
+          "published_at": "2026-12-10T06:45+09:00"
         },
         {
-          "title": "印鑑職人が気づいた「一生もの」の価値",
-          "original_title": "プロゴルファー諦め「印鑑」の家業を継いだ青年、遠回りの末に気づいた\"一生もの\"の価値―\"完全手彫り\"に高まるニーズ",
-          "summary": "プロゴルファーを諦め家業の印鑑店を継いだ青年が、脱ハンコ時代に完全手彫り印鑑の新たな価値を見出した。",
-          "url": "https://toyokeizai.net/articles/-/966639?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "入浴中の忘れ物を防ぐ力技の物理アプローチ",
+          "original_title": "「ボディソープない」→数分後にはもう忘却、入浴中の記憶を店まで運ぶ\"物理的アプローチ\"が力技すぎた",
+          "summary": "忙しい日常で生じる「買い忘れ」問題を、アナログな工夫で解決する実践的アイデアが話題。",
+          "url": "https://toyokeizai.net/articles/-/967094?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-09T06:45+09:00"
+          "published_at": "2026-12-10T06:30+09:00"
         },
         {
-          "title": "数十万円の法人印が選ばれる理由",
-          "original_title": "脱ハンコの時代に《1本数十万円》の法人印が選ばれるのはなぜ？ 希少素材や新技法に挑む職人が見つめる「印鑑の未来」",
-          "summary": "脱ハンコの時代にあえて高額な完全手彫り印鑑を選ぶ経営者が増え、職人技と希少素材への需要が高まっている。",
-          "url": "https://toyokeizai.net/articles/-/966623?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "介護現場のカスハラ、ケアマネの3人に1人が被害",
+          "original_title": "介護現場で相次ぐ痛ましい事件…ケアマネの3人に1人がカスハラ被害、自分や親が加害者にならないための3つの心得",
+          "summary": "介護現場での深刻な事件が相次ぐ中、カスハラ被害の実態と加害者にならないための心得が注目される。",
+          "url": "https://toyokeizai.net/articles/-/967024?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-09T06:45+09:00"
+          "published_at": "2026-12-10T06:15+09:00"
         },
         {
-          "title": "ファミマのワンコイン海苔弁当が爆売れ",
-          "original_title": "0.78秒に1個売れているファミマの「ワンコイン海苔弁当」…セブンとローソン「のり弁」食べ比べした35歳独身の\"正直な感想\"",
-          "summary": "物価高騰の中、ファミリーマートの500円海苔弁当が9日で100万食を突破し注目を集めている。",
-          "url": "https://toyokeizai.net/articles/-/966572?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "100種無料お土産で年商3億の岐阜モーニング",
+          "original_title": "「100種類のお土産無料」で年商3億を稼ぐ《岐阜の名物モーニング》その本業は\"意外すぎる業種\"だった",
+          "summary": "100種類の無料お土産が話題の岐阜の喫茶店、その運営元の本業が飲食業以外の意外な業種だった。",
+          "url": "https://toyokeizai.net/articles/-/966539?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-09T06:30+09:00"
+          "published_at": "2026-12-10T06:01+09:00"
         },
         {
-          "title": "2026年映画興収ランキング発表",
-          "original_title": "2026年「映画興収ランキングTOP10」ちいかわは何位？\"国宝\"級の特大ヒットが不在、苦戦の「邦画実写」で分かれた明暗",
-          "summary": "2026年の映画興収ランキングが出揃い、スーパーヒット不在の中でちいかわなどアニメ作品の動向が注目された。",
-          "url": "https://toyokeizai.net/articles/-/966988?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "ソニー生命の不祥事、金融庁は動けるか",
+          "original_title": "金融庁は遠藤元長官に引導を渡せるか、数十億円規模の金銭不祥事でも営業自粛しないソニー生命保険の「異常事態」",
+          "summary": "相次ぐ金銭詐取不祥事にもかかわらず営業自粛しないソニー生命に、金融庁の対応が問われている。",
+          "url": "https://toyokeizai.net/articles/-/967113?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-09T06:15+09:00"
+          "published_at": "2026-12-10T06:00+09:00"
         },
         {
-          "title": "AI時代にリーダーに必要なものとは",
-          "original_title": "「俺の成功体験をまずやってみろ」が通用しなくなる――AI時代に、リーダーに必要なものは",
-          "summary": "AIの普及でビジネスの速度が上がり、成功体験の押しつけが通用しなくなりリーダーの役割が変わりつつある。",
-          "url": "https://www.itmedia.co.jp/business/articles/2612/09/news009.html",
-          "source": "ITmedia ビジネスオンライン 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-09T06:00+09:00"
-        },
-        {
-          "title": "オルツ事件でADKの関与が浮上",
-          "original_title": "【証言】「ADKは全部知っている」関係者が語る循環取引の内幕、オルツ事件で見過ごされた大手広告代理店の関与",
-          "summary": "オルツの不正会計事件で循環取引に関わった関係者が、大手広告代理店ADKの関与を証言し波紋を広げている。",
-          "url": "https://toyokeizai.net/articles/-/966992?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "アステラスがトランプ薬価政策に合意した理由",
+          "original_title": "アステラス・岡村社長が明かす「MFN政策」合意の真意「患者アクセスの観点で協力を決断。日本市場の優先順位は落とさない」",
+          "summary": "米国のMFN薬価引き下げ政策にアステラス製薬が合意した真意と、今後の成長戦略を社長が語った。",
+          "url": "https://toyokeizai.net/articles/-/967009?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-09T06:00+09:00"
+          "published_at": "2026-12-10T06:00+09:00"
         },
         {
-          "title": "広瀬アリスが摂食障害の経験を告白",
-          "original_title": "広瀬アリスさんが明かした《過食・嘔吐》…摂食障害とは？ 気づきのサインと家族がやりがちなNG声掛け【医師解説】",
-          "summary": "俳優の広瀬アリスさんが過食・嘔吐の経験を公表し、摂食障害の早期発見サインと家族の対応法を医師が解説。",
-          "url": "https://toyokeizai.net/articles/-/966885?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "大手証券が過去最高益、次の一手は債券と銀行",
+          "original_title": "業績は過去最高水準、好決算の大手証券に問われる「次の一手」…金利上昇で「債券」と「銀行ビジネス」に妙味",
+          "summary": "5大証券の純利益が過去最高水準に達し、金利上昇を追い風に債券・銀行ビジネスへの注目が高まる。",
+          "url": "https://toyokeizai.net/articles/-/967000?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-09T06:00+09:00"
+          "published_at": "2026-12-10T06:00+09:00"
+        },
+        {
+          "title": "10式戦車事故でコマツ弾薬撤退危機浮上",
+          "original_title": "10式戦車の砲弾爆発事故で浮上する「コマツの弾薬事業撤退」の可能性、日本の防衛産業が抱える根深い構造問題",
+          "summary": "10式戦車の砲弾爆発事故を機に、コマツの防衛産業撤退の可能性と日本の防衛産業の構造問題が浮上した。",
+          "url": "https://toyokeizai.net/articles/-/966995?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "source": "東洋経済オンライン",
+          "lang": "ja",
+          "published_at": "2026-12-10T06:00+09:00"
         }
       ]
     },
@@ -182,83 +182,83 @@
       "emoji": "🏔️",
       "color": "brown",
       "top": {
-        "title": "富士山遭難ヘリ救助に費用徴収",
-        "body": "静岡県は閉山期の富士山で遭難した場合のヘリコプター救助費用として、5分あたり1万1800円を徴収する方針を決めた。2027年秋からの実施を予定しており、無謀な登山への抑止力として期待される。登山家の野口健氏は一定の評価をしつつも、外国人には1万ドル規模でないと抑止力にならないと指摘している。",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwN0QtZmZ2NGVRMV82QWpsQUVQMUpJQUlOa1FNalBBUGMwS2Q4WUl5aUlSV1plQ01OUVQwb0hvZk5LbkVnTTFSaW1uamh6RWlqazZQNzc2Vk5WdzlzUG5sbnVrOTRXcFl3VUlQWlM1MGQ0ZDdSaXR5SWF5TDJaLVU?oc=5"
+        "title": "無謀登山者のヘリ救助費用に議論",
+        "body": "タレントの小原ブラスが、無謀な登山者を救助するためのヘリコプター費用が1時間14万円であることに対し「むちゃくちゃ安い」と苦言を呈し話題となっている。無謀登山による救助費用の負担のあり方について、改めて社会的な議論を呼んでいる。",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1VjVjaFZobnlMajA3VG5EU0lab2d1WlJwblIzZ1YwYi04U2VvMm91cmdKTWFmNkJKRER5QThCLWctbnNxUU53am1XU05keFFFUjk2U1l2UGRzUXoyMlJaNXhQam5TRzg0c2lseXQ2NWotSERna0V3YVNGRURaYkE?oc=5"
       },
-      "trend": "富士山での無謀登山・遭難問題が相次ぎ、救助費用徴収や抑止策のあり方が大きく注目されている。",
+      "trend": "無謀登山者の救助費用負担問題やヤマレコへのサイバー攻撃など、登山の安全・セキュリティに関する話題が注目を集めている。",
       "items": [
         {
-          "title": "富士山遭難に懸賞金1200万円の是非",
-          "original_title": "富士山で中国人男性遭難、父親の“懸賞金1200万円”は「いけないですね」 野口健氏が鳴らしていた警鐘（デイリー新潮）",
-          "summary": "野口健氏が、富士山で遭難した中国人男性の父親が出した懸賞金1200万円の問題点を警告した。",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53UW9jOUFGWWh1VHdmU1NpT1N3aG9WRFZESmpRVzRYb1RPOUllVDRlQ0lMeXNkRjRIRm1IQWJKOGZod3BsUy1BQU1jRF90V0RJUXZJTXhRMTNMbWdlZHhSNGZHbXV4YURJcUduUlFBZnNYcmZaZjdwTzFCTWRGMUk?oc=5",
-          "source": "Yahoo!ニュース",
-          "lang": "ja",
-          "published_at": "2026-12-09T06:08+09:00"
-        },
-        {
-          "title": "野口健氏、富士山遭難懸賞金に警鐘",
-          "original_title": "富士山で中国人男性遭難、父親の“懸賞金1200万円”は「いけないですね」 野口健氏が鳴らしていた警鐘",
-          "summary": "富士山で遭難した中国人男性の父親による高額懸賞金について、野口健氏が問題提起した。",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fS0pYSWxSaDR1dDZQeFV5MVljT2M2SGdLSHdxSDdaN0V0b0VOTUY4djFVLUFkRXNnd3FkSkFBeDFIWlBobG1xMnBnSjBhdjlaa2pBUTRCRDJvbi0xUTFR?oc=5",
-          "source": "デイリー新潮",
-          "lang": "ja",
-          "published_at": "2026-12-09T04:58+09:00"
-        },
-        {
-          "title": "カットバ島沖の遭難貨物船を救助",
-          "original_title": "カットバ島沖で遭難した貨物船の救助に成功した。",
-          "summary": "ベトナムのカットバ島沖で遭難した貨物船の救助に成功した。",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdmFnc0hCckhjdURiTGxUekhiUWVyUERENi1DTkZGNXBreWpicWJSeU11UjVxMjdiLVlUbzdLVEU3ZWJ4OWJScW9SbzBNVFRQWkp6SFpPUWNQSXBvb2E0akNPci04RkdzN3poVVJQOFRiTWw1NVIwaWNTOHNhamVwRk1RaEZQUS1vMUhWd1h3?oc=5",
+          "title": "ベトナム山岳地帯で大衆動員推進",
+          "original_title": "トゥエン・クアン：山岳地帯における影響力のある個人の役割を促進し、大衆動員の力を広める。",
+          "summary": "トゥエン・クアン省が山岳地帯の有力者を活用し、大衆動員の影響力を拡大する取り組みを推進している。",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1MwUmd1U2VGRlRmQXFYYjdaQnZGUDFGV0VtOWtBd3NPOTgxeUwwUzgwT0NoSkVhMEJsblpsVldvSkw1OFRobmlOZ2xDTHhDZHhBa0Iwc1RDNUdZWGJOUGItMzJXaU4wTU9SRnJwLVhuR3lzRWczYXBoRDBjeEtXNTRqRXA4YjhrdVZSbGQyNk5oMmZQNUxCNVRGdkpXbXk0Q2MxenA1TU5tZw?oc=5",
           "source": "Vietnam.vn",
           "lang": "ja",
-          "published_at": "2026-12-08T21:52+09:00"
+          "published_at": "2026-12-10T01:39+09:00"
         },
         {
-          "title": "富士山遭難ヘリ救助費を徴収へ",
-          "original_title": "閉山中の富士山遭難 ヘリ救助、5分1万1800円 静岡県が徴収へ（朝日新聞）",
-          "summary": "静岡県が閉山期の富士山遭難者にヘリ救助費用として5分1万1800円を徴収する方針を発表した。",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwN0QtZmZ2NGVRMV82QWpsQUVQMUpJQUlOa1FNalBBUGMwS2Q4WUl5aUlSV1plQ01OUVQwb0hvZk5LbkVnTTFSaW1uamh6RWlqazZQNzc2Vk5WdzlzUG5sbnVrOTRXcFl3VUlQWlM1MGQ0ZDdSaXR5SWF5TDJaLVU?oc=5",
+          "title": "ヤマレコと協定で山岳救助を迅速化",
+          "original_title": "捜索システム活用、山岳救助迅速に 県警、ヤマレコ（長野）と協定",
+          "summary": "富山県警が登山アプリ「ヤマレコ」と協定を結び、捜索システムを活用して山岳救助の迅速化を図る。",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hektCNW1jTFZVLWdoZUFwbFVnZEwxYlBDcmVzUEozanItRVY0d3NGS05kcGZpU2VZbXJQeFN4TEd2SDVZbjU2WUowWQ?oc=5",
+          "source": "北日本新聞webunプラス",
+          "lang": "ja",
+          "published_at": "2026-12-10T01:01+09:00"
+        },
+        {
+          "title": "小鹿野町がクライミングまちづくりで表彰",
+          "original_title": "小鹿野町「クライミングのまちづくり」 スポーツ庁の優良自治体表彰に",
+          "summary": "埼玉県小鹿野町の「クライミングのまちづくり」がスポーツ庁の優良自治体として表彰された。",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqeUVnTWVleDZ4UlgweTZKWVJuQU1ocGJvTjRnX0UzanVNZS1ncE45WC1BUmhyOVRhUlcyWlhXSi1MZ3FWYW1OdHdtRll3MU45OEx3Rg?oc=5",
+          "source": "秩父経済新聞",
+          "lang": "ja",
+          "published_at": "2026-12-09T20:42+09:00"
+        },
+        {
+          "title": "スーパー登山部が多数局プッシュで2位",
+          "original_title": "【プレイリスト付 エアモニ】宇多田 理想的波及で圧勝/スーパー登山部 多数局プッシュで2位/FANTASTICS 広範囲OAの3位/上位は早くもXmas色に",
+          "summary": "ラジオエアモニランキングでスーパー登山部が多数局のプッシュを受け2位にランクインした。",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84VkQ3TmJYcnpEZm43QndtZGdWMEhnZEhpVms0aXhjNkVUMUxocFdlcHJVSlFjYXV1bWRpaXFfaVdxZFNVS0dIbkE0Q29MMjRN?oc=5",
+          "source": "音楽業界総合情報サイト",
+          "lang": "ja",
+          "published_at": "2026-12-09T20:05+09:00"
+        },
+        {
+          "title": "無謀登山救助ヘリ代に小原ブラス苦言",
+          "original_title": "小原ブラス、無謀登山者救助のためのヘリ代に苦言「１時間で１４万？ 安いね。むちゃくちゃ安い」（スポーツ報知）",
+          "summary": "小原ブラスが無謀登山者救助のヘリ代1時間14万円を「むちゃくちゃ安い」と指摘し話題を呼んだ。",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1VjVjaFZobnlMajA3VG5EU0lab2d1WlJwblIzZ1YwYi04U2VvMm91cmdKTWFmNkJKRER5QThCLWctbnNxUU53am1XU05keFFFUjk2U1l2UGRzUXoyMlJaNXhQam5TRzg0c2lseXQ2NWotSERna0V3YVNGRURaYkE?oc=5",
           "source": "Yahoo!ニュース",
           "lang": "ja",
-          "published_at": "2026-12-08T19:30+09:00"
+          "published_at": "2026-12-09T19:30+09:00"
         },
         {
-          "title": "野口健氏、救助費は外国人に不十分",
-          "original_title": "登山家・野口健さん 富士山のヘリ救助5分“1万1800円”に一定評価も…「外国人からしたら１万ドルで『おお』となる」 相当程度の金額でないと海外登山者にとっては抑止力にならないと指摘（テレビ静岡NEWS）",
-          "summary": "野口健氏は富士山のヘリ救助費用を評価しつつ、外国人への抑止力には1万ドル規模が必要と指摘した。",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UdVJ6Q0xIbzJxRm05VUE1NGVTU19EMzZtbXR5dy1KY1ZpUkJudGVtbUJURVBkQnBZMDk2Z0NDN055blNNMHJpWTc0YXdIcnB1dkJ0dC1qM3FDVHMwdE4xV3o4UVBpTmQwZjNEZmYzZXNZSjVOVldMczI2Q01hT3c?oc=5",
-          "source": "Yahoo!ニュース",
+          "title": "ヤマレコにサイバー攻撃、情報漏洩の恐れ",
+          "original_title": "登山アプリ「ヤマレコ」にサイバー攻撃、7名分のメールアドレスが漏洩の恐れ パスワードハッシュの流出有無も調査",
+          "summary": "登山アプリ「ヤマレコ」がサイバー攻撃を受け、7名分のメールアドレス漏洩とパスワード流出の可能性が浮上した。",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYTZ0T0E4cnhoaWs5amlPRGtpT3NKS2N3OUxwVkMwRlFOSzJOblkzbE96ajI0V3ItZkJDX2FkR3ZjOXpzb2p0a0ctZF9hc0RhbmlkNC1HMXpvbjNqYzZSUFluWjVOanlNRmc4UTUxaHNNekVELVB2X0RYUEJxTXA3Y3k4QVJ0d2M4LU1oanN0NWYzUzhfb05r?oc=5",
+          "source": "合同会社ロケットボーイズ",
           "lang": "ja",
-          "published_at": "2026-12-08T19:28+09:00"
+          "published_at": "2026-12-09T18:00+09:00"
         },
         {
-          "title": "静岡県、富士山救助費を27年秋から請求",
-          "original_title": "静岡県、富士山閉山期の遭難者に救助費用請求へ 27年秋から",
-          "summary": "静岡県は2027年秋から富士山閉山期の遭難者に救助費用を請求する制度を導入する予定だ。",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vc0t3UGliajY1dlNpbnRvMVAxRllKRVZ3aXdrSkw4Vm5QWXM5Y25DV0ZRb0pySFpzWHJ4VW51UG50RFRSMVFFdW5kMEhfVjBFMnMxMndqdEtBQmZLU19DdXVIaWRtZEpw?oc=5",
-          "source": "毎日新聞",
+          "title": "超薄型LEDライト「VTIGER S2」登場",
+          "original_title": "【厚さ12mm・88g】1600lmの爆光×UVライト搭載！登山の予備にも日常にも頼れる超薄型LEDライト「VTIGER S2」",
+          "summary": "厚さ12mm・88gで1600ルーメンの爆光とUVライトを搭載した登山向け超薄型LEDライトが発売された。",
+          "url": "https://yamahack.com/8142",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-08T19:23+09:00"
+          "published_at": "2026-12-09T18:00+09:00"
         },
         {
-          "title": "安楽がクライミング4年連続優勝",
-          "original_title": "安楽「頭脳的に勝てた」 クライミング4年連続V",
-          "summary": "安楽選手が「頭脳的に勝てた」とコメントし、クライミング競技で4年連続優勝を果たした。",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yQUh4c0NVdWJhczZCeXV1RkhKb3djMkZZdjVxZTg4VmxoNXp4bHBXX0hYcml0OGRzX0huNHotdEhSeGhTa014TmZXeTdBZw?oc=5",
-          "source": "NEWSjp",
+          "title": "ソウル・北漢山から都市の魅力を発信",
+          "original_title": "ソウルの北漢山から市内を眺める登山客ら＝2025年11月（聯合＝共同） - ソウル、市長が魅力アピール 都心に自然、速い変化 - 写真・画像(1/1)",
+          "summary": "ソウル市長が都心近くの北漢山など自然環境を活かした都市の魅力をアピールしている。",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZMnVFQ0tkT3lJN1RRdlBMSkpWSVdyQXR4V1JSTlRTQ1VvblJObGFUWlI5SUtTOUJfS0VYNG5TamowNjlHbjdBRndZYTRzalFVVExLM0c4SQ?oc=5",
+          "source": "西日本新聞me",
           "lang": "ja",
-          "published_at": "2026-12-08T19:20+09:00"
-        },
-        {
-          "title": "安楽、クライミング4年連続V達成",
-          "original_title": "安楽「頭脳的に勝てた」 クライミング４年連続Ｖ | 全国のニュース",
-          "summary": "安楽選手がクライミング競技で4年連続優勝を達成し、頭脳的な勝利を強調した。",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fdG1xeWctTmJSekMzMWFfQU45dkNUWFp3QXhFdHZaeFBuQW8zZEEzUWs5aFlRZTZ0T0VacXV3MDJIaGhjdklXQnFEdlpZaHBDX1E5S3hTdTRON2xfRXc?oc=5",
-          "source": "福井新聞社",
-          "lang": "ja",
-          "published_at": "2026-12-08T19:20+09:00"
+          "published_at": "2026-12-09T15:57+09:00"
         }
       ]
     },
@@ -268,83 +268,83 @@
       "emoji": "🏎️",
       "color": "red",
       "top": {
-        "title": "アントネッリF1年間10勝の快挙",
-        "body": "2026年F1世界チャンピオンのアンドレア・キミ・アントネッリが年間10勝を達成し、史上最年少タイトル獲得の偉業を成し遂げた。ハミルトンが持つメルセデスのシーズン最多勝記録まであと1勝と迫ったが、最終戦アブダビでは届かなかった。メルセデスはコンストラクターズタイトルも獲得し、チームとして完璧なシーズンを締めくくった。",
-        "url": "https://jp.motorsport.com/f1/news/how-kimi-antonelli-can-match-lewis-hamilton-mercedes-f1-record-in-abu-dhabi/10879980/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
+        "title": "マクラーレンが再審査請求",
+        "body": "マクラーレンは2026年F1最終戦アブダビGPでランド・ノリスに科された5秒ペナルティに対し、再審査請求の手続きを開始した。この決断はノリスがコンストラクターズ選手権3位を取り戻すための重要な動きであり、F1界の注目を集めている。",
+        "url": "https://www.as-web.jp/f1/1382183"
       },
-      "trend": "2026年F1シーズン閉幕後のアブダビテストで日本人ドライバーが活躍を見せ、岩佐歩夢・坪井翔らの今後の躍進に注目が集まっている。",
+      "trend": "2026年シーズン閉幕後も審査請求や移籍報道が相次ぎ、2027年に向けたF1界の動きが急加速している。",
       "items": [
         {
-          "title": "岩佐歩夢がアブダビテストで総合4番手",
-          "original_title": "レッドブルF1でテスト参加の岩佐歩夢が総合4番手、若手枠で2番手「RB22で1日走れたことは大きな経験」自身の成長も実感",
-          "summary": "岩佐歩夢がレッドブルのRB22でアブダビテストに参加し、若手枠2番手・総合4番手タイムを記録した。",
-          "url": "https://www.as-web.jp/f1/1382129",
+          "title": "2027年F1全GP開始時刻を発表",
+          "original_title": "2027年F1全グランプリの決勝／予選開始時刻が発表。日本GPは15時スタート",
+          "summary": "2027年F1全24戦のスタート時刻が発表され、日本GPは決勝・予選ともに現地時刻15時スタートとなる。",
+          "url": "https://jp.motorsport.com/f1/news/f1-2027-all-grandprix-starttime/10881749/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-09T20:58+09:00"
+        },
+        {
+          "title": "フェラーリ代表がメルセデスに警告",
+          "original_title": "次はメルセデスの番？ フェラーリ代表、来季は「ラッセルがアントネッリの後ろで我慢することはないだろう」",
+          "summary": "バスール代表が、来季ラッセルはアントネッリの後塵を拝することを受け入れないだろうとメルセデスに警告した。",
+          "url": "https://jp.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-09T20:17+09:00"
+        },
+        {
+          "title": "岩佐歩夢、トヨタ入りでも継続",
+          "original_title": "岩佐歩夢、トヨタ入りもレッドブルF1との関係を継続か。来季はスーパーフォーミュラ参戦でTGRと双方合意",
+          "summary": "岩佐歩夢が2027年からトヨタ陣営に移籍しつつ、レッドブルF1との関係も継続する方向で合意している。",
+          "url": "https://jp.motorsport.com/super-formula/news/kaji-on-iwasa-toyota-move/10881706/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-09T18:56+09:00"
+        },
+        {
+          "title": "ホンダがF1技術でロケット開発",
+          "original_title": "F1で培った技術知見が活きている……ホンダがロケット開発に挑む理由",
+          "summary": "ホンダはF1で培った技術知見を活かし、月面輸送ロケットや再生エネルギーシステムの開発に挑んでいる。",
+          "url": "https://jp.motorsport.com/f1/news/f1-2026-honda-roket-sakurahara-interview/10881393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-09T18:00+09:00"
+        },
+        {
+          "title": "ランビアーゼのマクラーレン就任否定",
+          "original_title": "ランビアーゼの代表就任をマクラーレン側が否定。レース部門責任者として現代表のステラをサポートへ",
+          "summary": "マクラーレンCEOのザク・ブラウンが、ランビアーゼのチーム代表就任説を否定しステラのサポート役と説明した。",
+          "url": "https://www.as-web.jp/f1/1382256",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-09T05:58+09:00"
+          "published_at": "2026-12-09T17:45+09:00"
         },
         {
-          "title": "ハジャー最速、岩佐4番手のアブダビテスト結果",
-          "original_title": "【タイム結果】総合トップはレッドブルのハジャー、岩佐も4番手。平川は21番手／2026年F1アブダビテスト",
-          "summary": "アブダビテストでレッドブルのハジャーが総合トップ、岩佐が4番手、平川が21番手となった。",
-          "url": "https://www.as-web.jp/f1/1382081",
+          "title": "ハミルトン、マスクの批判に反論",
+          "original_title": "たとえ偽善と言われても……ハミルトン「特権を持つ人の責任として、今後も声を上げ続ける」",
+          "summary": "ハミルトンはマスクから偽善者と批判されても、子どもの飢餓問題について今後も声を上げ続けると表明した。",
+          "url": "https://jp.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881674/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-09T16:44+09:00"
+        },
+        {
+          "title": "岩佐とF1の話なしとトヨタ加地氏",
+          "original_title": "移籍の岩佐歩夢とは「F1の話はまだ何もしていない」とトヨタGR加地氏。レッドブルとの関係性を尊重",
+          "summary": "トヨタGRの加地氏が岩佐歩夢とはF1に関する話は未だ何もしていないと述べ、レッドブルとの関係を尊重する姿勢を示した。",
+          "url": "https://www.as-web.jp/f1/1382213",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-09T00:20+09:00"
+          "published_at": "2026-12-09T14:58+09:00"
         },
         {
-          "title": "F1アブダビポストシーズンテスト順位結果",
-          "original_title": "【順位結果】F1アブダビ ポストシーズンタイヤテスト／若手ドライバーテスト",
-          "summary": "F1アブダビのポストシーズンタイヤテスト及び若手ドライバーテストの全順位結果が発表された。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-postseason-testing-result/10881576/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-08T23:50+09:00"
-        },
-        {
-          "title": "レッドブル勢が速さ見せるアブダビテスト",
-          "original_title": "グランプリPPのハジャーが最速、岩佐歩夢も4番手とレッドブルが速さ見せる。平川亮21番手。フェラーリにはトラブル｜F1アブダビテスト",
-          "summary": "ハジャーが1分24秒870で最速、岩佐も4番手を記録しレッドブルが存在感を示した。",
-          "url": "https://jp.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881570/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-08T23:45+09:00"
-        },
-        {
-          "title": "アントネッリが年間10勝の快挙達成",
-          "original_title": "年間10勝！ アントネッリ、ハミルトンが持つメルセデスのシーズン最多勝記録にあと1歩届かず",
-          "summary": "2026年F1チャンピオンのアントネッリが年間10勝を達成し、メルセデスの最多勝記録まであと1勝に迫った。",
-          "url": "https://jp.motorsport.com/f1/news/how-kimi-antonelli-can-match-lewis-hamilton-mercedes-f1-record-in-abu-dhabi/10879980/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-08T20:14+09:00"
-        },
-        {
-          "title": "ピアストリの1ストップ戦略は最適だったか",
-          "original_title": "マクラーレンの1ストップ戦略は正解も、ピアストリのピットインは1周遅すぎた？ 事態がそんなに単純ではない理由",
-          "summary": "アブダビGPでピアストリは残り2周まで首位も、フェルスタッペンに抜かれ2位に終わり戦略の是非が問われた。",
-          "url": "https://jp.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881390/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-08T19:26+09:00"
-        },
-        {
-          "title": "坪井翔がFIA F2参戦決定、プレマから",
-          "original_title": "坪井翔のFIA F2参戦が決定。所属チームはプレマ……トヨタとハースF1が強力サポート「初日から全力で！」",
-          "summary": "坪井翔が2027年シーズンのFIA F2にプレマから参戦することが決定し、トヨタとハースF1がサポートする。",
-          "url": "https://jp.motorsport.com/fia-f2/news/f2-2027-tsuboi-sho-join-to-prema/10881441/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-08T18:34+09:00"
-        },
-        {
-          "title": "坪井翔、F2参戦決定しアブダビテストへ",
-          "original_title": "坪井翔、F1直下のFIA F2参戦決定。12月9〜10日にはプレマからアブダビテストに出走",
-          "summary": "31歳の坪井翔がプレマから2027年FIA F2参戦を決め、12月9〜10日のアブダビテストにも出走する。",
-          "url": "https://www.as-web.jp/f1/1381493",
+          "title": "マクラーレン、ノリス再審査請求へ",
+          "original_title": "マクラーレン、ノリスのペナルティに関し、再審査請求の手続きを開始。選手権3位を取り戻すための決断",
+          "summary": "マクラーレンはアブダビGPでノリスに科された5秒ペナルティに対し再審査請求を申し立て、3位奪還を目指している。",
+          "url": "https://www.as-web.jp/f1/1382183",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-08T18:18+09:00"
+          "published_at": "2026-12-09T13:13+09:00"
         }
       ]
     }
