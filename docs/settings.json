@@ -1,7 +1,7 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "updated_at": "2026-12-09T09:02:13+09:00",
+  "updated_at": "2026-12-09T09:03:12+09:00",
   "max_enabled": 8,
   "notion_db_url": "https://www.notion.so/425ac7c3d2da8170a12bef4446e8deb5",
   "categories": [
@@ -75,7 +75,7 @@
   ],
   "warnings": [],
   "last_request": {
-    "id": "55795708-8b39-4239-abdc-7c4ede7d4c83",
+    "id": "ab71754c-a799-41b3-aa8d-dedbf164394f",
     "applied": 1,
     "errors": []
   },
