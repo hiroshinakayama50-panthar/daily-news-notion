@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 09 Dec 2026 09:52:42 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:01:18 +0900</lastBuildDate>
+    <item>
+      <title>12月10日(木)のデイブレイク</title>
+      <description>ITエンジニア雇用2031年に最大76%減 / ソニー生命の異常事態 / 無謀登山者のヘリ救助費用に議論 / マクラーレンが再審査請求</description>
+      <guid isPermaLink="false">daybreak-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:01:18 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-10.mp3" length="1576384" type="audio/mpeg"/>
+      <itunes:duration>00:03:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月9日(水)のデイブレイク</title>
       <description>AIがABC予想を証明か / オルツ事件にADKが関与か / 富士山遭難ヘリ救助に費用徴収 / アントネッリF1年間10勝の快挙</description>
