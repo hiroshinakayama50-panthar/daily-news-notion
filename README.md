@@ -147,6 +147,25 @@ gh workflow run settings.yml
 - 画面を更新したときは、アプリに戻ったタイミングで新しい版に自動で切り替わります(読み上げ中は終わってから)
 - 声の質を上げるには: iPhone の「設定 → アクセシビリティ → 読み上げコンテンツ → 声 → 日本語」で「Kyoko(拡張)」などをダウンロード
 
+### 毎朝の Podcast(DAYBREAK P8-B)
+
+毎朝の配信のあと、約4分のニュース番組を自動で作ります。台本は Claude Haiku 5.5、音声は OpenAI gpt-4o-mini-tts です。
+
+**最初に一度だけ**: OpenAI の API キーを Secret に入れます(Mac で)。
+
+```bash
+cd ~/daily-news-notion
+gh secret set OPENAI_API_KEY      # 聞かれたらキーを貼り付ける
+gh workflow run podcast.yml       # 今日の分をすぐ作る(以降は毎朝自動)
+```
+
+- **アプリで聴く**: 一覧の上に「今日のPodcast」が出ます。`<audio>` で再生するので画面を消しても止まりません
+- **Podcast アプリで聴く**: カードの「Podcastアプリで登録」から Apple Podcast に追加できます(フィード: `https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/feed.xml`)。ディレクトリには載せない設定(`itunes:block`)です
+- 音声は GitHub Release「podcast」に置き、最新14日分だけ残します(リポジトリの履歴を膨らませないため)
+- 声を変えるとき: リポジトリの Variables に `PODCAST_VOICE`(例: `nova`、`shimmer`)を設定
+- 台本だけ試すとき: Actions →「DAYBREAK Podcast」→ mode を `script` にして実行(音声の費用はかかりません)
+- `OPENAI_API_KEY` が未設定の日は何もしません。台本の作成に失敗した日は、決まった型の台本で作ります
+
 ## 手元での確認
 
 ```bash
@@ -242,7 +261,10 @@ GitHub schedule(7:47・予備) ─────────▶ daily_news.yml ─
 
 | サービス | 月額 |
 |---------|------|
-| GitHub Actions | 無料 |
-| NewsAPI | 無料 |
-| Notion | 無料 |
-| Anthropic API | 約$3前後(各カテゴリ最大8件・1日4回の要約) |
+| Anthropic API(毎朝の要約: Sonnet 4.6・1日4回) | 約$3 |
+| Anthropic API(Podcast の台本: Haiku 5.5・1日1回) | 約$0.04 |
+| OpenAI API(Podcast の音声: gpt-4o-mini-tts・約4分/日) | 約$1.8 |
+| GitHub Actions / Pages / Release | 無料(公開リポジトリ) |
+| NewsAPI(Developer プラン) | 無料 |
+| Notion・Google Apps Script・Web Push | 無料 |
+| **合計** | **約$4.9** |

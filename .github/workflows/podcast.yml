@@ -1,0 +1,42 @@
+name: DAYBREAK Podcast
+
+# P8-B: 毎朝は daily_news.yml の最後で自動的に作られる。
+# こちらは手動用: 今日の分を作る/作り直す/台本だけ試す
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "make=今日の分を作る(作成済みなら何もしない) / force=作り直す / script=台本だけ表示(音声の費用ゼロ)"
+        type: choice
+        options: [make, force, script]
+        default: make
+
+permissions:
+  contents: write   # Release への音声のアップロードとフィードのコミット
+
+concurrency:
+  group: daily-news   # 毎朝の配信と push がぶつからないように同じグループにする
+  cancel-in-progress: false
+
+jobs:
+  podcast:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Podcast
+        env:
+          OPENAI_API_KEY:    ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PODCAST_VOICE:     ${{ vars.PODCAST_VOICE }}
+          GH_TOKEN:          ${{ github.token }}
+          MODE:              ${{ inputs.mode }}
+        run: |
+          case "$MODE" in
+            force)  bash scripts/podcast_publish.sh --force ;;
+            script) python podcast.py --script-only ;;
+            *)      bash scripts/podcast_publish.sh ;;
+          esac

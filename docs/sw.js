@@ -1,8 +1,8 @@
-// DAYBREAK Service Worker(P4、P5 で settings、P7 で通知、P8 で読み上げを追加)
+// DAYBREAK Service Worker(P4、P5 で settings、P7 で通知、P8 で読み上げと Podcast を追加)
 // - news.json と画面(HTML)はネット優先。つながらないときだけ前回の内容を返す
 // - CSS・JS・アイコンはキャッシュを先に返し、裏で更新する
 // 画面のファイルを変えたら VERSION を上げる(古いキャッシュが消える)
-const VERSION = "daybreak-v4";
+const VERSION = "daybreak-v5";
 const SHELL = [
   "./",
   "index.html",
@@ -10,6 +10,7 @@ const SHELL = [
   "app.js",
   "settings.js",
   "radio.js",
+  "podcast.js",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/favicon-32.png",
@@ -68,10 +69,10 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // 記事リンクなど外部には触らない
 
-  if (url.pathname.endsWith("/news.json") || url.pathname.endsWith("/settings.json")) {
+  const live = ["news.json", "settings.json", "podcast/episodes.json"].find((n) => url.pathname.endsWith("/" + n));
+  if (live) {
     // ?t=... の付いた URL でも同じキーで保存する
-    const name = url.pathname.endsWith("/news.json") ? "news.json" : "settings.json";
-    event.respondWith(networkFirst(req, new URL(name, self.registration.scope).href));
+    event.respondWith(networkFirst(req, new URL(live, self.registration.scope).href));
   } else if (req.mode === "navigate") {
     event.respondWith(networkFirst(req, new URL("./", self.registration.scope).href));
   } else {

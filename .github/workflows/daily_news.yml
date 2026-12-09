@@ -118,3 +118,14 @@ jobs:
             git commit -m "chore: remove expired push subscriptions"
             for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
           fi
+
+      # P8-B: 毎朝の Podcast(約4分)。OPENAI_API_KEY が未設定なら何もしない。失敗しても配信は成功のまま
+      - name: Podcast
+        if: steps.guard.outputs.skip != 'true' && inputs.probe_feeds == ''
+        continue-on-error: true
+        env:
+          OPENAI_API_KEY:    ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PODCAST_VOICE:     ${{ vars.PODCAST_VOICE }}
+          GH_TOKEN:          ${{ github.token }}
+        run: bash scripts/podcast_publish.sh

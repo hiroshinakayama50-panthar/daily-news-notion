@@ -151,6 +151,7 @@
 
   function play() {
     if (!state.segments.length) return;
+    window.dispatchEvent(new Event("daybreak:radio-play")); // Podcast を再生中なら止めてもらう
     if (state.seg >= state.segments.length) { state.seg = 0; state.sent = 0; }
     synth.cancel();
     state.playing = true;
@@ -363,6 +364,9 @@
     }
     render();
   });
+
+  // Podcast の再生が始まったら読み上げを止める
+  window.addEventListener("daybreak:podcast-play", () => { if (state.playing) pause(); });
 
   // テスト用(本番の動作には使わない)
   window.__daybreakRadio = { buildSegments, sentences, speakable, state };
