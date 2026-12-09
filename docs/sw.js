@@ -1,14 +1,15 @@
-// DAYBREAK Service Worker(P4、P5 で settings、P7 で通知を追加)
+// DAYBREAK Service Worker(P4、P5 で settings、P7 で通知、P8 で読み上げを追加)
 // - news.json と画面(HTML)はネット優先。つながらないときだけ前回の内容を返す
 // - CSS・JS・アイコンはキャッシュを先に返し、裏で更新する
 // 画面のファイルを変えたら VERSION を上げる(古いキャッシュが消える)
-const VERSION = "daybreak-v3";
+const VERSION = "daybreak-v4";
 const SHELL = [
   "./",
   "index.html",
   "style.css",
   "app.js",
   "settings.js",
+  "radio.js",
   "manifest.webmanifest",
   "icons/icon-192.png",
   "icons/favicon-32.png",
@@ -17,7 +18,10 @@ const SHELL = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(VERSION).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting())
+    // ブラウザの HTTP キャッシュを通さず取り直す(古いファイルを新しい版に入れないため)
+    caches.open(VERSION)
+      .then((cache) => cache.addAll(SHELL.map((url) => new Request(url, { cache: "reload" }))))
+      .then(() => self.skipWaiting())
   );
 });
 
