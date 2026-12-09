@@ -375,3 +375,25 @@ body.radio-open { padding-bottom: 190px; }
 @media (prefers-color-scheme: dark) {
   .radio { background: #22335A; }
 }
+
+/* ── Podcast(P8-B) ───────────────────────── */
+.podcast {
+  max-width: 688px; margin: 18px auto 0; padding: 14px 16px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
+}
+@media (max-width: 720px) { .podcast { margin: 18px 16px 0; } }
+.podcast[hidden] { display: none; }
+.podcast-head { display: flex; gap: 12px; align-items: center; }
+.podcast-icon {
+  width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-size: 22px;
+  background: color-mix(in srgb, var(--yellow) 35%, var(--card)); flex: none;
+}
+.podcast-title { font-weight: 800; font-size: 16px; }
+.podcast-meta { font-size: 13px; color: var(--muted); }
+.podcast audio { width: 100%; margin-top: 12px; }
+.podcast-script { margin-top: 8px; font-size: 14px; }
+.podcast-script summary { cursor: pointer; color: var(--muted); font-weight: 700; font-size: 13px; }
+.podcast-script p { margin: 8px 0 0; line-height: 1.75; }
+.podcast-links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 10px; font-size: 13px; font-weight: 700; }
+.podcast-links a { color: var(--navy); }
+@media (prefers-color-scheme: dark) { .podcast-links a { color: var(--yellow); } }
