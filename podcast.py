@@ -5,6 +5,7 @@ DAYBREAK P8-B: 毎朝の Podcast(約4分・ナレーター1人)
   1. docs/news.json から台本を作る(Claude Haiku 5.5。失敗したら決まった型の台本で続行)
   2. OpenAI gpt-4o-mini-tts で音声にし、ffmpeg で1本の MP3(モノラル 64kbps)にまとめる
   3. MP3 は GitHub Release「podcast」に置く(リポジトリの履歴を膨らませないため)。最新14日分だけ残す
+     公開時に pages.yml が Pages の podcast/audio/ に載せ、アプリと Podcast アプリはそちらを再生する
   4. docs/podcast/episodes.json(アプリ用)と docs/podcast/feed.xml(Podcast アプリ用)を書き出す
 
 費用の目安(1日1本・約4分): 台本 約0.1セント + 音声 約6セント → 月2ドル弱
@@ -43,8 +44,9 @@ RELEASE_TAG = "podcast"
 KEEP_EPISODES = 14
 
 SCRIPT_MODEL = "claude-haiku-5-5"
+SCRIPT_MAX_TOKENS = 8000
 TARGET_CHARS = 1300          # 約4分(日本語のナレーションは1分あたり330字前後)
-MIN_CHARS, MAX_CHARS = 700, 1700
+MIN_CHARS, MAX_CHARS = 900, 1700  # 900字未満は途中で切れた台本とみなす
 TTS_URL = "https://api.openai.com/v1/audio/speech"
 TTS_MODEL = "gpt-4o-mini-tts"
 TTS_VOICE = os.environ.get("PODCAST_VOICE") or "coral"
@@ -171,12 +173,17 @@ def write_script(news: dict, client=None) -> tuple[str, str]:
     last = None
     for _ in range(2):
         try:
-            msg = client.messages.create(model=SCRIPT_MODEL, max_tokens=3000,
+            # 台本の前に内部で考える分もトークンを使うので、上限は多めにする(Haiku 5.5 なら 8000 でも約0.4セント)
+            msg = client.messages.create(model=SCRIPT_MODEL, max_tokens=SCRIPT_MAX_TOKENS,
                                          messages=[{"role": "user", "content": prompt}])
             usage = getattr(msg, "usage", None)
+            stop = getattr(msg, "stop_reason", None)
+            kinds = ",".join(sorted({getattr(b, "type", "?") for b in msg.content}))
             if usage:
-                print(f"  台本のトークン: 入力 {usage.input_tokens} / 出力 {usage.output_tokens}")
-            text = clean_script("".join(getattr(b, "text", "") for b in msg.content))
+                print(f"  台本のトークン: 入力 {usage.input_tokens} / 出力 {usage.output_tokens}(終了: {stop} / {kinds})")
+            if stop == "max_tokens":
+                raise PodcastError("台本が出力の上限で途中で切れました")
+            text = clean_script("".join(getattr(b, "text", "") for b in msg.content if getattr(b, "type", "text") == "text"))
             if len(text) < MIN_CHARS:
                 raise PodcastError(f"台本が短すぎます({len(text)}字)")
             return trim_to(text, MAX_CHARS), "claude"
@@ -275,7 +282,12 @@ def asset_name(date: str) -> str:
 
 
 def asset_url(date: str) -> str:
-    return f"https://github.com/{REPO}/releases/download/{RELEASE_TAG}/{asset_name(date)}"
+    """アプリと Podcast アプリが再生する URL。
+
+    Release の URL は「ダウンロード用ファイル」として配信され iPhone で再生できないため、
+    pages.yml が Release の音声を Pages の podcast/audio/ に載せたものを使う。
+    """
+    return f"{APP_URL}podcast/audio/{asset_name(date)}"
 
 
 def make_episode(news: dict, script: str, size: int, duration: float, source: str, now: datetime) -> dict:
@@ -296,7 +308,9 @@ def make_episode(news: dict, script: str, size: int, duration: float, source: st
 
 def merge_episodes(episodes: list[dict], new: dict, keep: int = KEEP_EPISODES) -> list[dict]:
     rest = [e for e in episodes if e.get("date") != new["date"]]
-    return sorted([new] + rest, key=lambda e: e["date"], reverse=True)[:keep]
+    merged = sorted([new] + rest, key=lambda e: e["date"], reverse=True)[:keep]
+    # 古い形式(Release の URL)の回も Pages の URL にそろえる
+    return [{**e, "url": asset_url(e["date"])} for e in merged]
 
 
 def save_episodes(episodes: list[dict], path: Path = EPISODES_PATH) -> None:

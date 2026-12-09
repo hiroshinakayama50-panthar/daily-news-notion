@@ -1,0 +1,58 @@
+name: DAYBREAK Pages
+
+# P8-B: GitHub Pages を Actions から公開する(Settings → Pages → Source を「GitHub Actions」にしておく)
+# - docs/ の中身に、Release「podcast」の音声(最新14日分)を podcast/audio/ として加えて公開する
+#   Release の URL のままだと「ダウンロード用ファイル」として配信され、iPhone のアプリ内で再生できないため
+# - Actions 自身のコミットでは push のワークフローが起動しないので、
+#   毎朝の配信・設定の保存・Podcast の各ワークフローの最後からも呼ぶ(workflow_call)
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # 呼び出し元のジョブが直前に push したコミットも含めるため、常に main の最新を取る
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Assemble site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p _site
+          cp -R docs/. _site/
+          mkdir -p _site/podcast/audio
+          # Release がまだない・音声がない日も公開は続ける
+          gh release download podcast -R "$GITHUB_REPOSITORY" -p 'daybreak-*.mp3' -D _site/podcast/audio 2>/dev/null \
+            || echo "Podcast の音声はまだありません"
+          ls -la _site/podcast/audio
+          du -sh _site
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    # 公開は順番に(呼び出し元のワークフローとぶつからないようジョブ単位で指定)
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

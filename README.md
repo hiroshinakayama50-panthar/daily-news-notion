@@ -162,6 +162,8 @@ gh workflow run podcast.yml       # 今日の分をすぐ作る(以降は毎朝�
 - **アプリで聴く**: 一覧の上に「今日のPodcast」が出ます。`<audio>` で再生するので画面を消しても止まりません
 - **Podcast アプリで聴く**: カードの「Podcastアプリで登録」から Apple Podcast に追加できます(フィード: `https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/feed.xml`)。ディレクトリには載せない設定(`itunes:block`)です
 - 音声は GitHub Release「podcast」に置き、最新14日分だけ残します(リポジトリの履歴を膨らませないため)
+- 公開時に `pages.yml` が Release の音声を Pages の `podcast/audio/` に載せます。Release の URL は「ダウンロード用ファイル」として配信され、iPhone のアプリ内では再生できないためです
+- **Pages の公開方法は「GitHub Actions」**です(Settings → Pages → Build and deployment → Source)。毎朝の配信・設定の保存・Podcast の各ワークフローの最後で `pages.yml` を呼んで公開します
 - 声を変えるとき: リポジトリの Variables に `PODCAST_VOICE`(例: `nova`、`shimmer`)を設定
 - 台本だけ試すとき: Actions →「DAYBREAK Podcast」→ mode を `script` にして実行(音声の費用はかかりません)
 - `OPENAI_API_KEY` が未設定の日は何もしません。台本の作成に失敗した日は、決まった型の台本で作ります
