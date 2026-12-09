@@ -220,8 +220,31 @@
   // P4: ホーム画面から開いたときもオフラインで前回の内容を見られるようにする
   // (Service Worker は https か localhost でしか動かない。ブラウザ側で判定される)
   if ("serviceWorker" in navigator) {
+    // 新しい版が届いたら自動で読み直す(ホーム画面のアプリは開き直しても古い画面のままになりやすいため)
+    // - 最初の登録時(controller なし)は読み直さない
+    // - 読み上げ中は止めないよう、終わってから画面に戻ったときに読み直す
+    const hadController = !!navigator.serviceWorker.controller;
+    let updateReady = false;
+    const radioPlaying = () => !!(window.__daybreakRadio && window.__daybreakRadio.state.playing);
+    const reloadIfIdle = () => {
+      if (!updateReady || radioPlaying()) return;
+      updateReady = false;
+      location.reload();
+    };
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController) return;
+      updateReady = true;
+      reloadIfIdle();
+    });
     window.addEventListener("load", () => {
-      navigator.serviceWorker.register("sw.js").catch((err) => console.warn("SW 登録失敗", err));
+      navigator.serviceWorker.register("sw.js").then((reg) => {
+        // アプリに戻るたびに新しい版がないか確かめる(iPhone は戻っても読み込み直さない)
+        document.addEventListener("visibilitychange", () => {
+          if (document.visibilityState !== "visible") return;
+          reloadIfIdle();
+          reg.update().catch(() => {});
+        });
+      }).catch((err) => console.warn("SW 登録失敗", err));
     });
     // P7: 通知をタップしてアプリが前に出たら最新を読み直す
     navigator.serviceWorker.addEventListener("message", (e) => {
