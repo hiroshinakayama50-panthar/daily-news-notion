@@ -1,0 +1,15 @@
+{
+  "note": "DAYBREAK の通知の送り先。送信には VAPID の秘密鍵が必要なため、ここだけでは通知は送れない。",
+  "subscriptions": [
+    {
+      "id": "f3e829ea945b",
+      "label": "iPhone",
+      "added": "2026-12-09",
+      "endpoint": "https://web.push.apple.com/QDZUVwaKRv6K2yJR2hUngEWtEEHhyQigrSD6LCcZVZzeNWb6qw8o9j034OsnilxRqzM7wYbwz0tWQHHyR4VGswYJl5KIWlDW0P6SKxjv-9-wfSiWIKP92d-grKoHbRa3XgsAPD8Ohhc96oNlEPp6NkSFHCcriRKP-KuolzBn4IU",
+      "keys": {
+        "p256dh": "BCP0jrwVnpJopYznd2SZeSjIF8h_75sxGZlpa-1tAzafdrpg6Dq9hLDzrQJcYgMcxJ0XB_582ksD8vHvPVgOH2I",
+        "auth": "2vTujQUqv6hmyqPus0y60w"
+      }
+    }
+  ]
+}
