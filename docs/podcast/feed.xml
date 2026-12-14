@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 14 Dec 2026 07:01:10 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:01:13 +0900</lastBuildDate>
+    <item>
+      <title>12月15日(火)のデイブレイク</title>
+      <description>PFNに不正アクセス発生 / ふるさと納税に静かな異変 / SNS登山39人、実習生が滑落遭難 / バスール代表がフェラーリ電撃辞任</description>
+      <guid isPermaLink="false">daybreak-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:01:13 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-15.mp3" length="1432768" type="audio/mpeg"/>
+      <itunes:duration>00:02:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月14日(月)のデイブレイク</title>
       <description>AnthropicがAI自律進化リスクを格上げ / EUが日本車を締め出し / 妙義山で62歳女性が滑落死 / F1、2030年以降の新PU規則が承認</description>
