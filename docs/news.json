@@ -1,8 +1,8 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T06:58:07+09:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:58:08+09:00",
   "categories": [
     {
       "id": "tech",
@@ -10,83 +10,83 @@
       "emoji": "🤖",
       "color": "blue",
       "top": {
-        "title": "AIが自律的に会社経営、利益は？",
-        "body": "米AIスタートアップの研究者らが、7体のAIエージェントに現実の市場で自律的に会社を設立・運営させる実験を行った。1社あたり平均80万円弱を支出し、実際に利益を生み出せるかを検証した画期的な研究報告として注目を集めている。AIが社会経済活動の主体となる可能性を示す重要な事例だ。",
-        "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/"
+        "title": "AIエージェントのID管理が限界に",
+        "body": "IDCは2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーンで管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みであり、既存のID管理製品では対応が追いつかない状況だ。AIエージェントの急拡大に伴うセキュリティ・管理基盤の整備が急務となっている。",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html"
       },
-      "trend": "AIの自律的な経済活動参加や各社のAIエージェント機能拡充が加速し、AIガバナンス整備の遅れが課題として浮き彫りになっている。",
+      "trend": "AIエージェントの急速な普及に伴い、権限設計・ID管理・開発課題など企業導入に向けた実務的な課題への注目が高まっている。",
       "items": [
         {
-          "title": "GitHubがPRに画像添付できる新機能を公開",
-          "original_title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
-          "summary": "GitHubはプルリクエストに画像や図・グラフを添付できる「Pull request artifacts」をパブリックプレビューとして公開した。",
-          "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+          "title": "Railwayが静的サイトの無料ホスティング開始",
+          "original_title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+          "summary": "WebアプリホスティングのRailwayが静的Webサイトを無料でホスティングする新サービスを発表した。",
+          "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
           "source": "Publickey",
           "lang": "ja",
-          "published_at": "2026-12-17T00:28+09:00"
+          "published_at": "2026-12-18T00:14+09:00"
         },
         {
-          "title": "HashiCorpのHCP Terraform、障害からついに回復",
-          "original_title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
-          "summary": "IBM傘下のHashiCorpは12月8日から発生した外部侵入疑惑の調査を完了し、クラウドサービスとソフトウェア提供を再開した。",
-          "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
-          "source": "Publickey",
-          "lang": "ja",
-          "published_at": "2026-12-17T00:26+09:00"
-        },
-        {
-          "title": "AIガバナンス整備は4割のみ、最大障壁は非技術要因",
-          "original_title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
-          "summary": "Gartnerの調査で、AIを業務利用する組織は92％に達する一方、ガバナンス整備済みは41％にとどまることが判明した。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+          "title": "AIエージェントの権限と責任をどう設計するか",
+          "original_title": "「AIエージェント」の自律行動、その責任は誰が持つ？ 権限設計と管理のポイント【無料資料】",
+          "summary": "AIエージェントへの社内システムアクセス許可における権限範囲と責任の所在について検討ポイントをまとめた資料が公開された。",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-16T16:00+09:00"
+          "published_at": "2026-12-17T17:30+09:00"
         },
         {
-          "title": "ChatGPT PlusでAIエージェントdotのメール機能が利用可能に",
-          "original_title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
-          "summary": "OpenAIはChatGPT PlusユーザーにもAIエージェント「dot」のメール機能を段階的に提供すると発表した。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+          "title": "AIエージェント開発遅延の真の原因をAnthropicが指摘",
+          "original_title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった Anthropicが指摘する“真の元凶”",
+          "summary": "Anthropicは企業のAIエージェント開発遅延の原因はエージェント構築の難しさではなく別の問題にあると指摘した。",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-16T12:29+09:00"
+          "published_at": "2026-12-17T14:00+09:00"
         },
         {
-          "title": "AIエージェント7体が実社会で会社経営に挑戦",
-          "original_title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
-          "summary": "AIエージェントが現実市場で自律的に会社を設立・運営し利益を出せるかを検証した論文が発表された。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+          "title": "AIエージェントのID管理にブロックチェーン活用へ",
+          "original_title": "AIエージェントのID管理が「限界」に 大企業の3分の1がブロックチェーン導入へ【IDC予測】",
+          "summary": "IDCは2030年までに大手企業の3分の1がAIエージェントの非人間IDをブロックチェーンで管理すると予測した。",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-16T12:00+09:00"
+          "published_at": "2026-12-17T14:00+09:00"
         },
         {
-          "title": "GoogleのMac版GeminiのPC操作自動化が日本でも無料開放",
-          "original_title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-          "summary": "GoogleはMac版GeminiアプリのPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で提供開始した。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+          "title": "ChatGPTにPayPayクーポン提案プラグイン登場",
+          "original_title": "ChatGPTに「PayPayプラグイン」 会話に合わせてPayPayクーポン提案、ワンタップで獲得",
+          "summary": "会話の内容に合わせてPayPayクーポンを提案しワンタップで獲得できる新プラグインがChatGPTに追加された。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-16T11:22+09:00"
+          "published_at": "2026-12-17T11:37+09:00"
         },
         {
-          "title": "NYタイムズがGoogleとAIコンテンツ契約を締結",
-          "original_title": "The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供",
-          "summary": "ニューヨーク・タイムズはGoogleと既存提携を拡大し、記事をGoogleのAI製品に提供するライセンス契約を締結した。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+          "title": "AdobeがPhotoshopの生成AI機能を一括オフに対応",
+          "original_title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+          "summary": "AdobeはPhotoshopとLightroomに生成AI機能を一括で無効化できる設定を追加し、報道写真家などの要望に応えた。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-16T10:39+09:00"
+          "published_at": "2026-12-17T10:57+09:00"
         },
         {
-          "title": "Google、判断特化型AI「Gemini Decision 2」発表",
-          "original_title": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
-          "summary": "GoogleはGemini Decision 2を発表し、料金据え置きのまま精度向上と処理時間約4割短縮を実現した。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+          "title": "「Claude for Outlook」が正式提供開始",
+          "original_title": "「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう",
+          "summary": "AnthropicのClaudeがOutlookに正式対応し、Excel・PowerPoint・Wordと合わせた4サービスが出そろった。",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-16T09:53+09:00"
+          "published_at": "2026-12-17T10:26+09:00"
+        },
+        {
+          "title": "MetaがAI動画・画像生成の新モデルを公開",
+          "original_title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+          "summary": "MetaはMuse Video 2とMuse Image 2を発表し、音声付き動画の生成や長編動画制作にも対応したと発表した。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+          "source": "ITmedia AI＋ 最新記事一覧",
+          "lang": "ja",
+          "published_at": "2026-12-17T10:20+09:00"
         }
       ]
     },
@@ -96,83 +96,83 @@
       "emoji": "💹",
       "color": "green",
       "top": {
-        "title": "50年ローン審査厳格化の波",
-        "body": "金融庁が問題視する「50年ローン」は、金利4％で5000万円借入時の利息が6571万円にも膨らむ異常な商品だ。金利上昇と住宅価格高騰を背景に急拡大した超長期ローンが審査厳格化の局面を迎え、今後の持ち家取得に大きな影響を与えそうだ。",
-        "url": "https://toyokeizai.net/articles/-/967259?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        "title": "AI工場が製造業を変える",
+        "body": "米国ではAIを核に据えた「AIネイティブ工場」が急成長し、未経験者でも精密部品を製造できる体制が整いつつある。一方、日本の町工場は熟練工の減少と技術継承の課題に直面しており、変革への対応が急務となっている。",
+        "url": "https://toyokeizai.net/articles/-/967892?utm_source=rss&utm_medium=http&utm_campaign=link_back"
       },
-      "trend": "住宅ローン問題・インバウンド消費の変化・ギフテッド教育など、個人の生活と経済の接点に関心が集まっている。",
+      "trend": "AIによる製造業変革と企業収益構造の転換が注目される中、公金不正や消費者のデジタル体験改善など社会的課題も浮き彫りになっている。",
       "items": [
         {
-          "title": "ギフテッドがカエル話だけで就活合格",
-          "original_title": "面接でカエルの話だけして合格…ギフテッド向け小学校に通った「IQ130超・26歳男性」が\"いい子\"を演じずに済んだワケ",
-          "summary": "IQ130超のギフテッド当事者が「いい子」を演じずに済んだ就活体験を語る。",
-          "url": "https://toyokeizai.net/articles/-/967300?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "無人島を買う人の正体とは",
+          "original_title": "「1億2000万円でも一括払い」の《無人島》は、一体どんな人が買う？ 約30年\"島を売ってきた男\"が明かす、驚きの実態",
+          "summary": "1億円超でも一括払いされる無人島の購入者像と購入目的を、約30年島を売り続けた専門家が明かす。",
+          "url": "https://toyokeizai.net/articles/-/967508?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-17T06:45+09:00"
+          "published_at": "2026-12-18T06:45+09:00"
         },
         {
-          "title": "ギフテッド26歳が社会人で抱える悩み",
-          "original_title": "IQ130超、非言語は上位0.1%に該当…「ギフテッド向け小学校」出身の26歳が社会人になって抱いた\"意外すぎる悩み\"",
-          "summary": "非言語能力上位0.1%のギフテッド当事者が社会人になって直面した意外な悩みを明かす。",
-          "url": "https://toyokeizai.net/articles/-/967299?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "儲からなくても続く昭和博覧会の秘密",
+          "original_title": "出版社社長が「セーラー服の館長」に転身、SNSに1日100件返信、藁人形も手作り…\"昭和だらけの博覧会\"儲からなくても続く訳",
+          "summary": "出版社社長がセーラー服館長に転身し、SNSで1日100件返信するなど独自のスタイルで異色施設を運営し続ける理由を探る。",
+          "url": "https://toyokeizai.net/articles/-/967520?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-17T06:45+09:00"
+          "published_at": "2026-12-18T06:30+09:00"
         },
         {
-          "title": "東京ばな奈、1時間5000個の製法秘密",
-          "original_title": "《東京ばな奈》1時間で5000個作る\"工場見学\"でわかった「ふんわり」「しっとり」食感を生む意外な製法",
-          "summary": "発売35年の東京ばな奈のふんわりしっとり食感を生む意外な製造工程が工場見学で判明。",
-          "url": "https://toyokeizai.net/articles/-/967157?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "1日800人が訪れる謎の昭和スポット",
+          "original_title": "「5分いると精神が壊れる」静岡の山中に1日800人が訪れる謎、セカオワもaikoも⋯昭和だらけの「まぼろし博覧会」に潜入",
+          "summary": "静岡県伊東市の「まぼろし博覧会」は「5分で精神が壊れる」と言われながらも著名アーティストを含む多くの来場者を引きつける。",
+          "url": "https://toyokeizai.net/articles/-/967519?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-17T06:30+09:00"
+          "published_at": "2026-12-18T06:30+09:00"
         },
         {
-          "title": "東京ばな奈、なぜバナナ？誕生の秘話",
-          "original_title": "東京ばな奈「東京の名産品でもないのになぜバナナ？」「実は性別がある」35年愛され続ける\"東京土産\"誕生の秘話",
-          "summary": "東京の名産品でもないバナナが35年愛される東京土産になった知られざる誕生秘話。",
-          "url": "https://toyokeizai.net/articles/-/967138?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "福岡県議会の不正を見逃したザル監査",
+          "original_title": "\"ザル監査\"で見逃された《福岡県議会の不正》マッサージ代も公費で、ゴルフは「環境調査」…問われる監査委員の存在意義",
+          "summary": "福岡県議会の海外視察でマッサージ代やゴルフ費用を公費計上する不正が発覚し、監査委員の機能不全が問われている。",
+          "url": "https://toyokeizai.net/articles/-/967628?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-17T06:30+09:00"
+          "published_at": "2026-12-18T06:15+09:00"
         },
         {
-          "title": "50年ローン審査厳格化で住宅購入に激震",
-          "original_title": "そりゃ金融庁も問題視するわ…金利4％なら5000万円で利息6571万円！狂気の「50年ローン」審査厳格化でどうなる住宅購入",
-          "summary": "金融庁が問題視する超長期ローンの審査厳格化が今後の持ち家取得に大きな影響を与える。",
-          "url": "https://toyokeizai.net/articles/-/967259?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-          "source": "東洋経済オンライン",
+          "title": "7割がデジタルで月1回以上イライラ",
+          "original_title": "イライライラ……約7割がデジタル上で「月1回以上不愉快な体験」をする“ざんねん“な実態",
+          "summary": "約7割の生活者がデジタル上で月1回以上不快な体験をし、6割が5回以内でアプリ削除などを決断することが判明した。",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/18/news038.html",
+          "source": "ITmedia ビジネスオンライン 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-17T06:15+09:00"
+          "published_at": "2026-12-18T06:00+09:00"
         },
         {
-          "title": "訪日客がセブンのたまごサンドに殺到",
-          "original_title": "「インバウン丼」はもはや日本旅行1周目の食事だ…訪日客がわざわざセブンの「たまごサンド」を買いに走る本質的な理由",
-          "summary": "インバウンド観光客が有名観光地より日本人の日常体験やコンビニ商品を求める傾向が加速。",
-          "url": "https://toyokeizai.net/articles/-/967075?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "四季報新春号、強気予想TOP50発表",
+          "original_title": "記者予想が強気！四季報「新春号」今期営業利益\"乖離率\"TOP50 1位は\"会社計画の1.5倍\"を予想",
+          "summary": "会社計画を大幅に上回る独自増額予想銘柄をランキング形式で紹介し、1位は会社計画の1.5倍の営業利益を予想されている。",
+          "url": "https://toyokeizai.net/articles/-/967922?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-17T06:05+09:00"
+          "published_at": "2026-12-18T06:00+09:00"
         },
         {
-          "title": "りそなHDが2000万人構想を明かす",
-          "original_title": "りそなHD南社長が明かす、激化する預金獲得競争の勝ち筋と「りそなプラス」2000万人構想、「DG Bank」は来年早期開始へ",
-          "summary": "りそなHD南社長が預金獲得競争の勝ち筋とDG Bank早期開始計画を語った。",
-          "url": "https://toyokeizai.net/articles/-/967798?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "AI工場が日本の町工場に迫る転換点",
+          "original_title": "ものづくりの現場が変わる…米国「AIネイティブ工場」スタートアップに見る日本の町工場に残された時間",
+          "summary": "米国でAIネイティブ工場が急成長する中、熟練工減少に悩む日本の製造現場に残された時間は少ないと警鐘を鳴らす。",
+          "url": "https://toyokeizai.net/articles/-/967892?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-17T06:00+09:00"
+          "published_at": "2026-12-18T06:00+09:00"
         },
         {
-          "title": "キオクシア超え！営業利益大膨張50銘柄",
-          "original_title": "キオクシア超え！今期営業利益が\"大膨張する\"50銘柄リスト 『会社四季報プロ500』新春号が選ぶ営業増益率で光る会社",
-          "summary": "AI需要や構造改革を背景に今期営業利益が急拡大する注目50銘柄リストを公開。",
-          "url": "https://toyokeizai.net/articles/-/967777?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "中堅証券、株屋脱却への正念場",
+          "original_title": "「株屋」から脱却できるか、中堅証券の正念場…株式相場に翻弄される業績、売買手数料に依存しない収益構造への転換が急務",
+          "summary": "株式売買手数料に依存した収益構造からの脱却を迫られる中堅証券会社が、相場変動リスクへの対応を急いでいる。",
+          "url": "https://toyokeizai.net/articles/-/967805?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-17T06:00+09:00"
+          "published_at": "2026-12-18T06:00+09:00"
         }
       ]
     },
@@ -182,83 +182,83 @@
       "emoji": "🏔️",
       "color": "brown",
       "top": {
-        "title": "滝子山で女性が滑落・救助",
-        "body": "山梨県の滝子山で、東京都在住の30代女性がぬかるみに足を取られて滑落する遭難事故が発生した。県防災ヘリが出動し、女性を無事救助した。冬季の登山道は積雪や凍結だけでなく、ぬかるみにも十分な注意が必要だ。",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ibUtjdy1hNGJIdW9hTnJ0akQ5eEtSa1BYYlNzUDQ2Wl9HM3JCWlJpdEt6UWZ4c1NVUC1fSGEyeTBqUm91anEtOGNPMzV1TlBQZ0lMQW1VOGI4UGI4ODlpNzlpN05PWllYVGJXejln?oc=5"
+        "title": "山岳訓練中に自衛官死亡",
+        "body": "山岳訓練中に幹部自衛官が死亡し、自衛隊員らが逮捕される事態となった。訓練中の死亡事故として、その経緯や責任の所在が問われている。",
+        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNRFcxMVZRUlJob1VGV0dBVFhjMkV0bDdidmlvMjZyVzlsMXNvd2NEM3lmMWliOXVvblNCTDh4dmRnT3pQT3BzOUtoVHF4TFlZSFNteXpSQlFsQkFDMk9oM21NOFM2b1ZDMXl1VG5YT3lHZlJYb2JGcUNWQ2d0Z3NpMUtvU2lqQnBrZWY5TWNmVE9FYmk3ckdLRHluOW82MU5lYnZFdm5acXBXTHN5Tk1zc0lnVkJrQXdqeVNCN2JtME9aNWIwNWtpZ0FQQjJpeHEtVUoyNWhRanNlUDVrZnc0UjdzTVdvZFp2VGpQeXoxYzBLMGNhUGJKSlFmZ2RiR1ZrZTdXVmxwRjFFZDFlU3hrRUljS3phRzlYQW1TWDJYWmhTYUlCdjJ5SnlSaEdNQWNoMW9Kd0hReG5XUUtybjkyUkxJMDhqTG9YU0JB?oc=5"
       },
-      "trend": "冬山でのぬかるみ滑落事故が相次ぎ、安全な登山装備と足元への注意喚起が高まっている。",
+      "trend": "登山訓練中の事故や里山保全活動など安全・環境への関心が高まる一方、セールや漫画記念企画で登山ファン向けの話題も盛り上がっている。",
       "items": [
         {
-          "title": "書評家が薦める山岳小説6冊",
-          "original_title": "消防士や山岳救助隊、ひきこもり支援の現場を見つめる作品まで…書評家・大矢博子が薦める小説6冊（Bookレビュー）",
-          "summary": "消防士や山岳救助隊などをテーマにした小説6冊を書評家・大矢博子が紹介している。",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94ME1xS3BoalAwVjYtblZRbDMyU0Y4dklyQVZCblBTQUY0SVhXWDJJZ2FldWNvNU9RVU5hRnJDRlJVaml4UjhhdURQa0Q0Q19WWFUzQVZnNkRXQXVWcWpLNGFOZW5lRVpudTluNHNUT0szcGM0SzV0cDA5RThUT2s?oc=5",
-          "source": "Yahoo!ニュース",
+          "title": "山小屋トレイルヘッドが7億円調達",
+          "original_title": "「山小屋」トレイルヘッド、ドバイなどから7億調達 海外、ラーメンM&A、DXと風呂敷を広げ続ける",
+          "summary": "山小屋運営のトレイルヘッドがドバイなどから7億円を調達し、海外展開やラーメンM&A、DXなど事業を拡大中。",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BSVBSRElZbzdpTUxocHRrYVgxSlFqSEZrczY0bVpxRHY0emJCdy1JTng1aS1aV3U2Y2NBQVdveFpDVE95MUZ0T2JDUVNOOU1MR1lrZ1g1X1k5SVJtSU0wM2d3?oc=5",
+          "source": "FDN フードリンクニュース",
           "lang": "ja",
-          "published_at": "2026-12-17T06:07+09:00"
+          "published_at": "2026-12-18T06:46+09:00"
         },
         {
-          "title": "最新技術で遭難者を捜索",
-          "original_title": "遭難者捜索は最新技術で＜みちのく＞",
-          "summary": "みちのく地方の山岳遭難者捜索に最新技術が活用されている取り組みを紹介。",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rZnpIQnd5d0FTaFd6VFFLaWhTWi1zMmdmaXc3WGlLcWo4MDhSTmozX1E4dHVyNVp4OFg5dU5kdk5TeFc5ZzFxNDZDSjB0TU9IV1R5bllaS3pNck0?oc=5",
-          "source": "河北新報オンライン",
+          "title": "里山保全へ住民が山仕事を学ぶ",
+          "original_title": "山仕事学び、里山を次代へ 間伐や登山道整備…住民が岩尾城跡の景観保全活動 丹波・山南の和田地区",
+          "summary": "丹波・山南の和田地区住民が間伐や登山道整備を通じ、岩尾城跡の景観保全活動を次世代へつなぐ取り組みを実施。",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQNlgzU09CV0J3alJqMzROaUUzSmYyamtUaFFFWDFMN1RTX2w2S0RFUXlsblE0eHZGbTN3MTl6SmFLRERQVXFILWxVSkFsbWNtRnJ5VzFJRGtVWTctT0JLX1ZGNDRTYjdnaUxWNQ?oc=5",
+          "source": "神戸新聞",
           "lang": "ja",
-          "published_at": "2026-12-17T05:00+09:00"
+          "published_at": "2026-12-18T05:10+09:00"
         },
         {
-          "title": "ザキ山小屋・競輪愛好者回",
-          "original_title": "ザキ山小屋 12月16日(水)放送分 競輪をこよなく愛する御一行様｜バラエティ｜見逃し無料配信はTVer！人気の動画見放題",
-          "summary": "TVer配信のバラエティ番組「ザキ山小屋」で競輪を愛する御一行様の回が放送された。",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aUmVfRXlUX01vVzlVaWRxdVl1UUZYQUY3ZmJGWldHRmtGRXNsTnJXQTlhakhuelhuSmNxZGx5YmJGUXlpN2w2N1pkaw?oc=5",
-          "source": "TVer",
+          "title": "モンマルトルにクリスマスマーケット",
+          "original_title": "モンマルトルのアベス広場クリスマスマーケットに17の出店者",
+          "summary": "パリのモンマルトル・アベス広場で17の出店者が参加するクリスマスマーケットが開催される。",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOXNwdmc0RzBHbm50WkE3SXNfSWw1Mldfb2ZCT1M5OHEtdUFhYmk5cVBiVjFIOXlWcERETER1a3BHS1gwWWdVOEJQQ0loRVNUN3kzU1Z5MGxScGlfWm0ydDFsSHBvVXRmUDlhNUpFTE9CTUotMnJ0MGRXXzZKZUFQQzRFTmdWMGYyTkRYODA1RGs3OGFZc0RSc2hiVlB6aHo3VllDZktUcjJ3WENrb3U1STFaa3hSOUllY3hIZVFlYTQwLTFKMHJPZ2U5ZFBFdVJkUi1CMGNNd2hfQ2NCWXc?oc=5",
+          "source": "Sortir à Paris",
           "lang": "ja",
-          "published_at": "2026-12-17T02:21+09:00"
+          "published_at": "2026-12-18T00:03+09:00"
         },
         {
-          "title": "週間登山記録3選・12月",
-          "original_title": "【週間登山記録3選2026/12/7～13】古墳と寺社をめぐって登る天神山、芝生の山頂で海を望む湯河原城山、急登の先に富士山の展望が待つ富士見山",
-          "summary": "天神山・湯河原城山・富士見山など個性豊かな3コースの登山記録が紹介されている。",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBybGlURG1qa21PRDJsM09YeFZZdmdtOUExeDZvLXpLX3VOcldxN0p1Ymw2UC1UdENPUFFfS1lmUE00S2FTTERkc2RPTndzUGRUZmlrM285bHZKdzh6QzJjMmFNMV9ORXJN?oc=5",
-          "source": "山と溪谷オンライン",
-          "lang": "ja",
-          "published_at": "2026-12-17T00:01+09:00"
-        },
-        {
-          "title": "パタゴニアの新哲学Mountain Movement",
-          "original_title": "速さや順位の先にある、自由な山岳移動へ。パタゴニアが提唱する新哲学「Mountain Movement」イベントレポート",
-          "summary": "パタゴニアが速さや順位を超えた自由な山岳移動の新哲学を提唱するイベントを開催した。",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fVEFIRGJUa0ZwNVkwblpWRXp3RU1sdkZHYmFZVVU1N2swWUl3OWdYZl9QYnpHaWx4N3cxVzQyMnVhYWhfX2YzU3FUMTJCZWVGQUtZXzllNkhtOGtzRHJfOVNfNG83Vmg1?oc=5",
-          "source": "山と溪谷オンライン",
-          "lang": "ja",
-          "published_at": "2026-12-17T00:00+09:00"
-        },
-        {
-          "title": "滝子山で女性が滑落・防災ヘリ救助",
-          "original_title": "【山岳遭難】ぬかるみに足を取られ滑落 東京都の30代女性を県防災ヘリが救助 山梨・滝子山",
-          "summary": "山梨・滝子山でぬかるみによる滑落事故が発生し、県防災ヘリが30代女性を救助した。",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ibUtjdy1hNGJIdW9hTnJ0akQ5eEtSa1BYYlNzUDQ2Wl9HM3JCWlJpdEt6UWZ4c1NVUC1fSGEyeTBqUm91anEtOGNPMzV1TlBQZ0lMQW1VOGI4UGI4ODlpNzlpN05PWllYVGJXejln?oc=5",
-          "source": "au Webポータル",
-          "lang": "ja",
-          "published_at": "2026-12-16T21:00+09:00"
-        },
-        {
-          "title": "滝子山遭難、ヘリ救助の詳報",
-          "original_title": "【山岳遭難】ぬかるみに足を取られ滑落 東京都の30代女性を県防災ヘリが救助 山梨・滝子山（UTYテレビ山梨）",
-          "summary": "東京都の30代女性が滝子山でぬかるみにより滑落し、県防災ヘリに救助されたと報道。",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96VU5vMnVOdkc4ZGhPY09DSjIwdWZfMWZKRFE3RkRrdlo1akYxUnBrV2lQMWxSa3lYMW96Q21TLXVMVFJ4YTY4RHJ0eXB6SHl0M2tXTXNVa29EM0ZUazl6Q3hMd0VkYTl4SmJUNlEyX3JNQTlvWHB3NGNsSzZfTHM?oc=5",
-          "source": "Yahoo!ニュース",
-          "lang": "ja",
-          "published_at": "2026-12-16T20:55+09:00"
-        },
-        {
-          "title": "アウトドア好きへ5000円ギフト",
-          "original_title": "アウトドア好きに絶対刺さる！予算5,000円のおすすめギフト決定版",
-          "summary": "登山・アウトドア好きへのプレゼントに最適な予算5000円のおすすめギフトを紹介している。",
-          "url": "https://yamahack.com/6118",
+          "title": "登山ギア14選Amazonセール開催",
+          "original_title": "一年がんばった自分へのご褒美に欲しい！“今が買い”な登山ギア14選【Amazonクリスマスセール】",
+          "summary": "AmazonクリスマスセールでガーミンやHOKAなど人気登山ギア14選がお得に購入できるチャンス。",
+          "url": "https://yamahack.com/8163",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-16T20:44+09:00"
+          "published_at": "2026-12-17T23:12+09:00"
+        },
+        {
+          "title": "山岳訓練中に幹部自衛官が死亡",
+          "original_title": "山岳「訓練」中に幹部自衛官が死亡、自衛隊員ら逮捕",
+          "summary": "山岳訓練中に幹部自衛官が死亡し、関与した自衛隊員らが逮捕される事態となった。",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNRFcxMVZRUlJob1VGV0dBVFhjMkV0bDdidmlvMjZyVzlsMXNvd2NEM3lmMWliOXVvblNCTDh4dmRnT3pQT3BzOUtoVHF4TFlZSFNteXpSQlFsQkFDMk9oM21NOFM2b1ZDMXl1VG5YT3lHZlJYb2JGcUNWQ2d0Z3NpMUtvU2lqQnBrZWY5TWNmVE9FYmk3ckdLRHluOW82MU5lYnZFdm5acXBXTHN5Tk1zc0lnVkJrQXdqeVNCN2JtME9aNWIwNWtpZ0FQQjJpeHEtVUoyNWhRanNlUDVrZnc0UjdzTVdvZFp2VGpQeXoxYzBLMGNhUGJKSlFmZ2RiR1ZrZTdXVmxwRjFFZDFlU3hrRUljS3phRzlYQW1TWDJYWmhTYUlCdjJ5SnlSaEdNQWNoMW9Kd0hReG5XUUtybjkyUkxJMDhqTG9YU0JB?oc=5",
+          "source": "アラブニュース",
+          "lang": "ja",
+          "published_at": "2026-12-17T22:30+09:00"
+        },
+        {
+          "title": "ゴジラ新作で大町山岳博物館に注目",
+          "original_title": "映画「ゴジラ―0・0」エンドロールで登場、大町山岳博物館に問い合わせ続々 「取材に協力」…何を?",
+          "summary": "映画「ゴジラ―0・0」エンドロールに大町山岳博物館が登場し、取材協力内容への問い合わせが相次いでいる。",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDaEhSRHRkRFh4T0ZKMHdVUWhrSDlhQThiNUtoMUxMOWYxS2g5eDZYQy1NdXBkdm1CSUdDajFXczZxZDdOUDBaSWNwb3RGWDNlZ29qREdCcllWdVVOMzE0TmwzSU5CdmJ0ODNYc1QwWGI?oc=5",
+          "source": "信濃毎日新聞デジタル",
+          "lang": "ja",
+          "published_at": "2026-12-17T22:26+09:00"
+        },
+        {
+          "title": "初心者向け日和田山コースガイド",
+          "original_title": "日和田山コースガイド｜超初級者でも安心。高麗駅からの往復コース",
+          "summary": "関東百名山・日和田山の超初級者向けコースを紹介し、高麗駅からの短時間往復ルートを詳しく解説。",
+          "url": "https://yamahack.com/8117",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-12-17T20:30+09:00"
+        },
+        {
+          "title": "ヤマノススメ15周年記念企画公開",
+          "original_title": "天覧山から槍ヶ岳へ！『ヤマノススメ』15周年ムービー公開＆5巻分無料公開もスタート",
+          "summary": "人気登山漫画『ヤマノススメ』の連載15周年を記念し、特別ムービー公開や5巻分無料公開キャンペーンが始まった。",
+          "url": "https://yamahack.com/8161",
+          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "lang": "ja",
+          "published_at": "2026-12-17T18:00+09:00"
         }
       ]
     },
@@ -268,83 +268,83 @@
       "emoji": "🏎️",
       "color": "red",
       "top": {
-        "title": "ノリス、2025年F1王者に",
-        "body": "ランド・ノリスが2025年にF1ワールドチャンピオンを獲得し、自己不信が減ったと語った。しかし2026年は新レギュレーションで復調したメルセデスに後れを取り、タイトル防衛には失敗。ランキング4位でシーズンを終えた。",
-        "url": "https://jp.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-eased-his-self-doubt-my-lows-are-not-as-low-/10883101/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
+        "title": "バスール退任、フェラーリ4年間の評価",
+        "body": "フレデリック・バスールが12月14日にフェラーリのチーム代表を突然退任した。4年間で93戦8勝と勝率8.6％を記録したが、前任者ビノットとほぼ同水準であり、大きな成功とは言い難い結果に終わった。",
+        "url": "https://jp.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
       },
-      "trend": "2025〜2026年のF1勢力図が塗り替えられる中、ホンダ・HRCの2027年体制発表やフェラーリの内部変動など、来季以降を見据えた動きが活発化している。",
+      "trend": "フェラーリのバスール退任とキャデラックの組織再編が重なり、F1チームのマネジメント動向が大きな注目を集めている。",
       "items": [
         {
-          "title": "HRC安田新社長、ホンダF1の展望語る",
-          "original_title": "「発言には十分に責任を持たせる」HRC安田次期社長が語る“青天の霹靂”だった就任の舞台裏と、ホンダF1の展望",
-          "summary": "HRCは2027年四輪体制を発表し、来年1月就任の安田新社長がホンダF1への抱負を明かした。",
-          "url": "https://www.as-web.jp/f1/1384400",
+          "title": "佐藤琢磨、トヨタ移籍の岩佐歩夢にエール",
+          "original_title": "佐藤琢磨、トヨタへ旅立つ岩佐歩夢にエール「寂しいけど……覚悟を決めての決断なので、応援しています」",
+          "summary": "岩佐歩夢の2027年トヨタ移籍に対し、師匠の佐藤琢磨が「寂しいが決断を尊重する」とコメント。",
+          "url": "https://jp.motorsport.com/f1/news/f1-sfotmula-takuma-sato-talk-about-ayumu-iwasa/10883142/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-17T20:11+09:00"
+        },
+        {
+          "title": "MotoGP日本GPにウマ娘がコラボ参加",
+          "original_title": "MotoGP日本GPで驚きのコラボ。チェッカーフラッグの大役担ったオグリキャップ役高柳知葉さんが見たウマ娘とMotoGPの共通点",
+          "summary": "2026年MotoGP日本GPで史上最高の約12万人を動員し、ウマ娘とのコラボが話題を集めた。",
+          "url": "https://jp.motorsport.com/motogp/news/Motogp-japanesegp-checkerfalg-voice-actress-interview/10879995/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-17T19:40+09:00"
+        },
+        {
+          "title": "佐藤こころ、ハースからF1アカデミー参戦",
+          "original_title": "日本人ドライバー初！ GAZOO Racing所属の佐藤こころ、ハースからF1アカデミーに参戦決定",
+          "summary": "GAZOO Racing所属の佐藤こころが日本人女性初としてハースからF1アカデミーに参戦決定。",
+          "url": "https://jp.motorsport.com/f1-academy/news/Kokoro-Sato-2027-F1-Academy-TGR-Haas/10883417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-17T18:58+09:00"
+        },
+        {
+          "title": "2026年モータースポーツ読者投票受付中",
+          "original_title": "読者投票で振り返る、2026年のモータースポーツ総決算。あなたの記憶に刻まれた瞬間は？",
+          "summary": "motorsport.com日本版が2026年の6部門読者投票企画を実施中で、ベストドライバーなどを募集。",
+          "url": "https://jp.motorsport.com/f1/news/2026-motorsport-fan-voting/10883392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-17T18:24+09:00"
+        },
+        {
+          "title": "フェラーリCEO、バスール辞任の経緯を説明",
+          "original_title": "暫定代表を務めるフェラーリCEO、バスールの辞任について「個人的な理由」を尊重したと明かす",
+          "summary": "フェラーリCEOのビーニャがバスールの突然の辞任について「個人的な理由」によるものと初めて説明した。",
+          "url": "https://www.as-web.jp/f1/1384854",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-16T21:18+09:00"
+          "published_at": "2026-12-17T18:18+09:00"
         },
         {
-          "title": "佐藤琢磨、50歳でインディ500三勝目へ",
-          "original_title": "来年50歳の佐藤琢磨、インディ500での3勝目を目指す「今も日々成長している。若手に挑戦し続ける姿を見せるためにも、参戦に漕ぎ着けた」",
-          "summary": "来年50歳を迎える佐藤琢磨がインディ500への参戦を表明し、今も成長中と意気込みを語った。",
-          "url": "https://jp.motorsport.com/indycar/news/takuma-sato-indy-500-comments/10883092/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - IndyCar - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-16T20:17+09:00"
-        },
-        {
-          "title": "ノリス、F1王者獲得で自信深まる",
-          "original_title": "ノリス、2025年のF1王者獲得で自信が向上「自分を疑うことが以前より少なくなった」",
-          "summary": "2025年チャンピオンのノリスは自己不信が減ったと語るが、2026年はタイトル防衛に失敗した。",
-          "url": "https://jp.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-eased-his-self-doubt-my-lows-are-not-as-low-/10883101/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - IndyCar - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-16T19:40+09:00"
-        },
-        {
-          "title": "佐藤琢磨、F1復帰交渉の舞台裏を告白",
-          "original_title": "佐藤琢磨が明かすウイリアムズ、トロロッソ、ルノーとのF1復帰交渉の舞台裏。50歳で挑むインディ500で目指すは3勝目",
-          "summary": "佐藤琢磨が複数チームとのF1復帰交渉を経て、インディ500三勝目を目指す決意を語った。",
-          "url": "https://www.as-web.jp/f1/1384335",
+          "title": "キャデラックF1、上層部が相次ぎ離脱",
+          "original_title": "組織再編が続くキャデラックF1。創設初期からチームを支えたレース＆技術部門の上層部らが離脱",
+          "summary": "キャデラックF1のチーフ・レーシング・オフィサーらが離脱し、チームの組織再編が続いている。",
+          "url": "https://www.as-web.jp/f1/1384748",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-16T18:09+09:00"
+          "published_at": "2026-12-17T18:00+09:00"
         },
         {
-          "title": "ハミルトン、バスールへの感謝を語る",
-          "original_title": "ハミルトン、フェラーリ加入のきっかけとなったバスールへの感謝を語る「彼がいなければ僕の物語は違うものになっていた」",
-          "summary": "ハミルトンはフェラーリ入りの決め手となったバスール代表への深い感謝と絆を明かした。",
-          "url": "https://www.as-web.jp/f1/1384211",
+          "title": "バスール時代のフェラーリ4年間を検証",
+          "original_title": "フェラーリの”バスール時代”は成功だったのか？ 4年間の実績を振り返る",
+          "summary": "バスールのフェラーリ4年間は93戦8勝で勝率8.6％と前任者ビノットとほぼ同水準にとどまった。",
+          "url": "https://jp.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-17T17:54+09:00"
+        },
+        {
+          "title": "キャデラック、米人F1ドライバー候補4人を検討",
+          "original_title": "アメリカ人F1ドライバー輩出を目指すキャデラック。ハータ後の候補リストに4人の若手",
+          "summary": "キャデラックF1がハータに続くアメリカ出身の若手ドライバー4人を候補リストに挙げている。",
+          "url": "https://www.as-web.jp/f1/1384837",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-16T18:00+09:00"
-        },
-        {
-          "title": "ハータ、F1よりインディ500を選択",
-          "original_title": "コルトン・ハータ、F1の夢よりインディ500を選択。キャデラックとのリザーブ契約辞退は「とにかくレースに出たかったから」",
-          "summary": "コルトン・ハータはキャデラックF1リザーブ契約を辞退し、実際にレースに出ることを優先した。",
-          "url": "https://www.as-web.jp/f1/1384270",
-          "source": "F1 最新ニュース・レース速報 | autosport web",
-          "lang": "ja",
-          "published_at": "2026-12-16T17:35+09:00"
-        },
-        {
-          "title": "バスール辞任でハミルトンの立場は？",
-          "original_title": "バスール代表の電撃辞任で、”旧知”の世界王者ハミルトンの立場はどうなるのか？",
-          "summary": "フェラーリのバスール代表が電撃辞任し、旧知のハミルトンのチーム内立場への影響が注目される。",
-          "url": "https://jp.motorsport.com/f1/news/with-vasseur-gone-where-does-hamilton-stand-at-ferrari/10882866/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - IndyCar - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-16T17:33+09:00"
-        },
-        {
-          "title": "キャデラックF1、幹部2名が相次ぎ離脱",
-          "original_title": "キャデラックF1、幹部のマーク・ハインズとパット・シモンズが離脱。ブコウスキー代表の指揮下でチーム改革進む",
-          "summary": "キャデラックF1でハインズとシモンズが離脱し、ブコウスキー代表のもとチーム改革が続いている。",
-          "url": "https://jp.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-marc-hynes-and-pat-symonds-leave/10883091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - IndyCar - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-16T16:15+09:00"
+          "published_at": "2026-12-17T17:36+09:00"
         }
       ]
     }
