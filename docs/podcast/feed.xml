@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 18 Dec 2026 07:01:15 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:01:18 +0900</lastBuildDate>
+    <item>
+      <title>12月19日(土)のデイブレイク</title>
+      <description>AIをゲームで足止め作戦 / 日銀、政策金利1.5%に引き上げ / 富士山遭難防止策の統一を / フェラーリ幹部が相次ぎ離脱</description>
+      <guid isPermaLink="false">daybreak-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 07:01:18 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-19.mp3" length="1502656" type="audio/mpeg"/>
+      <itunes:duration>00:03:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月18日(金)のデイブレイク</title>
       <description>AIエージェントのID管理が限界に / AI工場が製造業を変える / 山岳訓練中に自衛官死亡 / バスール退任、フェラーリ4年間の評価</description>
