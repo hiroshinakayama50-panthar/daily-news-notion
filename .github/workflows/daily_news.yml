@@ -170,3 +170,6 @@ jobs:
       pages: write
       id-token: write
     uses: ./.github/workflows/pages.yml
+    with:
+      # 前の pages ジョブと同じ実行の中なので、別の名前にする(同じ名前だと2回目の公開が失敗する)
+      artifact_name: github-pages-podcast
