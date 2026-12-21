@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 21 Dec 2026 07:01:41 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:01:16 +0900</lastBuildDate>
+    <item>
+      <title>12月22日(火)のデイブレイク</title>
+      <description>JetBrains、新IDE「Focus」発表 / 中国国産旅客機、世界へ / 関東積雪も高尾山登山者は元気 / ノリス、2027年もメルセデスが最強と予想</description>
+      <guid isPermaLink="false">daybreak-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 07:01:16 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-22.mp3" length="1531072" type="audio/mpeg"/>
+      <itunes:duration>00:03:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月21日(月)のデイブレイク</title>
       <description>AI版チェルノブイリ警告 / 3メガ銀行の中小企業争奪戦激化 / 那須雪崩10年、安全登山研修 / アントネッリ、故郷で凱旋走行</description>
