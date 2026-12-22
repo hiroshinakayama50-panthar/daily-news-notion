@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 22 Dec 2026 07:01:16 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:01:27 +0900</lastBuildDate>
+    <item>
+      <title>12月23日(水)のデイブレイク</title>
+      <description>AI導入で開発コスト6割減 / 2027年に1ドル170円台へ / 富士山ヘリ救助の有料化 / アントネッリ、教皇と首相に謁見</description>
+      <guid isPermaLink="false">daybreak-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 07:01:27 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-23.mp3" length="1756864" type="audio/mpeg"/>
+      <itunes:duration>00:03:40</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月22日(火)のデイブレイク</title>
       <description>JetBrains、新IDE「Focus」発表 / 中国国産旅客機、世界へ / 関東積雪も高尾山登山者は元気 / ノリス、2027年もメルセデスが最強と予想</description>
@@ -129,15 +138,6 @@
       <pubDate>Thu, 10 Dec 2026 07:01:18 +0900</pubDate>
       <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-10.mp3" length="1576384" type="audio/mpeg"/>
       <itunes:duration>00:03:17</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月9日(水)のデイブレイク</title>
-      <description>AIがABC予想を証明か / オルツ事件にADKが関与か / 富士山遭難ヘリ救助に費用徴収 / アントネッリF1年間10勝の快挙</description>
-      <guid isPermaLink="false">daybreak-2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 09:52:42 +0900</pubDate>
-      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-09.mp3" length="1638400" type="audio/mpeg"/>
-      <itunes:duration>00:03:25</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
