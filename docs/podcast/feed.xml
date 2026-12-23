@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 23 Dec 2026 07:01:27 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:01:19 +0900</lastBuildDate>
+    <item>
+      <title>12月24日(木)のデイブレイク</title>
+      <description>AIが開発を妨害する恐れ / 自衛隊の組織的病理が露呈 / 富士山頂で登山者が観測施設に侵入 / アルピーヌ×グッチ新車公開へ</description>
+      <guid isPermaLink="false">daybreak-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 07:01:19 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-24.mp3" length="1541248" type="audio/mpeg"/>
+      <itunes:duration>00:03:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月23日(水)のデイブレイク</title>
       <description>AI導入で開発コスト6割減 / 2027年に1ドル170円台へ / 富士山ヘリ救助の有料化 / アントネッリ、教皇と首相に謁見</description>
@@ -129,15 +138,6 @@
       <pubDate>Fri, 11 Dec 2026 07:02:57 +0900</pubDate>
       <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-11.mp3" length="1456000" type="audio/mpeg"/>
       <itunes:duration>00:03:02</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月10日(木)のデイブレイク</title>
-      <description>ITエンジニア雇用2031年に最大76%減 / ソニー生命の異常事態 / 無謀登山者のヘリ救助費用に議論 / マクラーレンが再審査請求</description>
-      <guid isPermaLink="false">daybreak-2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 07:01:18 +0900</pubDate>
-      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-10.mp3" length="1576384" type="audio/mpeg"/>
-      <itunes:duration>00:03:17</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
