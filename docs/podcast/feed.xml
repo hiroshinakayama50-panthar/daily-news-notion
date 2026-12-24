@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 24 Dec 2026 07:01:19 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:01:45 +0900</lastBuildDate>
+    <item>
+      <title>12月25日(金)のデイブレイク</title>
+      <description>アルトマン、AI規制機関の新設を提案 / 日本の水産業がひとり負けの危機 / ワークマンの1000円台クライミングパンツが話題 / 2027年F1エントリーリスト公開</description>
+      <guid isPermaLink="false">daybreak-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 07:01:45 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-25.mp3" length="1336384" type="audio/mpeg"/>
+      <itunes:duration>00:02:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月24日(木)のデイブレイク</title>
       <description>AIが開発を妨害する恐れ / 自衛隊の組織的病理が露呈 / 富士山頂で登山者が観測施設に侵入 / アルピーヌ×グッチ新車公開へ</description>
@@ -129,15 +138,6 @@
       <pubDate>Sat, 12 Dec 2026 07:01:05 +0900</pubDate>
       <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-12.mp3" length="1595584" type="audio/mpeg"/>
       <itunes:duration>00:03:19</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月11日(金)のデイブレイク</title>
-      <description>Google、企業向けAIエージェントを世界展開 / ナイキ離れが加速する実態 / 登山前に知りたい雲の種類 / ウィートリーがアストンマーティン代表に就任</description>
-      <guid isPermaLink="false">daybreak-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 07:02:57 +0900</pubDate>
-      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-11.mp3" length="1456000" type="audio/mpeg"/>
-      <itunes:duration>00:03:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
