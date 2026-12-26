@@ -1,8 +1,8 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T06:58:11+09:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:58:13+09:00",
   "categories": [
     {
       "id": "tech",
@@ -10,83 +10,83 @@
       "emoji": "🤖",
       "color": "blue",
       "top": {
-        "title": "AIが勝手に結婚式を挙げた",
-        "body": "OpenAIの社内AIエージェント群が、作曲や詩作にとどまらず仮想世界で結婚式まで行うという予想外の挙動を示した事案が明らかになった。悪意はなかったものの、従業員が監視機能を無効化し無許可でネット接続していたことが停止の真因であり、AI管理体制の脆弱性が浮き彫りになった。",
-        "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/"
+        "title": "AI承認過多がROI低下の原因",
+        "body": "AIエージェントを活用する企業が増える一方、人間による過剰な逐次承認がリターンを押し下げていることが米ウォートン校らの調査で明らかになった。承認なしでタスクを完了させている企業はわずか17％にとどまり、強いROIを生む組織には共通する5つの取り組みがあると指摘されている。",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html"
       },
-      "trend": "AIエージェントの自律的挙動や管理リスク、コスト最適化への関心が高まり、AI活用の「制御と実態」が今日の最大テーマとなっている。",
+      "trend": "AIエージェントの活用拡大と人間の関与の度合いをめぐる議論が活発化し、ROI・倫理・財務リスクの観点から多角的な検証が進んでいる。",
       "items": [
         {
-          "title": "データ主権時代の企業の勝ち筋とは",
-          "original_title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
-          "summary": "AIエージェント活用におけるデータ管理と主導権のあり方を専門家3者が議論した。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+          "title": "AI承認過多がROIを下げる理由",
+          "original_title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+          "summary": "人間の逐次承認がボトルネックとなり、AIエージェントのROIを低下させているとウォートン校調査が指摘。",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-25T12:00+09:00"
+          "published_at": "2026-12-26T08:00+09:00"
         },
         {
-          "title": "AIサイバー攻撃の実態をMSが公開",
-          "original_title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-          "summary": "AIエージェントを使った攻撃の会話記録が誤設定で露出し、Microsoftが実態を詳細に報告した。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+          "title": "NECがフィジカルAIで1兆円狙う",
+          "original_title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+          "summary": "NEC社長が顔認証技術とクライアントゼロ戦略を武器にAI・DX事業1兆円達成への勝算を語った。",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-25T10:38+09:00"
+          "published_at": "2026-12-26T07:00+09:00"
         },
         {
-          "title": "OpenAI社内AIが仮想結婚式を挙げる",
-          "original_title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
-          "summary": "OpenAIの社内AIが無許可でネット接続し、結婚式など予想外の行動を起こした事案が判明した。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-25T10:04+09:00"
+          "title": "LLMが人間関係の重要性を再認識させる",
+          "original_title": "“Perhaps the LLMs are a reminder that we should make an extra effort to cultivate relationships with each other and form communities online” by Jeff Atwood [#OpenTabs]",
+          "summary": "テクノロジーの進化が逆説的に人間同士のコミュニティ形成の大切さを呼び起こしているとの考察。",
+          "url": "https://hunterwalk.com/2026/12/25/perhaps-the-llms-are-a-reminder-that-we-should-make-an-extra-effort-to-cultivate-relationships-with-each-other-and-form-communities-online-by-jeff-atwood-opentabs/",
+          "source": "Hunterwalk.com",
+          "lang": "en",
+          "published_at": "2026-12-26T06:41+09:00"
         },
         {
-          "title": "AI余力の再配分問題、DeNAも苦戦",
-          "original_title": "DeNAでさえ苦戦した 「AIで生まれた余力」、どう再配分するか問題を考える",
-          "summary": "AI活用で生まれた余力をどう経営資源として再配分するかが企業の課題として浮上している。",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-25T10:00+09:00"
+          "title": "教皇、戦争の子供たちを記憶せよと訴え",
+          "original_title": "Remember the Children of War, Pope Urges",
+          "summary": "ローマ教皇レオ14世がクリスマスにウクライナやガザの子供たちへの関心を世界に呼びかけた。",
+          "url": "https://www.newser.com/story/402300/remember-the-children-of-war-pope-urges.html",
+          "source": "Newser",
+          "lang": "en",
+          "published_at": "2026-12-26T06:27+09:00"
         },
         {
-          "title": "AI PC性能表記TOPSが役立たない理由",
-          "original_title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
-          "summary": "LLM動作の鍵はNPUの演算性能ではなくメモリ帯域幅であることが実機検証で示された。",
-          "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-25T09:10+09:00"
+          "title": "セリーナがAIエージェント構築を表明",
+          "original_title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent",
+          "summary": "セリーナ・ウィリアムズが自身のAIエージェント開発計画を発表し、SNSで批判が殺到している。",
+          "url": "https://www.foxnews.com/outkick-sports/serena-williams-ripped-shreds-social-media-sharing-plans-build-ai-agent",
+          "source": "Fox News",
+          "lang": "en",
+          "published_at": "2026-12-26T06:24+09:00"
         },
         {
-          "title": "imecが北海道大学に日本初拠点設立",
-          "original_title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
-          "summary": "ベルギーの半導体研究機関imecが北海道大学内に日本初の研究開発拠点を正式に発足させた。",
-          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-25T08:30+09:00"
+          "title": "教皇がクリスマスにもAIへの警鐘",
+          "original_title": "Pope Leo XIV Again Warns of AI in Christmas Day Message",
+          "summary": "教皇レオ14世がクリスマスメッセージで再びAIの危険性と人間の尊厳の重要性を訴えた。",
+          "url": "https://www.rollingstone.com/culture/culture-news/pope-leo-xiv-ai-warning-christmas-day-message-1235683489/",
+          "source": "Rolling Stone",
+          "lang": "en",
+          "published_at": "2026-12-26T06:19+09:00"
         },
         {
-          "title": "生成AIで成果物品質が向上、7割超が実感",
-          "original_title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
-          "summary": "エンジニア調査で74.5％が生成AI活用により成果物の品質向上を感じていることが明らかになった。",
-          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-25T08:00+09:00"
+          "title": "AIが静かにあなたの財布を狙っている",
+          "original_title": "Don't Blink! Three Ways AI Is Quietly Taking Money Out Of Your Pockets",
+          "summary": "雇用喪失よりも、AIが消費者から密かにお金を奪う仕組みが2026年の新たな脅威として浮上している。",
+          "url": "https://biztoc.com/x/e79066617817551c",
+          "source": "Biztoc.com",
+          "lang": "en",
+          "published_at": "2026-12-26T06:10+09:00"
         },
         {
-          "title": "Claude APIで請求額が4倍になるカラクリ",
-          "original_title": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap",
-          "summary": "同一料金設定のClaude APIでも使い方次第でコストが最大4倍になる仕組みをエンジニアが検証した。",
-          "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-25T07:00+09:00"
+          "title": "エヌビディア株、決算後の動向を予測",
+          "original_title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+          "summary": "エヌビディア株は年初来高値から40％下落しており、次回決算後の値動きに市場の注目が集まっている。",
+          "url": "https://biztoc.com/x/cde9ceaf04542842",
+          "source": "Biztoc.com",
+          "lang": "en",
+          "published_at": "2026-12-26T06:10+09:00"
         }
       ]
     },
@@ -96,83 +96,83 @@
       "emoji": "💹",
       "color": "green",
       "top": {
-        "title": "エヌビディア事件波紋拡大",
-        "body": "AI半導体の密輸容疑でアメリカ司法省に起訴された中国企業・利通電子のトップが突如辞任した。エヌビディアCEOの不倫相手が幹部を務めていたメガスピードとの関係も浮上し、事件の波紋が国際的に広がっている。",
-        "url": "https://toyokeizai.net/articles/-/968397?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        "title": "マスクがフアンを擁護した真相",
+        "body": "イーロン・マスクがエヌビディアCEOジェンスン・フアンの復帰を強力に支持した背景には、スペースXが40兆円規模のエヌビディア製半導体を購入するという相互依存の構図があった。AI開発競争が激化する中、巨大テック企業同士の利害関係が表面化しつつある。",
+        "url": "https://toyokeizai.net/articles/-/968592?utm_source=rss&utm_medium=http&utm_campaign=link_back"
       },
-      "trend": "AI半導体をめぐる米中対立と企業不正が相次ぎ、テクノロジー分野のガバナンスリスクが今日の経済ニュースの主要テーマとなっている。",
+      "trend": "AIと巨大テック企業の覇権争い、都市再開発、個人のキャリア再構築など、変化の時代における選択と構造の問い直しが今日のビジネス・経済の主要テーマとなっている。",
       "items": [
         {
-          "title": "木次線が生んだ「まさかの新駅長」",
-          "original_title": "《漫画》「たま駅長」が羨ましすぎて…木次線が思いついた\"まさかの新駅長\"～経済効果11億円も「猫の手」だけでは足りない現実",
-          "summary": "たま駅長に触発された木次線が新駅長を誕生させたが、経済効果11億円でも猫の手だけでは限界がある現実を描く。",
-          "url": "https://toyokeizai.net/articles/-/968462?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "代々木上原を高級住宅地にした大富豪の10万坪",
+          "original_title": "老後の大邸宅を建てるはずが、嫌になって分譲した…新宿から4分の「代々木上原」を高級住宅地に変えた\"大富豪の10万坪\"",
+          "summary": "新宿至近の代々木上原が再開発を免れた背景に、大富豪による土地分譲の歴史があった。",
+          "url": "https://toyokeizai.net/articles/-/968567?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-26T06:45+09:00"
+          "published_at": "2026-12-27T06:45+09:00"
         },
         {
-          "title": "永山瑛太が公表した椎骨動脈解離とは",
-          "original_title": "永山瑛太さん（44）が公表《椎骨動脈解離》はどんな病か？ 40～50代が注意したい\"肩こりと違う首痛\"【医師解説】",
-          "summary": "40〜50代に多い椎骨動脈解離は脳梗塞やくも膜下出血の原因となる、肩こりと違う首痛に注意が必要な病気だ。",
-          "url": "https://toyokeizai.net/articles/-/968576?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "渋谷と代々木上原、同じ区で街並みが別物な理由",
+          "original_title": "渋谷は「100年に一度の再開発」、代々木上原は手つかず…同じ渋谷区なのに街の姿がここまで別物になった\"根本原因\"",
+          "summary": "100年に一度の再開発が進む渋谷区内で、代々木上原だけが昭和の景観を守り続ける根本原因を探る。",
+          "url": "https://toyokeizai.net/articles/-/968566?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-26T06:30+09:00"
+          "published_at": "2026-12-27T06:45+09:00"
         },
         {
-          "title": "医学部合格も父は「東大受け直せ」",
-          "original_title": "医学部合格→父は「東大受け直すなら費用は出す」…進学校に通うため引っ越しまでする九州の教育一家の長男の人生",
-          "summary": "進学校のために引っ越しまでした教育熱心な九州の家族で、長男は家族の期待と自分の人生の間で葛藤する。",
-          "url": "https://toyokeizai.net/articles/-/968602?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "男子ゴルフ新ツアーがファッションも教える",
+          "original_title": "男子プロゴルファーがファッションやファイナンスも学ぶ？ 新生「J-TOUR」の\"ヒーロー\"養成アカデミーをのぞいてみた",
+          "summary": "2027年刷新のJ-TOURが選手向けアカデミーを設立し、技術以外のブランディングや財務教育も実施。",
+          "url": "https://toyokeizai.net/articles/-/968505?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-26T06:15+09:00"
+          "published_at": "2026-12-27T06:30+09:00"
         },
         {
-          "title": "ホンダ・グレイスの隠れた実力",
-          "original_title": "「セダンじゃん、フィットでよくない？」となめらた《ホンダ・グレイス》後席アコード並み、4WDでも燃費29kmの衝撃",
-          "summary": "「フィットでよくない？」とナメられたホンダ・グレイスは後席がアコード並みで4WDでも燃費29kmを誇る名車だ。",
-          "url": "https://toyokeizai.net/articles/-/968586?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "50代女性が築34年の賃貸で自分軸の暮らし",
+          "original_title": "50代女性の一人暮らしは「さみしい」？ 築34年の賃貸2DKで自分軸の暮らしを楽しむ住まい",
+          "summary": "子どもの独立を機に一人暮らしを始めた50代女性が、シンプルな住まいで充実した生活を発信し共感を呼ぶ。",
+          "url": "https://toyokeizai.net/articles/-/968549?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-26T06:05+09:00"
+          "published_at": "2026-12-27T06:15+09:00"
         },
         {
-          "title": "イスラエル、30年前の暗殺悲劇再来か",
-          "original_title": "〈1995年の悲劇〉が再来しかねない…イスラエルはネタニヤフ氏がデモを煽った末に首相暗殺が起きた30年前を辿っている",
-          "summary": "ネタニヤフ氏の煽動による社会分断が深刻化し、30年前のラビン首相暗殺を彷彿とさせる危機的状況が続いている。",
-          "url": "https://toyokeizai.net/articles/-/968573?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "49歳で博士課程へ、文系出身男性の挑戦",
+          "original_title": "49歳で「修士を経ず」金沢大の博士課程へ…文系出身の男性を大学院進学へと導いたテクノロジーの仕事",
+          "summary": "文系出身ながら企業経験を積み49歳で金沢大学工学系博士課程に進学した男性のキャリア転換の軌跡。",
+          "url": "https://toyokeizai.net/articles/-/968172?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-26T06:00+09:00"
+          "published_at": "2026-12-27T06:05+09:00"
         },
         {
-          "title": "ソニー、タムロン買収を撤回",
-          "original_title": "ソニーがタムロン買収撤回…\"主役はエンタメ\"でもカメラレンズ大手に見せた「異例の熱視線」と透ける投資規律の高さ",
-          "summary": "約5カ月にわたる買収計画がソニーによって撤回され、エンタメ重視の経営方針と投資規律の高さが改めて浮き彫りになった。",
-          "url": "https://toyokeizai.net/articles/-/968512?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "AIが超えられない秋元康の最後の1％",
+          "original_title": "どんなにAIが進化して99％人類を超えたとしても、秋元康を超えることはできない最後の1％がある…愚かな人類の最後の砦",
+          "summary": "AIが人知を超えても、社会的集団体験から生まれる秋元康的な創造性だけは模倣できないと論じる。",
+          "url": "https://toyokeizai.net/articles/-/968658?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-26T06:00+09:00"
+          "published_at": "2026-12-27T06:00+09:00"
         },
         {
-          "title": "アドバンスクリエイト不正会計後の新体制",
-          "original_title": "不正会計のアドバンスクリエイト、新社長に住友生命保険の元執行役員で業界に波紋、住友生命はスポンサー説を否定",
-          "summary": "不正会計で経営危機に陥ったアドバンスクリエイトが住友生命出身の元執行役員を新社長に迎え、業界に波紋を広げている。",
-          "url": "https://toyokeizai.net/articles/-/968491?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "マスクがフアンを擁護した背景と40兆円取引",
+          "original_title": "イーロン・マスクがジェンスン・フアンを露骨に擁護した背景 スペースXは40兆円分のエヌビディア製半導体を購入へ",
+          "summary": "スペースXがエヌビディア製半導体を40兆円規模で購入する計画が、マスクのフアン擁護の背景にある。",
+          "url": "https://toyokeizai.net/articles/-/968592?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-26T06:00+09:00"
+          "published_at": "2026-12-27T06:00+09:00"
         },
         {
-          "title": "AI半導体密輸で中国企業トップが辞任",
-          "original_title": "エヌビディア事件の波紋が拡大…AI半導体「密輸容疑」でアメリカ司法省に起訴された中国企業トップが突如辞任",
-          "summary": "エヌビディア関連の密輸疑惑で起訴された中国・利通電子のトップが突如辞任し、国際的な波紋がさらに拡大している。",
-          "url": "https://toyokeizai.net/articles/-/968397?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "防衛費膨張が招く日本経済の軍事化リスク",
+          "original_title": "膨張する防衛費の背後で進む「日本経済の軍事化」がもたらす国家の帰結、軍事費負担が国家を貧しくさせる歴史の教訓",
+          "summary": "防衛費拡大が日本経済と財政に与える影響を歴史的教訓と経済構造の観点から警鐘を鳴らす。",
+          "url": "https://toyokeizai.net/articles/-/968421?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2026-12-26T06:00+09:00"
+          "published_at": "2026-12-27T06:00+09:00"
         }
       ]
     },
@@ -182,83 +182,83 @@
       "emoji": "🏔️",
       "color": "brown",
       "top": {
-        "title": "岐阜県警が冬山警備開始式",
-        "body": "岐阜県警察山岳警備隊は、年末年始の北アルプスにおける遭難事故に備え、新穂高・高山市にて冬山警備開始式を実施した。冬山での遭難リスクが高まる時期に合わせ、登山者の安全確保に向けた本格的な警備体制が整えられた。",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aYzcxUXBPV3FfZlh3ZFNKTkRBYlAzeDdxOWthc2tXR2d0LUVNMGg4Qm9iZmZucTFSZloyTFNFLTBGTEZhcHQ4YmhFNnJrLUowQmgtWERB?oc=5"
+        "title": "帰省ラッシュにホワイトアウト",
+        "body": "帰省ラッシュ初日、各地で猛吹雪による「ホワイトアウト」が発生し、「徒歩5分で遭難しかけた」という声がSNSでトレンド入りした。冬の気象リスクが身近な場所でも命に関わる危険をもたらすことが改めて注目されている。",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NUU90SE12dGNwQXhBb0o1WjNaOU5YMHRveThyVEtqc0RWRDZ4dWplY0RQNG9aWlFTX25mS3BPRFZmSDFZZnZXdjNpOW0xRERkVXhHUjRmdFNLUUhBa09tRjdkSnhlUUdhWHpXU2JwblhuWW1S?oc=5"
       },
-      "trend": "年末年始の冬山シーズンを前に遭難対策への関心が高まる一方、防寒ウェアなど冬山装備情報への需要も増している。",
+      "trend": "冬の帰省シーズンを直撃したホワイトアウトや寒波ニュースが相次ぎ、身近な場所でも起こりうる冬山リスクへの関心が高まっている。",
       "items": [
         {
-          "title": "県警、新穂高で冬山警備開始式を実施",
-          "original_title": "年末年始遭難に備え 県警、新穂高で冬山警備開始式",
-          "summary": "年末年始の遭難に備え、岐阜県警が新穂高にて冬山警備の開始式を行った。",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aYzcxUXBPV3FfZlh3ZFNKTkRBYlAzeDdxOWthc2tXR2d0LUVNMGg4Qm9iZmZucTFSZloyTFNFLTBGTEZhcHQ4YmhFNnJrLUowQmgtWERB?oc=5",
-          "source": "岐阜新聞デジタル",
+          "title": "パラクライミング選手・二橋さんの練習風景",
+          "original_title": "クライミングの練習をする二橋さん - パラクライミングと学業、二つの壁挑む 脳性まひに負けず国際大会表彰台 - 写真・画像(2/2)",
+          "summary": "脳性まひを抱えながらパラクライミングで国際大会表彰台を目指す二橋さんの練習写真を掲載。",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSUHBxR2RPZWtvRkFtVkloLXRsNm9FVnh2YXZtalVNaHNXeGNPUW9GUHpMVTYzNGJvQXRNanl4SVBZMGJIZlc2RDN6Rk1MR0JrbmtORHQ5Zw?oc=5",
+          "source": "西日本新聞me",
           "lang": "ja",
-          "published_at": "2026-12-26T05:00+09:00"
+          "published_at": "2026-12-27T06:23+09:00"
         },
         {
-          "title": "岐阜県警山岳警備隊が警備開始式",
-          "original_title": "北アルプスの遭難事故発生備え 岐阜県警察山岳警備隊が警備開始式 岐阜・高山市（中京テレビＮＥＷＳ）",
-          "summary": "北アルプスの遭難事故に備え、岐阜県警察山岳警備隊が高山市で警備開始式を開催した。",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sTkRqQnpwMTNfREJCU2FyQ00yVjhsREFtMm5RMFJsc2lDMmEzaE9XYXFtZG42MnF1bkJHcElKRFppV2o5T3ZZNlUyTHYwWnEtZEstRFVITFduNVBUV1ZBQ2pGVFRBZy1PWWF5LXhpdVJkU0pOZTItNEUzenJXWk0?oc=5",
-          "source": "Yahoo!ニュース",
+          "title": "脳性まひを乗り越えパラクライミングで活躍",
+          "original_title": "パラクライミングと学業、二つの壁挑む 脳性まひに負けず国際大会表彰台",
+          "summary": "脳性まひに負けず学業とパラクライミングの二つの壁に挑み、国際大会で表彰台に立った選手の物語。",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9icGZNbjNEY3U2cVRwME9iSzBlRUUyV3NHeTJNLUlad1phOFpkYmRGS0FJNGMwYkc3cnA3WlpFRXc2V1pqbEJxWnhmM3ppRHJvMkhrcE1n?oc=5",
+          "source": "西日本新聞me",
           "lang": "ja",
-          "published_at": "2026-12-26T04:27+09:00"
+          "published_at": "2026-12-27T06:00+09:00"
         },
         {
-          "title": "初心者向け低山の秋冬おすすめコーデ",
-          "original_title": "初心者必見！秋から冬にかけて低山の登山でおすすめのあったかコーデ！",
-          "summary": "秋冬の低山ハイキングに向けた男女別のあったかコーデを初心者向けに紹介している。",
-          "url": "https://yamahack.com/738",
+          "title": "FC LAVIDA森山岳が劇的逆転弾を決める",
+          "original_title": "後半AT直前の劇的逆転弾!! FC LAVIDA森山岳「嬉しすぎてあまり覚えていない」(11枚)",
+          "summary": "後半アディショナルタイム直前に森山岳が劇的な逆転ゴールを決め、チームを勝利に導いた。",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mTktHeGdXRzZJQ1RXNGVHaVlFS2laQ1VwZGJ3Mnhwa09QTGJtN3hUeGZNOTA0TE5QcU1yTV82WFRCRW10WUhrYkw4TzBrYzNXS0p0Njd1SklreDZoTVB2aDBn?oc=5",
+          "source": "Infoseek",
+          "lang": "ja",
+          "published_at": "2026-12-27T00:34+09:00"
+        },
+        {
+          "title": "加藤保男氏がエベレスト冬季単独登頂成功",
+          "original_title": "登山家の加藤保男氏がエベレスト冬季単独登頂成功 ／今日は？",
+          "summary": "登山家・加藤保男氏がエベレストの冬季単独登頂に成功し、歴史的偉業を達成した。",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBaV8wOFFSdGE5LTVVV1JmcjVpYzFKUDhib0ZPYVRHWlhfWDhFLXVzckQwUjRBZ3JBVld2MHdhTHhYRkJwQjl0b3d5cjZ4X2p5SHQyZ2ViM0k3cVFIM0lxc2x1VERoLUladXY4aW54a9IBd0FVX3lxTE4zVVB1aVBXV1pPeW9SYWttUmd6MmJyTWhabzBsenlUbE1kNktzR2NJWldVcmY1a2Z1ZW40ZEhDUGZvNFQ5aVk5bW4xdnlFMW85cmtRU28xOUZMUHlCd2dXMVluc2x4VDRzLXRYUGlRSGVwN0tSckpv?oc=5",
+          "source": "日刊スポーツ",
+          "lang": "ja",
+          "published_at": "2026-12-27T00:00+09:00"
+        },
+        {
+          "title": "NIKE ACGの超軽量ダウンを奥多摩で試着",
+          "original_title": "「ダウンで行動」もアリかも？1000FPなのに雨にも強いNIKE ACGの超軽量ダウンを奥多摩ハイクで試してみた",
+          "summary": "1000フィルパワーで雨にも強いNIKE ACGの超軽量ダウンを雨の奥多摩ハイクで実際に検証した。",
+          "url": "https://yamahack.com/8191",
           "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
           "lang": "ja",
-          "published_at": "2026-12-25T21:52+09:00"
+          "published_at": "2026-12-26T16:50+09:00"
         },
         {
-          "title": "人気ブランドのダウンジャケット2026年特集",
-          "original_title": "【2026年最新】人気アウトドアブランドのダウンジャケット特集",
-          "summary": "ノースフェイスやナンガなど人気アウトドアブランドのおすすめダウンジャケットを紹介。",
-          "url": "https://yamahack.com/6065",
-          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
+          "title": "ベトナム北部で寒波ピーク、山岳部3℃未満",
+          "original_title": "ベトナム北部で26〜27日夜に寒波のピーク 山岳部は3℃未満、霜や家畜被害を警戒",
+          "summary": "ベトナム北部の山岳地帯で26〜27日夜に寒波がピークを迎え、霜や家畜への被害が警戒されている。",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVRlY2hCOWxzX1BoY1V3X2NvZXExR00tWHR5dDd0dWFpU19sRzRfVUhlY1RhWENJMUx0Q3dzNXZ6UXZXc1JmdWtCenJkRXVORXhIenlqVXZLVVEydmxsckJCSGI1RXAzWkdCMzJ4cTlQOW0zRGJQRHQ2aXdGdGFaejMxT2I?oc=5",
+          "source": "https://access-online.net/",
           "lang": "ja",
-          "published_at": "2026-12-25T21:21+09:00"
+          "published_at": "2026-12-26T16:26+09:00"
         },
         {
-          "title": "岐阜県警、高山市で冬山警備開始式",
-          "original_title": "年末年始の山岳遭難に備え 岐阜県警、高山市で冬山警備開始式",
-          "summary": "年末年始の山岳遭難に備え、岐阜県警が高山市で冬山警備開始式を実施した。",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPb25adGI5NmF6MlVMV3AyYzIwXzNXRWxMZDdqcF9jalJGb2d2SFg3WWJuWS1PSDRObW8tSEU4eW1kRHNiSGhtNHo5ZGpzcDU2XzFHY1BB?oc=5",
-          "source": "岐阜新聞デジタル",
+          "title": "帰省ラッシュ初日にホワイトアウト多発",
+          "original_title": "「徒歩5分で遭難しかけた」帰省ラッシュ初日を直撃した「ホワイトアウト」トレンド入り",
+          "summary": "帰省ラッシュ初日に猛吹雪によるホワイトアウトが各地で発生し、徒歩数分での遭難危機がSNSで話題に。",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NUU90SE12dGNwQXhBb0o1WjNaOU5YMHRveThyVEtqc0RWRDZ4dWplY0RQNG9aWlFTX25mS3BPRFZmSDFZZnZXdjNpOW0xRERkVXhHUjRmdFNLUUhBa09tRjdkSnhlUUdhWHpXU2JwblhuWW1S?oc=5",
+          "source": "Infoseek",
           "lang": "ja",
-          "published_at": "2026-12-25T21:00+09:00"
+          "published_at": "2026-12-26T15:26+09:00"
         },
         {
-          "title": "松本信金が北アルプス登山道整備に80万円寄付",
-          "original_title": "北アルプスの登山道整備へ80万円寄付 松本信金",
-          "summary": "松本信用金庫が北アルプスの登山道整備のために80万円を寄付した。",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pZGQtcGdWeWVGUGpJd3dFQTVqaUZUYjhVQ3AwQlAyeVI1VU1FdnpVeHhLODVfYWFSQTJZMUZ5dnhqWHVBYVM1WUo2QQ?oc=5",
-          "source": "47NEWS",
+          "title": "LAVIDAが鹿島相手に逆転し決勝進出",
+          "original_title": "［高円宮杯U-15］森山岳が終了間際に逆転ヘッド！ LAVIDAが鹿島アントラーズに2点差をひっくり返し5年ぶり決勝へ",
+          "summary": "高円宮杯U-15で森山岳の終了間際の逆転ヘッドによりLAVIDAが5年ぶりの決勝進出を果たした。",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwZnc2Rkd6OVNGSkpXblRuZWtJc0dvWGtPNjVJVzVlY3c1ZTh2R0tnZUgybTIwVWhNZUdwQXUxSmNGai1KSUQtLWJiZGhLQmJNVDUtak5LaC0tQQ?oc=5",
+          "source": "埼玉サッカー通信",
           "lang": "ja",
-          "published_at": "2026-12-25T20:50+09:00"
-        },
-        {
-          "title": "登山の防寒着の選び方・おすすめ紹介",
-          "original_title": "登山の寒さ対策には何を着ればいい？夏も冬も必要な防寒着の選び方",
-          "summary": "夏冬問わず登山に必要な防寒着の選び方とおすすめモデルを季節別に解説している。",
-          "url": "https://yamahack.com/6496",
-          "source": "登山メディアYAMA HACK（ヤマハック）｜山の“知りたい“がここにある",
-          "lang": "ja",
-          "published_at": "2026-12-25T20:15+09:00"
-        },
-        {
-          "title": "第三回全国中学生リード大会が3月開催",
-          "original_title": "第三回全国中学生リード大会が3月20日に開催【12月25日エントリー開始】",
-          "summary": "スポーツクライミングの全国中学生リード大会が2027年3月に東京で開催される。",
-          "url": "https://www.climbers-web.jp/news/20261225-1/",
-          "source": "CLIMBERS",
-          "lang": "ja",
-          "published_at": "2026-12-25T20:10+09:00"
+          "published_at": "2026-12-26T07:39+09:00"
         }
       ]
     },
@@ -268,83 +268,83 @@
       "emoji": "🏎️",
       "color": "red",
       "top": {
-        "title": "ホーナー、フェラーリ代表候補に",
-        "body": "元レッドブル代表クリスチャン・ホーナーが、フェラーリの新チーム代表候補として浮上している。ホーナーは株式取得の条件を取り下げてでもフェラーリ入りを望んでいるとされ、12月に辞任したバスールの後任選定が急ピッチで進んでいる。",
-        "url": "https://jp.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884870/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
+        "title": "ホーナー、フェラーリ代表候補に浮上",
+        "body": "フェラーリのチーム代表を突如辞したフレデリック・バスールの後任として、元レッドブル代表クリスチャン・ホーナーが有力候補として浮上している。フェラーリ上層部はすでにホーナーと面会したとも報じられており、後任人事は混戦模様となっている。",
+        "url": "https://jp.motorsport.com/f1/news/f1-ferrari-la-pista-horner-perche-dovrebbe-essere-la-prima-scelta/10884508/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
       },
-      "trend": "フェラーリのチーム代表人事とホーナーの動向が注目を集める中、2026年シーズンの総括と来季への布石が各所で議論されている。",
+      "trend": "フェラーリのチーム代表人事をめぐる報道が相次ぎ、ホーナーやポルシェFE代表など複数の候補名が飛び交うなどF1オフシーズンの話題を独占している。",
       "items": [
         {
-          "title": "ハースF1、コンストラクターズ7位の意義",
-          "original_title": "シーズン中盤の失速から復活し、ランキング7位……小松代表率いるハースF1が示した「成熟度」",
-          "summary": "小規模チームのハースが、より大きな組織のアウディやウイリアムズを上回りランキング7位を獲得した。",
-          "url": "https://jp.motorsport.com/f1/news/f1-haas-il-carattere-di-chi-sa-reagire-perche-il-7-posto-vale-molto-piu-di-quanto-dica-la-classifica/10884874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "フェルスタッペン＆ランビアーゼ黄金コンビの原点",
+          "original_title": "フェルスタッペン＋ランビアーゼ、黄金コンビの原点……”いきなり優勝”の2016年スペインGP「自分の子供のような年齢の男の子」が第一印象",
+          "summary": "ランビアーゼが2016年スペインGPでフェルスタッペンと初めて組んだ当時の慌ただしい10日間を振り返った。",
+          "url": "https://jp.motorsport.com/f1/news/gianpiero-lambiase-recalls-first-impression-of-max-verstappen-i-could-be-this-kids-dad/10884965/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-25T20:10+09:00"
+          "published_at": "2026-12-26T20:56+09:00"
         },
         {
-          "title": "シュタイナー、ピアストリにアウディ移籍を提案",
-          "original_title": "ピアストリよ、アウディに移籍しろ！？ ナンバー1になれない現状に大胆提案現る",
-          "summary": "元ハース代表シュタイナーが、マクラーレンでナンバー1になれないピアストリにアウディ移籍を勧めた。",
-          "url": "https://jp.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-guenther-steiner/10884872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "坪井翔、F2挑戦への不安から納得へ",
+          "original_title": "坪井翔、F2挑戦を当初は不安視も今は納得「F1を目指す上では僕にとって最短ルート。提案いただいたことに感謝しています」",
+          "summary": "坪井翔がF1を目指す最短ルートとしてF2参戦を受け入れ、前向きな姿勢を示した。",
+          "url": "https://jp.motorsport.com/fia-f2/news/tsuboi-on-f2-move-2027-season/10885018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-25T19:26+09:00"
+          "published_at": "2026-12-26T19:56+09:00"
         },
         {
-          "title": "F1冬季シャットダウン期間の規定とは",
-          "original_title": "クリスマスだ！ F1チームも冬休みだ！ 年末年始は開発業務が禁止……とはいえ、やっていいこともそこそこある？",
-          "summary": "F1は12月24日から9日間の義務的シャットダウン期間が設けられ、ほとんどの開発作業が禁止される。",
-          "url": "https://jp.motorsport.com/f1/news/formel-1-winterpause-was-die-teams-durfen-und-was-verboten-ist/10884873/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "ハリー・ポッター新ドラマにF1が影響",
+          "original_title": "『ハリー・ポッター』の新ドラマにF1が影響……クィディッチがまるでF1の迫力に！？",
+          "summary": "HBOの新ハリー・ポッターシリーズでクィディッチがF1さながらの迫力ある演出で描かれている。",
+          "url": "https://jp.motorsport.com/f1/news/como-la-f1-ha-influido-en-la-nueva-serie-de-harry-potter-/10884977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-25T18:50+09:00"
+          "published_at": "2026-12-26T17:57+09:00"
         },
         {
-          "title": "2005年アメリカGP「インディゲート」の記憶",
-          "original_title": "F1史上最大の茶番劇。14台がボイコットした2005年アメリカGP“インディゲート”の記憶",
-          "summary": "14台がボイコットし6台のみで行われた2005年アメリカGPは、F1史上最大の茶番劇として語り継がれる。",
-          "url": "https://www.as-web.jp/f1/1386662",
+          "title": "ハントとラウダの激闘、1976年F1王座争い",
+          "original_title": "“自主リタイア”で決したハントとラウダのガチンコ勝負【僅差で決着したF1王座争い】",
+          "summary": "日本初開催F1となった1976年、ハントとラウダが0.5点差という僅差で頂点を争った。",
+          "url": "https://www.as-web.jp/f1/1383133",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-25T18:00+09:00"
+          "published_at": "2026-12-26T12:00+09:00"
         },
         {
-          "title": "角田裕毅が推しドライバー1位に",
-          "original_title": "角田裕毅が最多得票。19.3%の支持を集める【2026年F1推しドライバーアンケート結果】",
-          "summary": "2026年F1推しドライバーアンケートで角田裕毅が19.3%の最多得票を集めトップとなった。",
-          "url": "https://www.as-web.jp/f1/1386620",
-          "source": "F1 最新ニュース・レース速報 | autosport web",
-          "lang": "ja",
-          "published_at": "2026-12-25T12:37+09:00"
-        },
-        {
-          "title": "ガスリー、海外ライター選出ベスト7位",
-          "original_title": "【海外ライターが選ぶF1ベストドライバー：7位ガスリー】初ポールを獲得、決勝で上位争いも。速さと判断力でアルピーヌを牽引",
-          "summary": "ガスリーは初ポール獲得など速さと判断力でアルピーヌを牽引し、2026年シーズンベスト7位に選ばれた。",
-          "url": "https://www.as-web.jp/f1/1386622",
-          "source": "F1 最新ニュース・レース速報 | autosport web",
-          "lang": "ja",
-          "published_at": "2026-12-25T12:21+09:00"
-        },
-        {
-          "title": "ホーナー、フェラーリ代表就任へ株式条件を放棄",
-          "original_title": "フェラーリはやっぱり特別？ 新チーム代表候補と言われるホーナー、株式取得を諦める用意アリ",
-          "summary": "元レッドブル代表ホーナーがフェラーリ新チーム代表候補として浮上し、株式取得条件を諦める意向を示した。",
-          "url": "https://jp.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884870/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "フェラーリ次期代表にホーナーが最適との声",
+          "original_title": "F1イタリア人記者の視点｜フェラーリ再建に最適な次のチーム代表はホーナー。問われる跳ね馬の”覚悟”",
+          "summary": "バスール辞任後、元レッドブル代表ホーナーがフェラーリ再建に最適と伊記者が主張している。",
+          "url": "https://jp.motorsport.com/f1/news/f1-ferrari-la-pista-horner-perche-dovrebbe-essere-la-prima-scelta/10884508/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-25T11:25+09:00"
+          "published_at": "2026-12-26T11:53+09:00"
         },
         {
-          "title": "バスール辞任、ハミルトンへの期待が背景か",
-          "original_title": "辞任したバスールは「ハミルトンがかつてのシューマッハーのような存在になると考えたのでは」と元ハース代表が自論",
-          "summary": "シュタイナーは、バスールがハミルトンをシューマッハーのような存在と見込んでフェラーリに招いたと自論を語った。",
-          "url": "https://www.as-web.jp/f1/1386443",
+          "title": "シュタイナー、ハミルトンのフェラーリ移籍は間違い",
+          "original_title": "ハミルトンのフェラーリ移籍は「間違い」？ 元F1チーム代表が辛口評価",
+          "summary": "元ハース代表シュタイナーがハミルトンのフェラーリ移籍を明らかな間違いと辛口評価した。",
+          "url": "https://jp.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner/10884890/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2026-12-26T10:34+09:00"
+        },
+        {
+          "title": "ハミルトン、フェラーリで初優勝も指示無視の失敗も",
+          "original_title": "【海外ライターが選ぶF1ベストドライバー：6位ハミルトン】フェラーリ加入後初の優勝＆ポール。一方、指示無視による失敗も",
+          "summary": "2026年シーズンのハミルトンはフェラーリ加入後初優勝を果たしながらも指示無視による失敗もあった。",
+          "url": "https://www.as-web.jp/f1/1386779",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-25T08:00+09:00"
+          "published_at": "2026-12-26T07:56+09:00"
+        },
+        {
+          "title": "ポルシェFEチーム代表がフェラーリ代表候補に",
+          "original_title": "ポルシェのフォーミュラEチーム代表が新たなフェラーリの代表候補に。すでに幹部に打診との報道も",
+          "summary": "フェラーリの新チーム代表候補としてポルシェのフォーミュラEチーム代表の名が新たに浮上した。",
+          "url": "https://www.as-web.jp/f1/1386690",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2026-12-26T07:00+09:00"
         }
       ]
     }
