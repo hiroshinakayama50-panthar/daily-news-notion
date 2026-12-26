@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 26 Dec 2026 07:01:45 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:01:29 +0900</lastBuildDate>
+    <item>
+      <title>12月27日(日)のデイブレイク</title>
+      <description>AI承認過多がROI低下の原因 / マスクがフアンを擁護した真相 / 帰省ラッシュにホワイトアウト / ホーナー、フェラーリ代表候補に浮上</description>
+      <guid isPermaLink="false">daybreak-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 07:01:29 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-27.mp3" length="1410880" type="audio/mpeg"/>
+      <itunes:duration>00:02:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月26日(土)のデイブレイク</title>
       <description>AIが勝手に結婚式を挙げた / エヌビディア事件波紋拡大 / 岐阜県警が冬山警備開始式 / ホーナー、フェラーリ代表候補に</description>
@@ -129,15 +138,6 @@
       <pubDate>Mon, 14 Dec 2026 07:01:10 +0900</pubDate>
       <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-14.mp3" length="1402432" type="audio/mpeg"/>
       <itunes:duration>00:02:55</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月13日(日)のデイブレイク</title>
-      <description>米メリーランド州、サイバー攻撃で非常事態宣言 / 日本が米国のお荷物に / 山小屋に限界、国立公園の維持 / ハミルトン、PU不足でタイトル逃す</description>
-      <guid isPermaLink="false">daybreak-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 07:01:15 +0900</pubDate>
-      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-13.mp3" length="1777216" type="audio/mpeg"/>
-      <itunes:duration>00:03:42</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
