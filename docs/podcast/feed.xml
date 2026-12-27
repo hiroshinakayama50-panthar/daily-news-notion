@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 27 Dec 2026 07:01:29 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:01:35 +0900</lastBuildDate>
+    <item>
+      <title>12月28日(月)のデイブレイク</title>
+      <description>履歴書にAIだまし隠し文字 / 日本AIインフラ2.4兆円投資計画 / 甲斐駒ヶ岳で滑落遭難 / アントネッリ、史上最年少F1王者に</description>
+      <guid isPermaLink="false">daybreak-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 07:01:35 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-28.mp3" length="1590016" type="audio/mpeg"/>
+      <itunes:duration>00:03:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月27日(日)のデイブレイク</title>
       <description>AI承認過多がROI低下の原因 / マスクがフアンを擁護した真相 / 帰省ラッシュにホワイトアウト / ホーナー、フェラーリ代表候補に浮上</description>
@@ -129,15 +138,6 @@
       <pubDate>Tue, 15 Dec 2026 07:01:13 +0900</pubDate>
       <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-15.mp3" length="1432768" type="audio/mpeg"/>
       <itunes:duration>00:02:59</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月14日(月)のデイブレイク</title>
-      <description>AnthropicがAI自律進化リスクを格上げ / EUが日本車を締め出し / 妙義山で62歳女性が滑落死 / F1、2030年以降の新PU規則が承認</description>
-      <guid isPermaLink="false">daybreak-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 07:01:10 +0900</pubDate>
-      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-14.mp3" length="1402432" type="audio/mpeg"/>
-      <itunes:duration>00:02:55</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
