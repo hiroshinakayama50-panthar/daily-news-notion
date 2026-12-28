@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 28 Dec 2026 07:01:35 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0900</lastBuildDate>
+    <item>
+      <title>12月29日(火)のデイブレイク</title>
+      <description>GoogleがGeminiの暗号解読利用を制限 / トヨタと日産がエンジン提携交渉 / 日本の山岳1003山の謎 / F1新規則、複雑すぎた？</description>
+      <guid isPermaLink="false">daybreak-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 07:02:10 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-29.mp3" length="1508800" type="audio/mpeg"/>
+      <itunes:duration>00:03:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月28日(月)のデイブレイク</title>
       <description>履歴書にAIだまし隠し文字 / 日本AIインフラ2.4兆円投資計画 / 甲斐駒ヶ岳で滑落遭難 / アントネッリ、史上最年少F1王者に</description>
@@ -129,15 +138,6 @@
       <pubDate>Wed, 16 Dec 2026 01:40:32 +0900</pubDate>
       <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-16.mp3" length="1609216" type="audio/mpeg"/>
       <itunes:duration>00:03:21</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月15日(火)のデイブレイク</title>
-      <description>PFNに不正アクセス発生 / ふるさと納税に静かな異変 / SNS登山39人、実習生が滑落遭難 / バスール代表がフェラーリ電撃辞任</description>
-      <guid isPermaLink="false">daybreak-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 07:01:13 +0900</pubDate>
-      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-15.mp3" length="1432768" type="audio/mpeg"/>
-      <itunes:duration>00:02:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
