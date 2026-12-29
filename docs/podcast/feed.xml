@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 29 Dec 2026 07:02:10 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:01:44 +0900</lastBuildDate>
+    <item>
+      <title>12月30日(水)のデイブレイク</title>
+      <description>PS、AI学習にユーザーデータ利用 / 国債膨張でも金利市場が静かな理由 / 18歳女子大生が北アルプスで滑落 / フェルスタッペン、引退を本気で検討していた</description>
+      <guid isPermaLink="false">daybreak-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 07:01:44 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-30.mp3" length="1495936" type="audio/mpeg"/>
+      <itunes:duration>00:03:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月29日(火)のデイブレイク</title>
       <description>GoogleがGeminiの暗号解読利用を制限 / トヨタと日産がエンジン提携交渉 / 日本の山岳1003山の謎 / F1新規則、複雑すぎた？</description>
@@ -129,15 +138,6 @@
       <pubDate>Thu, 17 Dec 2026 07:01:34 +0900</pubDate>
       <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-17.mp3" length="1727104" type="audio/mpeg"/>
       <itunes:duration>00:03:36</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月16日(水)のデイブレイク</title>
-      <description>NEC「全員AIの部署」外販へ / 消費税減税が47年ぶり逆転可決 / 山中で男性死亡、山岳救助隊が発見 / バスール代表がフェラーリを去った理由</description>
-      <guid isPermaLink="false">daybreak-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 01:40:32 +0900</pubDate>
-      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-16.mp3" length="1609216" type="audio/mpeg"/>
-      <itunes:duration>00:03:21</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
