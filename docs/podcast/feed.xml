@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 30 Dec 2026 07:01:44 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:37 +0900</lastBuildDate>
+    <item>
+      <title>12月31日(木)のデイブレイク</title>
+      <description>Google、Gemini4コード流出 / レイオフで数千万円の差 / 救助中の警察官が滑落骨折 / アントネッリ、20歳でF1王者</description>
+      <guid isPermaLink="false">daybreak-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:37 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-31.mp3" length="1506112" type="audio/mpeg"/>
+      <itunes:duration>00:03:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月30日(水)のデイブレイク</title>
       <description>PS、AI学習にユーザーデータ利用 / 国債膨張でも金利市場が静かな理由 / 18歳女子大生が北アルプスで滑落 / フェルスタッペン、引退を本気で検討していた</description>
@@ -129,15 +138,6 @@
       <pubDate>Fri, 18 Dec 2026 07:01:15 +0900</pubDate>
       <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-18.mp3" length="1568320" type="audio/mpeg"/>
       <itunes:duration>00:03:16</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月17日(木)のデイブレイク</title>
-      <description>AIが自律的に会社経営、利益は？ / 50年ローン審査厳格化の波 / 滝子山で女性が滑落・救助 / ノリス、2025年F1王者に</description>
-      <guid isPermaLink="false">daybreak-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 07:01:34 +0900</pubDate>
-      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-17.mp3" length="1727104" type="audio/mpeg"/>
-      <itunes:duration>00:03:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
