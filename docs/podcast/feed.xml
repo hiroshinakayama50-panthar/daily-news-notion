@@ -13,7 +13,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:37 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:01:09 +0900</lastBuildDate>
+    <item>
+      <title>1月1日(金)のデイブレイク</title>
+      <description>AI chip対中輸出禁止法が成立 / 寿司ロボット国内シェア8割の企業 / 常念岳で登山者とみられる遺体発見 / 日本GP若者急増、チケット4時間で完売</description>
+      <guid isPermaLink="false">daybreak-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 07:01:09 +0900</pubDate>
+      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2027-01-01.mp3" length="1431424" type="audio/mpeg"/>
+      <itunes:duration>00:02:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12月31日(木)のデイブレイク</title>
       <description>Google、Gemini4コード流出 / レイオフで数千万円の差 / 救助中の警察官が滑落骨折 / アントネッリ、20歳でF1王者</description>
@@ -129,15 +138,6 @@
       <pubDate>Sat, 19 Dec 2026 07:01:18 +0900</pubDate>
       <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-19.mp3" length="1502656" type="audio/mpeg"/>
       <itunes:duration>00:03:08</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12月18日(金)のデイブレイク</title>
-      <description>AIエージェントのID管理が限界に / AI工場が製造業を変える / 山岳訓練中に自衛官死亡 / バスール退任、フェラーリ4年間の評価</description>
-      <guid isPermaLink="false">daybreak-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 07:01:15 +0900</pubDate>
-      <enclosure url="https://hiroshinakayama50-panthar.github.io/daily-news-notion/podcast/audio/daybreak-2026-12-18.mp3" length="1568320" type="audio/mpeg"/>
-      <itunes:duration>00:03:16</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
