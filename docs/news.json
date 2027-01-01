@@ -1,8 +1,8 @@
 {
   "app": "DAYBREAK",
   "schema_version": 1,
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T06:58:06+09:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:58:04+09:00",
   "categories": [
     {
       "id": "tech",
@@ -10,83 +10,83 @@
       "emoji": "🤖",
       "color": "blue",
       "top": {
-        "title": "AI chip対中輸出禁止法が成立",
-        "body": "米国議会が中国などへの先進AIチップ販売を禁止する法案を可決し、法律として成立する見通しとなった。これは米国の輸出規制における最大級の変更の一つであり、AI覇権を巡る米中対立がさらに激化することを意味する。",
-        "url": "https://biztoc.com/x/bdafa650eeeb62a8"
+        "title": "バージニア州がAIサイバー攻撃で緊急事態宣言",
+        "body": "バージニア州のアビゲイル・スパンバーガー知事は、AIを利用したサイバー攻撃によりフードスタンプカード情報や個人データが流出したとして緊急命令を発令した。バージニア州が「進行中のサイバー攻撃」に対して州全体の緊急事態を宣言したことで、AIを悪用したサイバー犯罪の脅威が現実のものとなっていることが浮き彫りになった。",
+        "url": "https://dailycaller.com/2026/12/31/virginia-state-of-emergency-cyberattacks-abigail-spanberger-national-guard-snap-ebt/"
       },
-      "trend": "AIチップを巡る米中対立の激化と、AIを活用した業務効率化・新デバイスの登場が今日のテクノロジー分野の主要トレンドとなっている。",
+      "trend": "AIが社会インフラへの攻撃手段として現実化する一方、各国・各企業でのAI実装と規制整備が急務となっている。",
       "items": [
         {
-          "title": "ChatGPTとGoogle検索、学習効果を比較実験",
-          "original_title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
-          "summary": "AIチャットbotと検索エンジンの学習効果を8日間の実験で比較した研究が発表された。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+          "title": "2027年はAI実装元年になれるか",
+          "original_title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+          "summary": "2026年に噴出したAI実務課題を踏まえ、2027年のAI実装に向けた方向性を問う。",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-31T12:00+09:00"
+          "published_at": "2027-01-02T05:00+09:00"
         },
         {
-          "title": "声とボタンでAI操作する新デバイスを試用",
-          "original_title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
-          "summary": "Gensparkの「SecondBrain VoicePad」はPC作業でのAI活用を音声とボタンで効率化する新デバイスだ。",
-          "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+          "title": "DXと違うAI変革の推進体制とは",
+          "original_title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+          "summary": "情シス任せにしないAX推進体制の作り方をギモン形式で図解解説する。",
+          "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
           "source": "ITmedia AI＋ 最新記事一覧",
           "lang": "ja",
-          "published_at": "2026-12-31T10:00+09:00"
+          "published_at": "2027-01-01T08:00+09:00"
         },
         {
-          "title": "池田泉州銀行がExcel脱却し営業DX推進",
-          "original_title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
-          "summary": "SalesforceとbellSalesAI連携で営業データの入力負担を減らし、情報の分散問題を解消した。",
-          "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
-          "source": "ITmedia AI＋ 最新記事一覧",
-          "lang": "ja",
-          "published_at": "2026-12-31T09:23+09:00"
+          "title": "NYCが債権回収業者の接触を規制",
+          "original_title": "NYC Puts Curbs on Debt Collector Contact With Borrowers",
+          "summary": "ニューヨーク市がSHIELDルールと呼ばれる消費者保護規制を制定し借金取り立てを厳しく制限する。",
+          "url": "https://www.pymnts.com/legal/2026/nyc-puts-curbs-on-debt-collector-contact-with-borrowers/",
+          "source": "pymnts.com",
+          "lang": "en",
+          "published_at": "2027-01-01T06:52+09:00"
         },
         {
-          "title": "民主党が予測市場への課税を提案",
-          "original_title": "'They are everywhere': Dems target prediction markets for '28 attacks",
-          "summary": "ラーム・エマニュエル元シカゴ市長が予測市場に10%課税しAI研究資金に充てる案を提唱した。",
-          "url": "https://biztoc.com/x/06c41fdebdebdae4",
+          "title": "2026年LLMの現状と次の展望",
+          "original_title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+          "summary": "2026年のLLM主要進展を分析し、何が変わり何が機能したかを年次レビューで総括する。",
+          "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+          "source": "Sebastianraschka.com",
+          "lang": "en",
+          "published_at": "2027-01-01T06:50+09:00"
+        },
+        {
+          "title": "バーリが人気AI株に再び空売り",
+          "original_title": "Michael Burry just reopened a bet against one of 2026’s hottest stocks",
+          "summary": "2008年住宅崩壊を予言したマイケル・バーリが2026年最注目のAI関連株に再び売り仕掛けた。",
+          "url": "https://biztoc.com/x/104180f25d3ffd6f",
           "source": "Biztoc.com",
           "lang": "en",
-          "published_at": "2026-12-31T06:56+09:00"
+          "published_at": "2027-01-01T06:50+09:00"
         },
         {
-          "title": "対中AIチップ輸出禁止法が成立へ",
-          "original_title": "Bill barring advanced AI chip sales to China set to become law",
-          "summary": "米議会が中国へのAI先端チップ販売を禁じる法案を通過させ、輸出規制が大幅に強化される。",
-          "url": "https://biztoc.com/x/bdafa650eeeb62a8",
-          "source": "Biztoc.com",
+          "title": "バージニア州がAIサイバー攻撃で緊急事態",
+          "original_title": "Virginia Declares State of Emergency From ‘Ongoing Cyberattacks’ From AI",
+          "summary": "バージニア州がAIによる継続的なサイバー攻撃を受け州緊急事態を宣言した。",
+          "url": "https://www.theinformation.com/briefings/virginia-declares-state-emergency-ongoing-cyberattacks-ai",
+          "source": "The Information",
           "lang": "en",
-          "published_at": "2026-12-31T06:56+09:00"
+          "published_at": "2027-01-01T06:49+09:00"
         },
         {
-          "title": "テキサスのデータセンター規制強化が焦点",
-          "original_title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
-          "summary": "米最大のデータセンター市場テキサスで、規制強化を掲げた知事当選後の建設ブームの行方が注目される。",
-          "url": "https://biztoc.com/x/f59c491d800e8d2f",
-          "source": "Biztoc.com",
+          "title": "Grok5が2026年のAIモデルを締めくくる",
+          "original_title": "SpaceXAI Grok 5 Ends 2026 Fourth AI Model",
+          "summary": "Grok5が知能指数60を記録しGemini4 Neonと並びGrok4.7から25ポイント上昇した。",
+          "url": "https://www.nextbigfuture.com/2026/12/spacexai-grok-5-ends-2026-fourth-ai-model.html",
+          "source": "Next Big Future",
           "lang": "en",
-          "published_at": "2026-12-31T06:56+09:00"
+          "published_at": "2027-01-01T06:38+09:00"
         },
         {
-          "title": "Acer Predator Atlas 8ゲーミング機レビュー",
-          "original_title": "Acer Predator Atlas 8 Review: A Ryzen-Beating Gaming Handheld for Deep Pockets",
-          "summary": "RAMコスト高騰で高価格帯となったが、Ryzenを上回る性能を持つゲーミングハンドヘルドPCが登場した。",
-          "url": "https://uk.pcmag.com/migrated-84555-gaming/169209/acer-predator-atlas-8-review-a-ryzen-beating-gaming-handheld-for-deep-pockets",
-          "source": "PCMag.com",
+          "title": "バージニア州がAI支援攻撃に緊急令発令",
+          "original_title": "Virginia Declares ‘State Of Emergency’ In Response To AI-Assisted Cyberattacks",
+          "summary": "知事がAI利用サイバー攻撃でフードスタンプ情報流出を受け緊急命令を発令した。",
+          "url": "https://dailycaller.com/2026/12/31/virginia-state-of-emergency-cyberattacks-abigail-spanberger-national-guard-snap-ebt/",
+          "source": "The Daily Caller",
           "lang": "en",
-          "published_at": "2026-12-31T06:54+09:00"
-        },
-        {
-          "title": "アル・ヒラルがシメオネ監督を獲得狙い",
-          "original_title": " Is he worth it? Saudi club reportedly makes huge offer for Simeone",
-          "summary": "サウジアラブのアル・ヒラルが2027年にアトレティコ・マドリード監督シメオネへの大型オファーを検討中。",
-          "url": "https://onefootball.com/en/news/worth-that-much-saudi-club-reportedly-preparing-huge-bid-for-simeone-44049102",
-          "source": "Onefootball.com",
-          "lang": "en",
-          "published_at": "2026-12-31T06:52+09:00"
+          "published_at": "2027-01-01T06:38+09:00"
         }
       ]
     },
@@ -96,83 +96,83 @@
       "emoji": "💹",
       "color": "green",
       "top": {
-        "title": "寿司ロボット国内シェア8割の企業",
-        "body": "国内シェア8割を誇る寿司ロボットを手がける知られざる企業が、スシローやはま寿司など大手回転寿司チェーンを支えている。食品製造の自動化・ロボット化が進む中、日本の食文化を陰で支えるニッチトップ企業の実態に迫る。",
-        "url": "https://toyokeizai.net/articles/-/967487?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+        "title": "ドンキ流封印の新業態「ロビン・フッド」",
+        "body": "PPIHが首都圏で展開する新業態「ロビン・フッド」は、約260種類の総菜を揃えたタイムパフォーマンス重視の異色店舗戦略で注目を集めている。ドン・キホーテの手法をあえて封印し、忙しいビジネスパーソンや家族層を取り込む新たな小売の形を打ち出している。",
+        "url": "https://toyokeizai.net/articles/-/968368?utm_source=rss&utm_medium=http&utm_campaign=link_back"
       },
-      "trend": "食品ロボット技術やお金教育、高齢化社会への対応など、日本の生活・経済を支える実用的なテーマへの関心が高まっている。",
+      "trend": "箱根駅伝関連のローカルビジネスや老舗施設の魅力再発見、そして新業態小売戦略など、地域密着型の経済活動への注目が高まっている。",
       "items": [
         {
-          "title": "東大生が試験前日に新参考書を開く理由",
-          "original_title": "東大生があえて試験前日に「新しい参考書」を開く納得の理由…103人調査でわかった試験前の過ごし方 復習ばかりは危険？",
-          "summary": "東大生103人調査で、試験前日に新しい参考書を活用する独自の学習法が明らかになった。",
-          "url": "https://toyokeizai.net/articles/-/968045?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "錦糸町が子育ての街に激変した理由",
+          "original_title": "先輩がバイクで校舎に...先生が「行くな」と言った錦糸町が\"子育ての街\"に激変するまで アカチャンホンポや西松屋も",
+          "summary": "かつて歓楽街だった錦糸町が、地域の歴史と人々の努力により子育て世帯に人気の活気ある街へと変貌を遂げた。",
+          "url": "https://toyokeizai.net/articles/-/968093?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2027-01-01T06:45+09:00"
+          "published_at": "2027-01-02T06:45+09:00"
         },
         {
-          "title": "帰省で感じる「親の老い」の科学的理由",
-          "original_title": "正月の帰省で9割以上の人が感じる「親の老い」…なぜ急に老けて見えるのか？ 一方、同居のきょうだいは気がつかないワケ",
-          "summary": "久しぶりに会う親が急に老けて見えるのは科学的な理由があり、同居家族が気づきにくい仕組みが解明された。",
-          "url": "https://toyokeizai.net/articles/-/968659?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "女性初真打・古今亭菊千代が藍綬褒章受章",
+          "original_title": "「身分は寄席の弁当より下」だった女性初の真打・古今亭菊千代70歳が《藍綬褒章》受賞…支えたのは「刑務所に通った40年」",
+          "summary": "落語界で女性初の真打となった古今亭菊千代が、40年にわたる刑務所慰問活動などの功績で藍綬褒章を受章した。",
+          "url": "https://toyokeizai.net/articles/-/968156?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2027-01-01T06:30+09:00"
+          "published_at": "2027-01-02T06:30+09:00"
         },
         {
-          "title": "元ゴールドマン父がお年玉で教えるお金の本質",
-          "original_title": "元ゴールドマン・サックスの父が我が子に「お年玉」で教えている現実 投資は「したい人」ばかりで「されたい人」が少ない",
-          "summary": "元ゴールドマン・サックス出身の父親がお年玉を使い子どもに投資とお金の本質を実践的に教えている。",
-          "url": "https://toyokeizai.net/articles/-/968276?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "東大現役合格も就活全滅から売れっ子ライターへ",
+          "original_title": "「東大現役合格なのに就活60社全滅」地元の神童→恵まれた頭脳生かせず人生に大苦戦したライターが売れっ子になるまで",
+          "summary": "東大現役合格ながら就活60社全滅を経験したラリー遠田氏が、挫折を乗り越え人気ライターとして成功した軌跡。",
+          "url": "https://toyokeizai.net/articles/-/968379?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2027-01-01T06:15+09:00"
+          "published_at": "2027-01-02T06:15+09:00"
         },
         {
-          "title": "2026年音楽チャートは推し活パワーが席巻",
-          "original_title": "M!LK「好きすぎて滅！」が大躍進、2026年の音楽チャートは推し活パワー健在、リバイバルヒットも続々",
-          "summary": "2026年の音楽チャートはM!LKや米津玄師が躍進し、推し活パワーとリバイバルヒットが混在した。",
-          "url": "https://toyokeizai.net/articles/-/968455?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "箱根駅伝沿道の老舗パン店が無料シチューパン配布",
+          "original_title": "毎年1月2日に行列…箱根駅伝5区・宮ノ下の名物《温泉シチューパン》創業135年の老舗パン店が\"自腹で配り続ける\"理由",
+          "summary": "創業135年の老舗パン店が毎年1月2日に箱根駅伝5区沿道で温泉シチューパンを自腹で無料配布し続けている。",
+          "url": "https://toyokeizai.net/articles/-/967927?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2027-01-01T06:00+09:00"
+          "published_at": "2027-01-02T06:05+09:00"
         },
         {
-          "title": "餅による窒息の応急処置、5分が生死の分岐",
-          "original_title": "水や掃除機は後回し「餅による窒息」の応急処置…5分以内が生死の分かれ道、調査で判明\"元気な高齢者\"ほど危ないワケ",
-          "summary": "元日に多発する餅の窒息事故は5分以内の対処が鍵で、元気な高齢者ほどリスクが高いことが判明した。",
-          "url": "https://toyokeizai.net/articles/-/968112?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "PPIHが「ロビン・フッド」でタイパ戦略展開",
+          "original_title": "〈ドンキ流はあえて封印〉首都圏で続々開業「ロビン・フッド」とは何者か…PPIHが打ち出す\"タイパ重視\"の異色戦略",
+          "summary": "ドンキを運営するPPIHが首都圏で新業態「ロビン・フッド」を展開し、タイパ重視の異色小売戦略で注目されている。",
+          "url": "https://toyokeizai.net/articles/-/968368?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2027-01-01T06:00+09:00"
+          "published_at": "2027-01-02T06:00+09:00"
         },
         {
-          "title": "震災前日の準備が多くの命を救った決断",
-          "original_title": "病院への唯一の道が寸断…作業員の命も懸かる大津波警報下のがれき撤去、国交省出張所長と地元業者の決断",
-          "summary": "東日本大震災前日の3月10日の準備が大津波警報下での迅速ながれき撤去につながり多くの命を救った。",
-          "url": "https://toyokeizai.net/articles/-/967332?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "富士屋ホテル大改修で壁から意外なものが出現",
+          "original_title": "ヘレン・ケラーも訪れた箱根の名門・富士屋ホテル、150年を前にした大改修で壁をはがしたら現れた\"意外なもの\"と幻の原画",
+          "summary": "創業1878年の箱根・富士屋ホテルが2年以上の大改修中に壁をはがしたところ、幻の原画など意外なものが発見された。",
+          "url": "https://toyokeizai.net/articles/-/968201?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2027-01-01T06:00+09:00"
+          "published_at": "2027-01-02T06:00+09:00"
         },
         {
-          "title": "出張買い取りの現場トラブルと悪質業者の見分け方",
-          "original_title": "【査定員は見た】出張買い取りで出された「使用済みオムツ70枚」「レジ袋500枚」…トラブル実例と「悪質業者」の見分け方",
-          "summary": "出張買い取り査定員が使用済みオムツなど予想外の出品や悪質業者の見分け方を現場の実例とともに明かした。",
-          "url": "https://toyokeizai.net/articles/-/968560?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "富士屋ホテルを泊まらずお得に楽しむ方法",
+          "original_title": "箱根駅伝5区沿い、チャップリンも泊まった「1泊5万円」ホテルを\"泊まらず\"お得に…月2000個売れる\"100年前の味\"も400円で",
+          "summary": "1泊5万円超の高級ホテル・富士屋ホテルが、月2000個売れる400円のパンなど宿泊せずに楽しめるサービスを提供している。",
+          "url": "https://toyokeizai.net/articles/-/968200?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2027-01-01T05:50+09:00"
+          "published_at": "2027-01-02T06:00+09:00"
         },
         {
-          "title": "国内シェア8割、寿司ロボット企業の実態",
-          "original_title": "国内シェア8割の《寿司ロボット》の衝撃、「スシロー」「はま寿司」を支える\"謎の企業\"に迫った",
-          "summary": "スシローやはま寿司を支える国内シェア8割の寿司ロボットメーカーの知られざる実態が明らかになった。",
-          "url": "https://toyokeizai.net/articles/-/967487?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "title": "くしの歯作戦の伝説次官に霞が関の嫉妬噴出",
+          "original_title": "「あいつ、かっこつけている」震災対応で脚光を浴びた伝説の次官、「くしの歯作戦」成功の裏で噴き出した霞が関の嫉妬",
+          "summary": "東日本大震災で「くしの歯作戦」を成功させた伝説の次官が脚光を浴びる一方、霞が関内部で嫉妬や批判が噴き出した。",
+          "url": "https://toyokeizai.net/articles/-/967461?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "source": "東洋経済オンライン",
           "lang": "ja",
-          "published_at": "2027-01-01T05:45+09:00"
+          "published_at": "2027-01-02T06:00+09:00"
         }
       ]
     },
@@ -182,83 +182,83 @@
       "emoji": "🏔️",
       "color": "brown",
       "top": {
-        "title": "常念岳で登山者とみられる遺体発見",
-        "body": "長野県の北アルプス・常念岳周辺で、行方不明になっていた登山者とみられる男性の遺体が発見された。冬山登山の危険性が改めて浮き彫りとなった。当局が身元の確認を進めている。",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QQjdyV0VjVUtxN0JZNm5sRzk4NEl1MlR2cU83S1dyX0Z1Y3M0VkZMSE1PallZNFpjQy1KdDl5cy1rdVNvVk9jek9WNEZtSl9jMFV5aE02MzZOeEh5Uk8tcGRjVHFxSnNudjlLZEFHRlgwd0Y5ZE14MDBwb2dROWc?oc=5"
+        "title": "富士山閉山中に遭難救助",
+        "body": "初日の出を見ようと閉山中の富士山に届け出なしで単独入山した男性が遭難し、「穴を掘ったが壊れて寒い」と通報して救助された。閉山期間中の無届け単独登山の危険性があらためて浮き彫りになった。",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJMjFRUmtLZVRMdW9xTFMyUTFXNzQyeUVrLXhrR1l6MGI2bmg3c3lGLW5yNGJKWDBUZWl5T3JraGVMT2tkRG9UWWUxQ1FtWjhyOHFydmxrWGR4eGdXSFlvTnY2TTRkbk00U0RSSTdPR2N6UQ?oc=5"
       },
-      "trend": "冬山での遭難事故や富士山の登山規制強化など、登山の安全管理に関する話題が注目を集めている。",
+      "trend": "年末年始に閉山中の富士山への無届け単独登山による遭難が相次ぎ、冬山の危険性と登山ルール遵守の重要性が注目されている。",
       "items": [
         {
-          "title": "高難度登山ゲーム『Cairn』を10時間で登頂",
-          "original_title": "『Cairn』レビュー｜誰もクリアしていない高難度登山ゲームを10時間で登頂",
-          "summary": "誰もクリアしていない高難度登山ゲーム『Cairn』のレビューが公開され、10時間での登頂が報告された。",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYOXRoRVR5UUY1ZGJrclMzdXduYUcwd2NLZC16anMtazV4X2lRREZCRG5iQVlHWDJ3ZmtfUHhnQzdncldibFlvQ2JNNUtqQmpOVV9YazlHSklvNnZHV3VaQjNPLWp1QQ?oc=5",
-          "source": "電ファミニコゲーマー",
-          "lang": "ja",
-          "published_at": "2027-01-01T06:50+09:00"
-        },
-        {
-          "title": "秋葉山登山道で初日の出前に清掃活動",
-          "original_title": "初日の出参拝前に清掃 秋葉山・登山道で総社ＪＣ",
-          "summary": "総社JCが初日の出参拝者を迎える前に、秋葉山の登山道を清掃する活動を実施した。",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mOHpnV0ZjSHZKME9zNXk1SVBleFhqNGh4Ui1RcndSbW4zVFEyUmxwdmRnUXJ1dXpsQ0c5UUVGQkwtNS1obi03RXN4WGthUTVDRHc?oc=5",
-          "source": "山陽新聞",
-          "lang": "ja",
-          "published_at": "2027-01-01T03:55+09:00"
-        },
-        {
-          "title": "山と溪谷オンラインが新年の安全登山を祈願",
-          "original_title": "謹賀新年。2027年のみなさんの安全登山をお祈り申し上げます",
-          "summary": "山と溪谷オンラインが新年のあいさつとともに、2027年の登山者の安全を祈る新年メッセージを発表した。",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zaHJYUTBTMmVfSXh5VjFUTTBlT3ROZklia1VVV19JVmx4YkF0WlQ5Vm1Jd0N5eFVNUlcza1BKakVTdTNSZjk0bHdacnpWOXRJS2htci1jRGhicVJBQi03Y2ttODdVSUN1?oc=5",
-          "source": "山と溪谷オンライン",
-          "lang": "ja",
-          "published_at": "2027-01-01T00:00+09:00"
-        },
-        {
-          "title": "松田町で初心者向けクライミング大会開催",
-          "original_title": "松田町で初心者向けスポーツクライミング大会 ３月７日開催、１月20日から参加受付〈南足柄市・大井町・松田町・山北町・開成町〉",
-          "summary": "神奈川県松田町で3月7日に初心者向けスポーツクライミング大会が開催され、1月20日から参加受付が始まる。",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45Sm42R0dPWFNZWGcwV0stOThqN0FJX3FtY0xrQzhkeWdheGRieUozV2dGM3VnYVFKZTZwYl9lYi15dU5qRlYwTkFTTlpqN0V3S0tuVE1wdjNKWWg4YmR4UXFUa3JjdElET3dyXzRsQTloZFR4Q253TFlVNNIBgAFBVV95cUxQOVlDWWRMTnFsOC0tc0lpLWs5WS14ZjlfaC01OXV6UTZTUjlaQkkzZE5Vd0hJbmQtZnlHWXFZWFJFM2cxQ296VC01R0FrTFhkSjAxTkdvTzBLd0EzSmlfNzRWazk1WGNwdTh0VWxleEVWc2NQOHM1amc2M0pwbTFRMA?oc=5",
-          "source": "ｄメニューニュース",
-          "lang": "ja",
-          "published_at": "2026-12-31T20:37+09:00"
-        },
-        {
-          "title": "富士山登山道をコンクリートで封鎖し注意喚起",
-          "original_title": "富士山登山道を巨大なコンクリートで封鎖 傘やトレッキングポールの使用で事故のおそれも 登山の注意喚起3選",
-          "summary": "富士山の登山道が巨大なコンクリートで封鎖され、傘やトレッキングポールの危険な使用についても注意が呼びかけられた。",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UMG4wb3J6SURsUGJsenE2elh6V05oeWVaYndtSXg3NWJKZk16ekwyMWhZbkstZzdLRGlVaERuam9FNUtpRHBKZkJPSUZIOVNxeVFLeG0zZWFNQzV2WGFz?oc=5",
-          "source": "千葉テレビ放送株式会社",
-          "lang": "ja",
-          "published_at": "2026-12-31T20:22+09:00"
-        },
-        {
-          "title": "富士山封鎖など2026年登山注意喚起まとめ",
-          "original_title": "「ここまでしないと突破するバカがいるのか」 富士山登山道を巨大なコンクリートで封鎖 傘やトレッキングポールの危険な使い方も 登山の注意喚起3選【2026年まとめ】",
-          "summary": "富士山登山道のコンクリート封鎖や、トレッキングポール・傘の危険な使い方など2026年の登山注意喚起3選がまとめられた。",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aZDFISWhYbTBpdVRNRjNGcEZhbWFnZGFJMXk5MlBrZTNIWDkzelZucW5ZVVEtYkRLT2F6S1Z5cUVZdWliSkRWMC1QVQ?oc=5",
-          "source": "Hint-Pot | ヒントポット",
-          "lang": "ja",
-          "published_at": "2026-12-31T20:10+09:00"
-        },
-        {
-          "title": "常念岳周辺で不明登山者とみられる遺体発見",
-          "original_title": "北アルプス常念岳周辺で男性の遺体見つかる 不明の登山者か 長野県（ＳＢＣ信越放送）",
-          "summary": "北アルプスの常念岳周辺で行方不明の登山者とみられる男性の遺体が発見された。",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QQjdyV0VjVUtxN0JZNm5sRzk4NEl1MlR2cU83S1dyX0Z1Y3M0VkZMSE1PallZNFpjQy1KdDl5cy1rdVNvVk9jek9WNEZtSl9jMFV5aE02MzZOeEh5Uk8tcGRjVHFxSnNudjlLZEFHRlgwd0Y5ZE14MDBwb2dROWc?oc=5",
+          "title": "北アルプスで安全登山を呼びかけ",
+          "original_title": "警察が“安全な登山”呼びかけ 年末年始を北アルプスで過ごす登山者に向けて 去年は山岳遭難47件発生し4人死亡・1人行方不明 岐阜・高山市（CBCテレビ）",
+          "summary": "岐阜・高山市警察が年末年始の北アルプス登山者に安全登山を呼びかけ、昨年は遭難47件で4人死亡。",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81QWFtclF3RllEX0xKQkpGd1JUT3JFMkFHSlZBYWNsZFloRWU3dUJtMl92TkdWVkR2UDdrakRqYUVLdXpCaW1pemVmYV82Z2NBNTQteVVpOWRkZWFHdEM2cFhFZ3VaQ3Y3bDNVV3ZjTEFFczAzOFI4ZWlFa2V4UzA?oc=5",
           "source": "Yahoo!ニュース",
           "lang": "ja",
-          "published_at": "2026-12-31T14:26+09:00"
+          "published_at": "2027-01-02T06:53+09:00"
         },
         {
-          "title": "常念岳で男性遺体、不明登山者か長野県",
-          "original_title": "北アルプス常念岳周辺で男性の遺体見つかる 不明の登山者か 長野県 | 長野のニュース | SBC信越放送 | SBC NEWS",
-          "summary": "長野県の北アルプス常念岳周辺で男性の遺体が見つかり、不明の登山者である可能性が高いとされている。",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GQzRhVjNKZ3BzemRJaDdQQVpYMjRLOVFLbll1eTkyZzJweTh6WmhMam9QSXBvZVNDWHczcWJfWTBrZ244UWc0VVJKRVZWYjZQX2g4UFZZREF2dw?oc=5",
+          "title": "北アルプス遭難防止へ警察が呼びかけ",
+          "original_title": "警察が“安全な登山”呼びかけ 年末年始を北アルプスで過ごす登山者に向けて 去年は山岳遭難47件発生し4人死亡・1人行方不明 岐阜・高山市 | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web (1ページ)",
+          "summary": "警察が年末年始の北アルプス登山者へ安全登山を訴え、昨年の遭難47件・死者4人の実績を紹介。",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLTzZJNkpRMExIMklKRXhCM0k4X0lZNE1KZTNWTm9tMUxURHVrZC1pVHhzT3YxdDVXNWNqaGNTN0pXZWo4TGhGWkYyNjY3SHVWeWdOUFJDNWlibHVuNmliaVd2MGdIUnc?oc=5",
           "source": "TBS NEWS DIG",
           "lang": "ja",
-          "published_at": "2026-12-31T14:24+09:00"
+          "published_at": "2027-01-02T05:57+09:00"
+        },
+        {
+          "title": "箱根駅伝5区はほぼ登山レベル",
+          "original_title": "【箱根駅伝豆知識】「ほぼ登山」お正月の箱根駅伝、5区の「山上り」はどれくらいきつい？ 標高約36mから約873mへ、差は約837m（LIMO）",
+          "summary": "箱根駅伝5区の山上りは標高差約837mで、登山に匹敵するほどの過酷なコースと解説。",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TcHBGQUtsNlh4RDhrZXoxN3BFNDAxd2FRNVNLOHBkWG5lajJQRHFTVzJyRW85UkdsVmRacFpkLW5VWVZ1RnJBX2FUbDhTNXhNeE9ocmp2WjBTTnpGcHdVMGZhN1ViZVlpeWRCUHBJOUREM0VzUkdQOVdxMnUzS00?oc=5",
+          "source": "Yahoo!ニュース",
+          "lang": "ja",
+          "published_at": "2027-01-02T05:53+09:00"
+        },
+        {
+          "title": "閉山中の富士山で男性が遭難",
+          "original_title": "閉山中の富士山に単独で登山の男性が遭難 入山届を出さず (2027年1月1日掲載)",
+          "summary": "閉山中の富士山に入山届なしで単独登山した男性が遭難し救助される事態が発生。",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IbGEzb2xGSTd5eFowWkZEOTNMUHdGX21lQVlzdU00TWtXZFNXdmc2NURyeVF6NlJXLW50azNKSGo0cUVCMWUtRndjT1FVSE9td0ExeVY4QXRpd0V5TlE?oc=5",
+          "source": "ライブドアニュース",
+          "lang": "ja",
+          "published_at": "2027-01-02T05:40+09:00"
+        },
+        {
+          "title": "77歳男性が八ヶ岳で疲労遭難",
+          "original_title": "元日に1人で登山の埼玉県の77歳男性が疲労により行動不能 本人から救助要請 警察などが背負い搬送で救助、近くの山小屋に収容 軽度の低体温症か 八ヶ岳連峰の天狗岳付近で遭難（NBS長野放送）",
+          "summary": "元日に天狗岳付近を単独登山中の77歳男性が疲労で行動不能となり、軽度の低体温症で救助された。",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZSFprSWQ5VzVpRDB1VlBrb1BQdUlWdEFxX3pFamlZRUpzM3BMR3NkSVZheDlDeEZxc2E5c3FvX0VUdjhnQlVRV0o5bzZ4UzFPNEFiOXYyU29SdVk0Mkk0Y054MFliNksyLU15Z094OVpQSjhxYlBsTjExekMtM1k?oc=5",
+          "source": "Yahoo!ニュース",
+          "lang": "ja",
+          "published_at": "2027-01-01T23:43+09:00"
+        },
+        {
+          "title": "富士山で穴掘り遭難、男性救助",
+          "original_title": "初日の出見ようと富士山入山し遭難、「穴掘ったが壊れて寒い」と通報し救助される…届け出出さず単独で",
+          "summary": "初日の出目的で閉山中の富士山に無届け入山した男性が雪穴崩壊で寒さに耐えられず救助要請。",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJMjFRUmtLZVRMdW9xTFMyUTFXNzQyeUVrLXhrR1l6MGI2bmg3c3lGLW5yNGJKWDBUZWl5T3JraGVMT2tkRG9UWWUxQ1FtWjhyOHFydmxrWGR4eGdXSFlvTnY2TTRkbk00U0RSSTdPR2N6UQ?oc=5",
+          "source": "読売新聞",
+          "lang": "ja",
+          "published_at": "2027-01-01T17:27+09:00"
+        },
+        {
+          "title": "富士山閉山中に43歳男性が遭難",
+          "original_title": "【危険】閉山期間の富士山で遭難救助 初日の出を見ようと登った４３歳男性が救助要請（Daiichi-TV（静岡第一テレビ））",
+          "summary": "初日の出を見ようと閉山期間中の富士山に登った43歳男性が遭難し救助要請する事態に。",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MMmUzLXU3dG5xSG9SUlpidFF2TjNGRzJzREdFenlJbEY4Z0pVVG9nczZCRG5TT2txbUJvcUtpUUJMWnBKbEpmVjMxaWw0WEZTak9ubVBWbGdWREhsT1VETEs5VVJlZ3pvSTVHUFpDQUx2RFZLYVhXbnJHbEJuLXM?oc=5",
+          "source": "Yahoo!ニュース",
+          "lang": "ja",
+          "published_at": "2027-01-01T16:45+09:00"
+        },
+        {
+          "title": "閉山の富士山で43歳男性救助",
+          "original_title": "【危険】閉山期間の富士山で遭難救助 初日の出を見ようと登った４３歳男性が救助要請 (2027年1月1日掲載)",
+          "summary": "閉山期間中に初日の出目的で富士山に登った43歳男性が遭難し救助要請した危険な事例。",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwb09VaEZqU3pKOUtpSDJ3d0pNMGhTR3U4QUFKNEEzRDZ6LThLTHBHRkdsMnY5SXNTbEZGd08tWmI1SnVxTjdQOTQ5eklBakV3d0RxeVI1LW01Y3lPV1E?oc=5",
+          "source": "ライブドアニュース",
+          "lang": "ja",
+          "published_at": "2027-01-01T16:45+09:00"
         }
       ]
     },
@@ -268,83 +268,83 @@
       "emoji": "🏎️",
       "color": "red",
       "top": {
-        "title": "日本GP若者急増、チケット4時間で完売",
-        "body": "2026年F1日本GPは3日間で31万5000人を集め、指定席は完売。2027年分のチケットも販売開始からわずか4時間で売り切れるという驚異的な人気を見せた。観客層の若返りも顕著で、日本のF1新時代の到来を印象づけた。",
-        "url": "https://jp.motorsport.com/f1/news/f1-2026-column-japanese-grandprix-suzuka/10885216/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp"
+        "title": "フェルスタッペン、デイトナ24時間に参戦",
+        "body": "F1四冠王者マックス・フェルスタッペンがIMSAシリーズのデイトナ24時間レースにデビューすることが注目を集めている。F1とは異なるエンデュランスレースへの挑戦は、モータースポーツファンの間で大きな話題となっている。",
+        "url": "https://gamedaychatter.com/max-verstappens-imsa-debut-what-the-24-hours-of-daytona-means/"
       },
-      "trend": "2026年F1シーズン総括と日本GPの爆発的人気が注目を集め、次世代ファン層の拡大がモータースポーツ界の大きなトレンドとなっている。",
+      "trend": "2027年シーズン開幕前夜、F1王者フェルスタッペンのデイトナ参戦やノリスの叙勲など、ドライバーの話題がモータースポーツ界を賑わせている。",
       "items": [
         {
-          "title": "2026年モータースポーツ流行語大賞発表",
-          "original_title": "2026年のモータースポーツ流行語はこれ！ motorsport.com日本版読者が選ぶ流行語大賞",
-          "summary": "マカレナウイングなど、2026年にバズったモータースポーツ用語トップ3を読者投票で選出。",
-          "url": "https://jp.motorsport.com/f1/news/motorsportjp-2026-trend-words/10885583/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "title": "レッドブルのマシン劣化問題、シーズン通じて残存",
+          "original_title": "マシンのデグラデーションって一体なんだ？ フェルスタッペンが繰り返し訴えた”奇妙な問題”をレッドブルのテクニカルディレクターが説明",
+          "summary": "フェルスタッペンが訴えたマシンのデグラデーション問題はシーズン終了まで解決されなかったとTDが明かした。",
+          "url": "https://jp.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885663/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
           "source": "motorsport.com - F1 - ストーリー",
           "lang": "ja",
-          "published_at": "2026-12-31T19:38+09:00"
+          "published_at": "2027-01-01T17:28+09:00"
         },
         {
-          "title": "ハミルトン、フェラーリ全スタッフに総額2000万円のクリスマスプレゼント",
-          "original_title": "総額2000万円の大盤振る舞い！ ルイス・ハミルトン、フェラーリ全スタッフにクリスマスプレゼントを贈る……今年も紅茶セット",
-          "summary": "ハミルトンがフェラーリスタッフ全員に高級紅茶セットを贈り、総額2000万円規模の大盤振る舞いを披露した。",
-          "url": "https://jp.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885665/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-31T16:49+09:00"
-        },
-        {
-          "title": "2008年F1王座、ハミルトンが1点差でマッサを制す",
-          "original_title": "マッサ母国での戴冠ならず涙。ハミルトンが1点差で制す【僅差で決着したF1王座争い】",
-          "summary": "マッサの母国ブラジルで僅か1点差という劇的な結末でハミルトンが初のF1王座を獲得した。",
-          "url": "https://www.as-web.jp/f1/1383398",
+          "title": "F1開催可能なグレード1サーキット一覧",
+          "original_title": "F1を開催できる世界のグレード1サーキット。日本は2カ所、最多国はスペインとアメリカ",
+          "summary": "日本に2カ所、スペインとアメリカが最多のF1開催可能なグレード1認定サーキットを紹介。",
+          "url": "https://www.as-web.jp/f1/1386698",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-31T12:00+09:00"
+          "published_at": "2027-01-01T12:55+09:00"
         },
         {
-          "title": "日本GP大盛況、2027年チケット4時間で完売",
-          "original_title": "日本GPの観戦客が驚きの大幅若返り……2027年の指定席券はわずか4時間で完売！ まさに日本のF1新時代……自戒も込めて｜2026年F1シーズン振り返りコラム4",
-          "summary": "2026年日本GPに31万5000人が来場し、翌年のチケットもわずか4時間で指定席が売り切れた。",
-          "url": "https://jp.motorsport.com/f1/news/f1-2026-column-japanese-grandprix-suzuka/10885216/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-31T11:06+09:00"
-        },
-        {
-          "title": "V8エンジン復活も音は期待外れ？シュタイナーが警告",
-          "original_title": "V8エンジン復活に期待しすぎは良くない？ シュタイナー「かつてのV8ほどのサウンドにはならない」",
-          "summary": "2030年に復活予定のV8エンジンは、2000年代のような甲高いサウンドにはならないとシュタイナーが警告した。",
-          "url": "https://jp.motorsport.com/f1/news/guenther-steiner-urges-f1-fans-to-manage-expectations-for-2030-v8-sound/10885201/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
-          "source": "motorsport.com - F1 - ストーリー",
-          "lang": "ja",
-          "published_at": "2026-12-31T09:27+09:00"
-        },
-        {
-          "title": "ハミルトン、現役中にナイトの称号を授与",
-          "original_title": "Today in Motorsport History, December 30: Lewis Hamilton Got His Knighthood Before He Was Done Racing",
-          "summary": "2020年12月30日、現役F1チャンピオンとしてルイス・ハミルトンがナイト爵位を授与された。",
-          "url": "https://sports.yahoo.com/f1/articles/today-motorsport-history-december-30-133040155.html",
-          "source": "Yahoo Entertainment",
-          "lang": "en",
-          "published_at": "2026-12-30T22:30+09:00"
-        },
-        {
-          "title": "フェルスタッペン終盤5勝の大逆襲でシーズン2位",
-          "original_title": "【海外ライターが選ぶF1ベストドライバー：2位フェルスタッペン】圏外で戦意喪失からの大逆襲。終盤8戦中5勝で選手権2位",
-          "summary": "圏外から戦意喪失も終盤8戦中5勝の猛追でフェルスタッペンが選手権2位に浮上したと海外記者が評価。",
-          "url": "https://www.as-web.jp/f1/1387461",
+          "title": "日本人F1ドライバーが最も優勝に近づいた瞬間",
+          "original_title": "トップから5.692秒差でチェッカー。F1で日本人ドライバーが最も優勝に近づいた瞬間は？",
+          "summary": "2021年アブダビGPで角田裕毅がトップと5.692秒差でチェッカーを受け、日本人最接近記録となった。",
+          "url": "https://www.as-web.jp/f1/1388021",
           "source": "F1 最新ニュース・レース速報 | autosport web",
           "lang": "ja",
-          "published_at": "2026-12-30T07:10+09:00"
+          "published_at": "2027-01-01T12:30+09:00"
         },
         {
-          "title": "マクラーレンのマーケティング戦略でファンを魅了",
-          "original_title": "How McLaren Formula 1 Marketing Gets Fans Past The Velvet Rope",
-          "summary": "マクラーレンがガレージアクセスやスニーカー、ASMRなど斬新な手法でF1ファンとの絆を深めている。",
-          "url": "https://www.forbes.com/sites/lilianraji/2026/12/29/how-mclaren-formula-1-marketing-gets-fans-past-the-velvet-rope/",
-          "source": "Forbes",
+          "title": "F1開催に必要なグレード1サーキットとは？",
+          "original_title": "【F1豆知識】F1を開催するために必要なサーキット”グレード1”ってそもそも何？",
+          "summary": "FIAが定める最上位認定「グレード1」の要件や安全基準についてわかりやすく解説した記事。",
+          "url": "https://jp.motorsport.com/f1/news/fia-grade-1-circuits-what-they-are-and-why-they-can-host-f1-races/10773763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2027-01-01T12:07+09:00"
+        },
+        {
+          "title": "F1タバコ広告、消滅から20年へ",
+          "original_title": "かつて全盛を誇ったF1のタバコ広告。紙巻きブランドのロゴ掲示は2007年中国GPが最後",
+          "summary": "2027年でF1からタバコ広告が消えて20年となり、1968年の初スポンサー契約からの歴史を振り返る。",
+          "url": "https://www.as-web.jp/f1/1387165",
+          "source": "F1 最新ニュース・レース速報 | autosport web",
+          "lang": "ja",
+          "published_at": "2027-01-01T10:00+09:00"
+        },
+        {
+          "title": "2027年MotoGPほか新シーズン開幕へ",
+          "original_title": "今年はMotoGPが新時代に！ F1、スーパーフォーミュラ……新たなファンの皆様にも楽しんでいただくべく｜motorsport.com日本版から、新年のご挨拶を申し上げます",
+          "summary": "MotoGPが新時代を迎え、F1やスーパーフォーミュラも含めモータースポーツの新シーズン開幕を告知。",
+          "url": "https://jp.motorsport.com/f1/news/a-happy-new-year-2027-from-motorsportcom-japaneseedition/10885676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=jp",
+          "source": "motorsport.com - F1 - ストーリー",
+          "lang": "ja",
+          "published_at": "2027-01-01T09:30+09:00"
+        },
+        {
+          "title": "ノリス、MBE叙勲で英国新年叙勲リストに",
+          "original_title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+          "summary": "ランド・ノリスがモータースポーツと慈善活動への貢献でMBEに任命された。",
+          "url": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/",
+          "source": "Motorsport.com",
           "lang": "en",
-          "published_at": "2026-12-29T15:46+09:00"
+          "published_at": "2026-12-31T18:53+09:00"
+        },
+        {
+          "title": "フェルスタッペン、デイトナ24時間に初参戦",
+          "original_title": "Max Verstappen’s IMSA Debut: What The 24 Hours Of Daytona Means",
+          "summary": "F1王者フェルスタッペンがIMSAのデイトナ24時間レースにデビューし、エンデュランス挑戦が注目される。",
+          "url": "https://gamedaychatter.com/max-verstappens-imsa-debut-what-the-24-hours-of-daytona-means/",
+          "source": "Gamedaychatter.com",
+          "lang": "en",
+          "published_at": "2026-12-31T17:28+09:00"
         }
       ]
     }
